@@ -1,0 +1,19 @@
+{
+  "program": "N2 - HKI1 - Quyển 1",
+  "sources": [
+    {
+      "id": "n2-vocabulary-grammar-1",
+      "file": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "pages": 130,
+      "contentTypes": ["vocabulary", "grammar"]
+    },
+    {
+      "id": "n2-kanji-1",
+      "file": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "pages": 50,
+      "contentTypes": ["kanji"]
+    }
+  ],
+  "dataStatus": "partially-curated",
+  "note": "Chỉ data/*.json đã được rà soát mới dùng để tạo bài học; việc trích xuất PDF không tự công bố nội dung."
+}

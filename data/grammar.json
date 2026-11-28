@@ -1,0 +1,122 @@
+[
+  {
+    "id": "g01",
+    "pattern": "〜につき",
+    "meaning": "Vì, bởi vì…",
+    "usage": "Danh từ + につき. Cách nói trang trọng, thường gặp trong thông báo bằng văn bản.",
+    "example": "本日は定休日につき、お休みです。",
+    "translation": "Vì hôm nay là ngày nghỉ định kỳ nên cửa hàng nghỉ.",
+    "exercise": {
+      "prompt": "本日は定休日＿＿、お休みです。",
+      "answer": "につき"
+    }
+  },
+  {
+    "id": "g02",
+    "pattern": "〜を問わず",
+    "meaning": "Bất kể, không phân biệt…",
+    "usage": "Danh từ + を問わず. Thường dùng với tuổi tác, quốc tịch hoặc cặp từ đối lập.",
+    "example": "年齢を問わず、誰でも参加できます。",
+    "translation": "Bất kể tuổi tác, ai cũng có thể tham gia.",
+    "exercise": {
+      "prompt": "年齢＿＿、誰でも参加できます。",
+      "answer": "を問わず"
+    }
+  },
+  {
+    "id": "g03",
+    "pattern": "〜にもかかわらず",
+    "meaning": "Mặc dù… nhưng…",
+    "usage": "Dùng khi thực tế trái với điều được dự đoán từ hoàn cảnh, thường thể hiện sự ngạc nhiên hoặc bất mãn.",
+    "example": "毎日遊んでいたにもかかわらず、テストで100点を取った。",
+    "translation": "Mặc dù ngày nào cũng chơi nhưng đã đạt 100 điểm.",
+    "exercise": {
+      "prompt": "毎日遊んでいた＿＿、テストで100点を取った。",
+      "answer": "にもかかわらず"
+    }
+  },
+  {
+    "id": "g04",
+    "pattern": "〜に応じて",
+    "meaning": "Tùy theo, đáp ứng tương ứng với…",
+    "usage": "Danh từ + に応じて / に応じた + danh từ. Chọn hành động phù hợp điều kiện hoặc yêu cầu.",
+    "example": "時代の変化に応じて、考え方も変わる。",
+    "translation": "Cách suy nghĩ cũng thay đổi theo biến chuyển của thời đại.",
+    "exercise": {
+      "prompt": "時代の変化＿＿、考え方も変わる。",
+      "answer": "に応じて"
+    }
+  },
+  {
+    "id": "g05",
+    "pattern": "〜にかかわらず",
+    "meaning": "Bất kể, không liên quan đến…",
+    "usage": "Danh từ hoặc cặp phủ định/khẳng định + にかかわらず. Dù điều kiện thế nào thì kết quả vẫn đúng.",
+    "example": "経験のあるなしにかかわらず、誰でも参加できる。",
+    "translation": "Bất kể có kinh nghiệm hay không, ai cũng được tham gia.",
+    "exercise": {
+      "prompt": "経験のあるなし＿＿、誰でも参加できる。",
+      "answer": "にかかわらず"
+    }
+  },
+  {
+    "id": "g06",
+    "pattern": "お・ご〜願う",
+    "meaning": "Xin vui lòng…",
+    "usage": "お + động từ dạng ます bỏ ます + 願う; hoặc ご + danh từ Hán Nhật + 願う. Cách nhờ vả lịch sự.",
+    "example": "書類を作成したので、ご確認願います。",
+    "translation": "Tôi đã chuẩn bị tài liệu, xin vui lòng kiểm tra.",
+    "exercise": {
+      "prompt": "書類を作成したので、ご確認＿＿。",
+      "answer": "願います"
+    }
+  },
+  {
+    "id": "g07",
+    "pattern": "お・ご〜申し上げる",
+    "meaning": "Tôi xin được… (khiêm nhường)",
+    "usage": "お + động từ dạng ます bỏ ます + 申し上げる hoặc ご + danh từ Hán Nhật + 申し上げる.",
+    "example": "今回の結果について、ご報告申し上げます。",
+    "translation": "Tôi xin được báo cáo kết quả lần này.",
+    "exercise": {
+      "prompt": "今回の結果について、ご報告＿＿。",
+      "answer": "申し上げます"
+    }
+  },
+  {
+    "id": "g08",
+    "pattern": "〜ばと思う",
+    "meaning": "Mong rằng, giá mà…",
+    "usage": "Động từ thể ば / tính từ dạng điều kiện + と思う. Nêu mong muốn nhẹ nhàng, lịch sự.",
+    "example": "お時間があるときにご返信いただければと思います。",
+    "translation": "Mong anh/chị phản hồi khi có thời gian.",
+    "exercise": {
+      "prompt": "お時間があるときにご返信＿＿。",
+      "answer": "いただければと思います"
+    }
+  },
+  {
+    "id": "g09",
+    "pattern": "〜ながら（も）",
+    "meaning": "Mặc dù… nhưng…",
+    "usage": "Động từ dạng ます bỏ ます + ながら（も）. Diễn tả hai sự việc trái kỳ vọng.",
+    "example": "知っていながら、何も言わなかった。",
+    "translation": "Mặc dù biết nhưng đã không nói gì.",
+    "exercise": {
+      "prompt": "知ってい＿＿、何も言わなかった。",
+      "answer": "ながら"
+    }
+  },
+  {
+    "id": "g10",
+    "pattern": "〜つつ（も）",
+    "meaning": "Dù… nhưng…",
+    "usage": "Động từ dạng ます bỏ ます + つつ（も）. Dạng văn viết biểu thị sự đối lập.",
+    "example": "悪いと知りつつも、やめられなかった。",
+    "translation": "Dù biết là không tốt nhưng vẫn không bỏ được.",
+    "exercise": {
+      "prompt": "悪いと知り＿＿、やめられなかった。",
+      "answer": "つつも"
+    }
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "k01",
+    "char": "就",
+    "hanviet": "TỰU",
+    "on": "シュウ",
+    "kun": "つく",
+    "meaning": "Nhậm chức, đảm nhận",
+    "example": "就職（しゅうしょく）— tìm việc"
+  },
+  {
+    "id": "k02",
+    "char": "応",
+    "hanviet": "ỨNG",
+    "on": "オウ",
+    "kun": "こたえる",
+    "meaning": "Đáp ứng, phản hồi",
+    "example": "応援（おうえん）— cổ vũ"
+  },
+  {
+    "id": "k03",
+    "char": "課",
+    "hanviet": "KHÓA",
+    "on": "カ",
+    "kun": "かす",
+    "meaning": "Bài, bộ phận, áp đặt",
+    "example": "課題（かだい）— đề tài"
+  },
+  {
+    "id": "k04",
+    "char": "従",
+    "hanviet": "TÙNG",
+    "on": "ジュウ",
+    "kun": "したがう",
+    "meaning": "Tuân theo",
+    "example": "従業員（じゅうぎょういん）— nhân viên"
+  },
+  {
+    "id": "k05",
+    "char": "採",
+    "hanviet": "THẢI / THÁI",
+    "on": "サイ",
+    "kun": "とる",
+    "meaning": "Tuyển dụng, lấy, hái",
+    "example": "採用（さいよう）— tuyển dụng"
+  },
+  {
+    "id": "k06",
+    "char": "募",
+    "hanviet": "MỘ",
+    "on": "ボ",
+    "kun": "つのる",
+    "meaning": "Chiêu mộ, kêu gọi",
+    "example": "募集（ぼしゅう）— tuyển người"
+  },
+  {
+    "id": "k07",
+    "char": "雇",
+    "hanviet": "CỐ",
+    "on": "コ",
+    "kun": "やとう",
+    "meaning": "Thuê, tuyển người",
+    "example": "解雇（かいこ）— sa thải"
+  },
+  {
+    "id": "k08",
+    "char": "適",
+    "hanviet": "THÍCH",
+    "on": "テキ",
+    "kun": "—",
+    "meaning": "Thích hợp, phù hợp",
+    "example": "適応（てきおう）— thích ứng"
+  },
+  {
+    "id": "k09",
+    "char": "般",
+    "hanviet": "BÀN",
+    "on": "ハン",
+    "kun": "—",
+    "meaning": "Chung, phổ biến",
+    "example": "一般的（いっぱんてき）— phổ biến"
+  },
+  {
+    "id": "k10",
+    "char": "総",
+    "hanviet": "TỔNG",
+    "on": "ソウ",
+    "kun": "—",
+    "meaning": "Tổng hợp, toàn bộ",
+    "example": "総合（そうごう）— tổng hợp"
+  },
+  {
+    "id": "k11",
+    "char": "企",
+    "hanviet": "XÍ",
+    "on": "キ",
+    "kun": "くわだてる",
+    "meaning": "Lên kế hoạch, doanh nghiệp",
+    "example": "企画（きかく）— kế hoạch"
+  },
+  {
+    "id": "k12",
+    "char": "案",
+    "hanviet": "ÁN",
+    "on": "アン",
+    "kun": "—",
+    "meaning": "Đề án, ý tưởng",
+    "example": "提案（ていあん）— đề xuất"
+  },
+  {
+    "id": "k13",
+    "char": "依",
+    "hanviet": "Ỷ",
+    "on": "イ",
+    "kun": "—",
+    "meaning": "Dựa vào, phụ thuộc",
+    "example": "依存（いぞん）— phụ thuộc"
+  },
+  {
+    "id": "k14",
+    "char": "頼",
+    "hanviet": "LẠI",
+    "on": "ライ",
+    "kun": "たのむ",
+    "meaning": "Nhờ vả, tin cậy",
+    "example": "信頼（しんらい）— tin cậy"
+  },
+  {
+    "id": "k15",
+    "char": "比",
+    "hanviet": "BÌ",
+    "on": "ヒ",
+    "kun": "くらべる",
+    "meaning": "So sánh",
+    "example": "対比（たいひ）— đối chiếu"
+  },
+  {
+    "id": "k16",
+    "char": "較",
+    "hanviet": "GIÁC",
+    "on": "カク",
+    "kun": "—",
+    "meaning": "So sánh",
+    "example": "比較（ひかく）— so sánh"
+  },
+  {
+    "id": "k17",
+    "char": "忙",
+    "hanviet": "MANG",
+    "on": "ボウ",
+    "kun": "いそがしい",
+    "meaning": "Bận rộn",
+    "example": "多忙（たぼう）— rất bận"
+  },
+  {
+    "id": "k18",
+    "char": "慣",
+    "hanviet": "QUÁN",
+    "on": "カン",
+    "kun": "なれる",
+    "meaning": "Quen, làm quen",
+    "example": "習慣（しゅうかん）— thói quen"
+  },
+  {
+    "id": "k19",
+    "char": "競",
+    "hanviet": "CẠNH",
+    "on": "キョウ",
+    "kun": "きそう",
+    "meaning": "Cạnh tranh, thi đấu",
+    "example": "競争（きょうそう）— cạnh tranh"
+  },
+  {
+    "id": "k20",
+    "char": "養",
+    "hanviet": "DƯỠNG",
+    "on": "ヨウ",
+    "kun": "やしなう",
+    "meaning": "Nuôi dưỡng",
+    "example": "栄養（えいよう）— dinh dưỡng"
+  },
+  {
+    "id": "k21",
+    "char": "兼",
+    "hanviet": "KIÊM",
+    "on": "ケン",
+    "kun": "かねる",
+    "meaning": "Kiêm nhiệm, kết hợp",
+    "example": "兼任（けんにん）— kiêm nhiệm"
+  },
+  {
+    "id": "k22",
+    "char": "尊",
+    "hanviet": "TÔN",
+    "on": "ソン",
+    "kun": "とうとぶ",
+    "meaning": "Tôn trọng, quý trọng",
+    "example": "尊敬（そんけい）— kính trọng"
+  },
+  {
+    "id": "k23",
+    "char": "敬",
+    "hanviet": "KÍNH",
+    "on": "ケイ",
+    "kun": "うやまう",
+    "meaning": "Kính trọng",
+    "example": "敬語（けいご）— kính ngữ"
+  },
+  {
+    "id": "k24",
+    "char": "申",
+    "hanviet": "THÂN",
+    "on": "シン",
+    "kun": "もうす",
+    "meaning": "Nói, trình bày, đăng ký",
+    "example": "申請（しんせい）— xin cấp phép"
+  },
+  {
+    "id": "k25",
+    "char": "参",
+    "hanviet": "THAM",
+    "on": "サン",
+    "kun": "まいる",
+    "meaning": "Tham gia, đến",
+    "example": "参加（さんか）— tham gia"
+  },
+  {
+    "id": "k26",
+    "char": "致",
+    "hanviet": "TRÍ",
+    "on": "チ",
+    "kun": "いたす",
+    "meaning": "Thực hiện, gây ra",
+    "example": "一致（いっち）— nhất trí"
+  },
+  {
+    "id": "k27",
+    "char": "召",
+    "hanviet": "TRIỆU",
+    "on": "ショウ",
+    "kun": "めす",
+    "meaning": "Triệu tập, gọi",
+    "example": "召集（しょうしゅう）— triệu tập"
+  },
+  {
+    "id": "k28",
+    "char": "拝",
+    "hanviet": "BÁI",
+    "on": "ハイ",
+    "kun": "おがむ",
+    "meaning": "Bái, kính cẩn",
+    "example": "拝見（はいけん）— xem (khiêm nhường)"
+  },
+  {
+    "id": "k29",
+    "char": "了",
+    "hanviet": "LIỄU",
+    "on": "リョウ",
+    "kun": "—",
+    "meaning": "Xong, hoàn tất",
+    "example": "完了（かんりょう）— hoàn thành"
+  },
+  {
+    "id": "k30",
+    "char": "承",
+    "hanviet": "THỪA",
+    "on": "ショウ",
+    "kun": "うけたまわる",
+    "meaning": "Tiếp nhận, chấp thuận",
+    "example": "承諾（しょうだく）— đồng ý"
+  },
+  {
+    "id": "k31",
+    "char": "伺",
+    "hanviet": "TÝ",
+    "on": "シ",
+    "kun": "うかがう",
+    "meaning": "Hỏi, đến thăm (khiêm nhường)",
+    "example": "伺う（うかがう）— hỏi, ghé thăm"
+  },
+  {
+    "id": "k32",
+    "char": "頂",
+    "hanviet": "ĐỈNH",
+    "on": "チョウ",
+    "kun": "いただく",
+    "meaning": "Đỉnh, nhận (khiêm nhường)",
+    "example": "頂戴（ちょうだい）— nhận"
+  }
+]

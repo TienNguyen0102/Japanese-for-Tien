@@ -1,39 +1,57 @@
-# Japanese for Tien 🇯🇵
+# Japanese for Tien 🇯🇵 — V1.2
 
-Website học tiếng Nhật N2 cá nhân, xây dựng bằng Next.js 15 + React 19 + TypeScript.
+Web học từ vựng, Kanji và ngữ pháp tiếng Nhật N2 cho mục đích cá nhân. Next.js 15, React 19, TypeScript.
 
-## Những chức năng đang có (V1.1)
+## Tình trạng
 
-- **Từ vựng:** 40 từ đã nhập từ Quyển 1; cách đọc, nghĩa và ví dụ.
-- **Kanji:** 32 chữ đã nhập từ Quyển 1; âm On/Kun, nghĩa, âm Hán Việt và từ ghép.
-- **Ngữ pháp:** 10 mẫu đã nhập từ Quyển 1; công thức, giải thích và ví dụ.
-- **Mục tiêu theo ngày:** 20 từ, 10 Kanji, 3 mẫu ngữ pháp. Từng phần được theo dõi độc lập.
-- **Lịch sử:** lưu lại hoạt động theo ngày, tổng số mục từng học, số câu đúng/tổng lượt trả lời.
-- **Bài kiểm tra:** trắc nghiệm chọn nghĩa, chọn cách đọc, điền mẫu và **tự gõ đáp án**.
-- **Ôn tập:** giữ danh sách câu sai và cho luyện lại.
+- Từ vựng: **40 mục** đã có trên web (chưa phải toàn bộ Quyển 1).
+- Kanji: **32 chữ** đã có trên web (chưa phải toàn bộ Quyển 1).
+- Ngữ pháp: **10 mẫu** đã có trên web (chưa phải toàn bộ Quyển 1).
+- Luyện tập trắc nghiệm + tự gõ, ôn câu sai, tiến độ 20/10/3/ngày độc lập, lịch sử trên trình duyệt.
 
-**Dữ liệu lưu bằng `localStorage` trên chính trình duyệt**. Chưa có tài khoản hay đồng bộ giữa các thiết bị. Nên tránh xóa dữ liệu trình duyệt nếu muốn giữ lịch sử.
+**Điểm mới V1.2:** Nội dung bài học tách khỏi giao diện thành `data/*.json`. Mẫu ngữ pháp mới có thể có câu điền chỗ trống riêng, không cần cập nhật danh sách hardcode trong giao diện. Có hướng dẫn xử lý PDF (`specs/learning-content.md`), công cụ tạo bản nháp cần đối chiếu PDF và công cụ nhập dữ liệu đã kiểm duyệt.
 
-Phiên bản V1.1 có cơ chế chuyển tiến độ V1 cũ (`jft-progress-v1`) sang cấu trúc V2 (`jft-progress-v2`) khi nâng cấp. Các câu hỏi làm sai cũ tiếp tục lưu nếu vẫn tìm được ID.
+## Cấu trúc thư mục
 
-## Cài và chạy
+```text
+app/                     Giao diện Next.js
+lib/data.ts              Kiểu dữ liệu + nguồn JSON cho web
+data/*.json              Dữ liệu đã duyệt, được đưa lên website
+data/manifest.json       Tệp nguồn và trạng thái nhập liệu
+specs/learning-content.md    Quy tắc trích xuất, kiểm duyệt và đưa lên web
+materials/               PDF nguồn — chỉ thêm khi repo Private
+scripts/extract_review.py    PDF -> bản nháp cần kiểm duyệt
+scripts/import-reviewed.mjs Bản đã duyệt -> data/*.json
+scripts/validate-content.mjs Kiểm tra định dạng/ID/trường bắt buộc
+.github/workflows/review-materials.yml  Tạo bản nháp qua GitHub Actions
+```
+
+## Cài, kiểm tra, chạy
 
 ```bash
 npm install
+npm run content:check
+npm run build
 npm run dev
 ```
 
-Mở `http://localhost:3000`. Kiểm tra bằng `npm run typecheck` và `npm run build`.
+Vercel tự build từ `main` sau khi được GitHub cấp quyền phù hợp. Không cần chạy Python để deploy. Site **không tự đọc PDF từ thư mục `materials/` khi truy cập**; chỉ đọc JSON đã duyệt qua `lib/data.ts`.
 
-## Triển khai
+## Nhập thêm từ PDF
 
-1. Upload **nội dung bên trong** thư mục này lên nhánh `main` của GitHub (không upload ZIP nguyên khối).
-2. Kết nối GitHub repository với Vercel; chọn Next.js và Root Directory `./` nếu các file `package.json`, `app`, `lib` ở gốc.
-3. Mỗi lần commit lên `main`, Vercel sẽ tự triển khai nếu cấu hình tự động deploy được bật.
+1. Chuyển repo sang **Private** trước khi upload tài liệu nguồn.
+2. Upload PDF vào `materials/` (đặt tên như danh sách trong `materials/README.md`).
+3. Trong GitHub Actions chọn **Extract materials for human review** → **Run workflow**, tải artifact `japanese-content-review-queue` (hoặc chạy Python script tương đương).
+4. AI hoặc người đối chiếu trực tiếp trang PDF; chuyển thành mảng JSON có đầy đủ trường, `reviewed: true` và `source: {"document":"...pdf", "page": 7}`.
+5. Nhập bằng lệnh `node scripts/import-reviewed.mjs --type vocabulary --input <file.json> --apply` (thay `vocabulary` bằng `kanji` / `grammar` theo từng bộ). Lệnh không tự ghi đè mục đã tồn tại.
+6. Chạy `npm run content:check`, commit `data/*.json` lên GitHub; Vercel triển khai bản mới.
 
-## Nguồn dữ liệu
+**Không tự động đưa nội dung chưa rà soát lên website**, tránh lỗi ký tự tiếng Nhật do PDF.
 
-- `[N2-HKI1][NP-TV-QUYỂN 1].pdf` — từ vựng và ngữ pháp.
-- `[N2-HKI1][KANJI - QUYỂN 1].pdf` — Hán tự.
+## Bảo toàn tiến độ
 
-Dữ liệu hiện mới được nhập **một phần** để kiểm tra UX và tính đúng đắn. Không tuyên bố đây là toàn bộ nội dung hai quyển. Những câu ví dụ rút ngắn/biên soạn cần được rà soát tiếp trước khi mở rộng toàn bộ tài liệu.
+Giữ ID cũ của từng mục. Tiến độ và lịch sử sử dụng `localStorage` trên thiết bị; chưa đồng bộ giữa thiết bị. Khi sang ngày, không xóa dữ liệu từng học. Nếu xóa storage của trình duyệt, lịch sử cá nhân sẽ mất.
+
+## Bản quyền
+
+Chỉ lưu PDF khi có quyền sử dụng phù hợp. Tránh phát tán tài liệu gốc và hàng đợi trích xuất công khai. Repo Private không biến tài liệu thành nội dung được phép tái phân phối.

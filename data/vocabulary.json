@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v01",
+    "word": "エントリーする",
+    "reading": "エントリーする",
+    "meaning": "Ứng tuyển, đăng ký dự tuyển",
+    "example": "いくつかの企業にエントリーした。"
+  },
+  {
+    "id": "v02",
+    "word": "アピールする",
+    "reading": "アピールする",
+    "meaning": "Thể hiện, làm nổi bật bản thân",
+    "example": "面接で自分をアピールする。"
+  },
+  {
+    "id": "v03",
+    "word": "対応する",
+    "reading": "たいおうする",
+    "meaning": "Đối ứng, xử lý, đáp lại",
+    "example": "面接の質問に対応する。"
+  },
+  {
+    "id": "v04",
+    "word": "内定",
+    "reading": "ないてい",
+    "meaning": "Quyết định tuyển dụng",
+    "example": "三つの会社から内定をもらった。"
+  },
+  {
+    "id": "v05",
+    "word": "辞退する",
+    "reading": "じたいする",
+    "meaning": "Từ chối",
+    "example": "第一志望以外は辞退した。"
+  },
+  {
+    "id": "v06",
+    "word": "志望する",
+    "reading": "しぼうする",
+    "meaning": "Có nguyện vọng, mong muốn ứng tuyển",
+    "example": "A社の営業を志望している。"
+  },
+  {
+    "id": "v07",
+    "word": "携わる",
+    "reading": "たずさわる",
+    "meaning": "Tham gia, làm công việc liên quan đến",
+    "example": "福祉の仕事に携わりたい。"
+  },
+  {
+    "id": "v08",
+    "word": "生かす",
+    "reading": "いかす",
+    "meaning": "Phát huy, tận dụng",
+    "example": "専門が生かせる仕事をしたい。"
+  },
+  {
+    "id": "v09",
+    "word": "動機",
+    "reading": "どうき",
+    "meaning": "Động cơ, lý do",
+    "example": "志望動機をうまく伝える。"
+  },
+  {
+    "id": "v10",
+    "word": "熱意",
+    "reading": "ねつい",
+    "meaning": "Sự nhiệt tình, nhiệt huyết",
+    "example": "仕事への熱意を伝える。"
+  },
+  {
+    "id": "v11",
+    "word": "協調する",
+    "reading": "きょうちょうする",
+    "meaning": "Hợp tác, hòa đồng",
+    "example": "同僚と協調する。"
+  },
+  {
+    "id": "v12",
+    "word": "肝心な",
+    "reading": "かんじんな",
+    "meaning": "Quan trọng, cốt yếu",
+    "example": "協調性が肝心だ。"
+  },
+  {
+    "id": "v13",
+    "word": "精一杯",
+    "reading": "せいいっぱい",
+    "meaning": "Hết sức mình",
+    "example": "精一杯頑張りたい。"
+  },
+  {
+    "id": "v14",
+    "word": "望ましい",
+    "reading": "のぞましい",
+    "meaning": "Đáng mong muốn",
+    "example": "語学のできる人が望ましい。"
+  },
+  {
+    "id": "v15",
+    "word": "心得る",
+    "reading": "こころえる",
+    "meaning": "Hiểu rõ, nhận thức được",
+    "example": "社会人としての心得を持つ。"
+  },
+  {
+    "id": "v16",
+    "word": "不問",
+    "reading": "ふもん",
+    "meaning": "Không yêu cầu, không xét đến",
+    "example": "経験不問と書いてある。"
+  },
+  {
+    "id": "v17",
+    "word": "制限",
+    "reading": "せいげん",
+    "meaning": "Giới hạn, hạn chế",
+    "example": "年齢の制限は書いていない。"
+  },
+  {
+    "id": "v18",
+    "word": "好ましい",
+    "reading": "このましい",
+    "meaning": "Được ưa chuộng, thích hợp",
+    "example": "黒のスーツが好ましい。"
+  },
+  {
+    "id": "v19",
+    "word": "公平な",
+    "reading": "こうへいな",
+    "meaning": "Công bằng",
+    "example": "採用は公平に決められる。"
+  },
+  {
+    "id": "v20",
+    "word": "せめて",
+    "reading": "せめて",
+    "meaning": "Ít nhất, tối thiểu",
+    "example": "せめて一社だけでも内定が欲しい。"
+  },
+  {
+    "id": "v21",
+    "word": "従業員",
+    "reading": "じゅうぎょういん",
+    "meaning": "Nhân viên, người lao động",
+    "example": "この会社の従業員は約1000人だ。"
+  },
+  {
+    "id": "v22",
+    "word": "重役",
+    "reading": "じゅうやく",
+    "meaning": "Lãnh đạo, cán bộ cấp cao",
+    "example": "重役と会う機会がない。"
+  },
+  {
+    "id": "v23",
+    "word": "人事",
+    "reading": "じんじ",
+    "meaning": "Nhân sự",
+    "example": "人事の担当者に呼ばれた。"
+  },
+  {
+    "id": "v24",
+    "word": "方針",
+    "reading": "ほうしん",
+    "meaning": "Phương châm, phương hướng",
+    "example": "社長が今後の方針を述べた。"
+  },
+  {
+    "id": "v25",
+    "word": "資本",
+    "reading": "しほん",
+    "meaning": "Vốn, tư bản",
+    "example": "会社が資本金を増やした。"
+  },
+  {
+    "id": "v26",
+    "word": "業績",
+    "reading": "ぎょうせき",
+    "meaning": "Thành tích, kết quả kinh doanh",
+    "example": "業績が伸びている。"
+  },
+  {
+    "id": "v27",
+    "word": "売れ行き",
+    "reading": "うれゆき",
+    "meaning": "Tình hình bán hàng, sức tiêu thụ",
+    "example": "この商品の売れ行きはいい。"
+  },
+  {
+    "id": "v28",
+    "word": "コスト",
+    "reading": "コスト",
+    "meaning": "Chi phí",
+    "example": "予想以上にコストがかかる。"
+  },
+  {
+    "id": "v29",
+    "word": "大手",
+    "reading": "おおて",
+    "meaning": "Công ty lớn, quy mô lớn",
+    "example": "大手ではないが有名な会社だ。"
+  },
+  {
+    "id": "v30",
+    "word": "民間",
+    "reading": "みんかん",
+    "meaning": "Tư nhân, dân sự",
+    "example": "民間の企業で働きたい。"
+  },
+  {
+    "id": "v31",
+    "word": "出世する",
+    "reading": "しゅっせする",
+    "meaning": "Thăng tiến, thành đạt",
+    "example": "出世して社長になりたい。"
+  },
+  {
+    "id": "v32",
+    "word": "転勤する",
+    "reading": "てんきんする",
+    "meaning": "Thuyên chuyển công tác trong cùng công ty",
+    "example": "うちの会社は転勤が多い。"
+  },
+  {
+    "id": "v33",
+    "word": "有給休暇",
+    "reading": "ゆうきゅうきゅうか",
+    "meaning": "Nghỉ phép có lương",
+    "example": "有給休暇が取りやすい。"
+  },
+  {
+    "id": "v34",
+    "word": "赴任する",
+    "reading": "ふにんする",
+    "meaning": "Đến nơi mới để nhận nhiệm vụ",
+    "example": "大阪支店へ赴任する。"
+  },
+  {
+    "id": "v35",
+    "word": "支給する",
+    "reading": "しきゅうする",
+    "meaning": "Chi trả, cấp phát",
+    "example": "給料は月末に支給される。"
+  },
+  {
+    "id": "v36",
+    "word": "得る",
+    "reading": "える",
+    "meaning": "Có được, đạt được",
+    "example": "上司の許可を得た。"
+  },
+  {
+    "id": "v37",
+    "word": "果たす",
+    "reading": "はたす",
+    "meaning": "Hoàn thành, thực hiện trọn",
+    "example": "責任を果たした。"
+  },
+  {
+    "id": "v38",
+    "word": "ビジネス",
+    "reading": "ビジネス",
+    "meaning": "Kinh doanh",
+    "example": "ビジネスチャンスをつかみたい。"
+  },
+  {
+    "id": "v39",
+    "word": "プロジェクト",
+    "reading": "プロジェクト",
+    "meaning": "Dự án",
+    "example": "大きなプロジェクトが始まる。"
+  },
+  {
+    "id": "v40",
+    "word": "組む",
+    "reading": "くむ",
+    "meaning": "Hợp tác, lập nhóm",
+    "example": "先輩とチームを組む。"
+  }
+]

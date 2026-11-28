@@ -1,96 +1,16 @@
-export type Vocab = { id:string; word:string; reading:string; meaning:string; example:string };
-export type Kanji = { id:string; char:string; hanviet:string; on:string; kun:string; meaning:string; example:string };
-export type Grammar = { id:string; pattern:string; meaning:string; usage:string; example:string; translation:string };
-// Dữ liệu khởi đầu đối chiếu Quyển 1: từ vựng trang 7–8; Kanji trang 3–5; ngữ pháp trang 12–14.
-// Các ví dụ rút ngắn là câu luyện tập biên soạn từ mục từ, không phải tất cả trích nguyên văn.
-export const vocabulary: Vocab[] = [
-  {id:"v01",word:"エントリーする",reading:"エントリーする",meaning:"Ứng tuyển, đăng ký dự tuyển",example:"いくつかの企業にエントリーした。"},
-  {id:"v02",word:"アピールする",reading:"アピールする",meaning:"Thể hiện, làm nổi bật bản thân",example:"面接で自分をアピールする。"},
-  {id:"v03",word:"対応する",reading:"たいおうする",meaning:"Đối ứng, xử lý, đáp lại",example:"面接の質問に対応する。"},
-  {id:"v04",word:"内定",reading:"ないてい",meaning:"Quyết định tuyển dụng",example:"三つの会社から内定をもらった。"},
-  {id:"v05",word:"辞退する",reading:"じたいする",meaning:"Từ chối",example:"第一志望以外は辞退した。"},
-  {id:"v06",word:"志望する",reading:"しぼうする",meaning:"Có nguyện vọng, mong muốn ứng tuyển",example:"A社の営業を志望している。"},
-  {id:"v07",word:"携わる",reading:"たずさわる",meaning:"Tham gia, làm công việc liên quan đến",example:"福祉の仕事に携わりたい。"},
-  {id:"v08",word:"生かす",reading:"いかす",meaning:"Phát huy, tận dụng",example:"専門が生かせる仕事をしたい。"},
-  {id:"v09",word:"動機",reading:"どうき",meaning:"Động cơ, lý do",example:"志望動機をうまく伝える。"},
-  {id:"v10",word:"熱意",reading:"ねつい",meaning:"Sự nhiệt tình, nhiệt huyết",example:"仕事への熱意を伝える。"},
-  {id:"v11",word:"協調する",reading:"きょうちょうする",meaning:"Hợp tác, hòa đồng",example:"同僚と協調する。"},
-  {id:"v12",word:"肝心な",reading:"かんじんな",meaning:"Quan trọng, cốt yếu",example:"協調性が肝心だ。"},
-  {id:"v13",word:"精一杯",reading:"せいいっぱい",meaning:"Hết sức mình",example:"精一杯頑張りたい。"},
-  {id:"v14",word:"望ましい",reading:"のぞましい",meaning:"Đáng mong muốn",example:"語学のできる人が望ましい。"},
-  {id:"v15",word:"心得る",reading:"こころえる",meaning:"Hiểu rõ, nhận thức được",example:"社会人としての心得を持つ。"},
-  {id:"v16",word:"不問",reading:"ふもん",meaning:"Không yêu cầu, không xét đến",example:"経験不問と書いてある。"},
-  {id:"v17",word:"制限",reading:"せいげん",meaning:"Giới hạn, hạn chế",example:"年齢の制限は書いていない。"},
-  {id:"v18",word:"好ましい",reading:"このましい",meaning:"Được ưa chuộng, thích hợp",example:"黒のスーツが好ましい。"},
-  {id:"v19",word:"公平な",reading:"こうへいな",meaning:"Công bằng",example:"採用は公平に決められる。"},
-  {id:"v20",word:"せめて",reading:"せめて",meaning:"Ít nhất, tối thiểu",example:"せめて一社だけでも内定が欲しい。"},
-
-  {id:"v21",word:"従業員",reading:"じゅうぎょういん",meaning:"Nhân viên, người lao động",example:"この会社の従業員は約1000人だ。"},
-  {id:"v22",word:"重役",reading:"じゅうやく",meaning:"Lãnh đạo, cán bộ cấp cao",example:"重役と会う機会がない。"},
-  {id:"v23",word:"人事",reading:"じんじ",meaning:"Nhân sự",example:"人事の担当者に呼ばれた。"},
-  {id:"v24",word:"方針",reading:"ほうしん",meaning:"Phương châm, phương hướng",example:"社長が今後の方針を述べた。"},
-  {id:"v25",word:"資本",reading:"しほん",meaning:"Vốn, tư bản",example:"会社が資本金を増やした。"},
-  {id:"v26",word:"業績",reading:"ぎょうせき",meaning:"Thành tích, kết quả kinh doanh",example:"業績が伸びている。"},
-  {id:"v27",word:"売れ行き",reading:"うれゆき",meaning:"Tình hình bán hàng, sức tiêu thụ",example:"この商品の売れ行きはいい。"},
-  {id:"v28",word:"コスト",reading:"コスト",meaning:"Chi phí",example:"予想以上にコストがかかる。"},
-  {id:"v29",word:"大手",reading:"おおて",meaning:"Công ty lớn, quy mô lớn",example:"大手ではないが有名な会社だ。"},
-  {id:"v30",word:"民間",reading:"みんかん",meaning:"Tư nhân, dân sự",example:"民間の企業で働きたい。"},
-  {id:"v31",word:"出世する",reading:"しゅっせする",meaning:"Thăng tiến, thành đạt",example:"出世して社長になりたい。"},
-  {id:"v32",word:"転勤する",reading:"てんきんする",meaning:"Thuyên chuyển công tác trong cùng công ty",example:"うちの会社は転勤が多い。"},
-  {id:"v33",word:"有給休暇",reading:"ゆうきゅうきゅうか",meaning:"Nghỉ phép có lương",example:"有給休暇が取りやすい。"},
-  {id:"v34",word:"赴任する",reading:"ふにんする",meaning:"Đến nơi mới để nhận nhiệm vụ",example:"大阪支店へ赴任する。"},
-  {id:"v35",word:"支給する",reading:"しきゅうする",meaning:"Chi trả, cấp phát",example:"給料は月末に支給される。"},
-  {id:"v36",word:"得る",reading:"える",meaning:"Có được, đạt được",example:"上司の許可を得た。"},
-  {id:"v37",word:"果たす",reading:"はたす",meaning:"Hoàn thành, thực hiện trọn",example:"責任を果たした。"},
-  {id:"v38",word:"ビジネス",reading:"ビジネス",meaning:"Kinh doanh",example:"ビジネスチャンスをつかみたい。"},
-  {id:"v39",word:"プロジェクト",reading:"プロジェクト",meaning:"Dự án",example:"大きなプロジェクトが始まる。"},
-  {id:"v40",word:"組む",reading:"くむ",meaning:"Hợp tác, lập nhóm",example:"先輩とチームを組む。"}
-];
-export const kanji: Kanji[] = [
-  {id:"k01",char:"就",hanviet:"TỰU",on:"シュウ",kun:"つく",meaning:"Nhậm chức, đảm nhận",example:"就職（しゅうしょく）— tìm việc"},
-  {id:"k02",char:"応",hanviet:"ỨNG",on:"オウ",kun:"こたえる",meaning:"Đáp ứng, phản hồi",example:"応援（おうえん）— cổ vũ"},
-  {id:"k03",char:"課",hanviet:"KHÓA",on:"カ",kun:"かす",meaning:"Bài, bộ phận, áp đặt",example:"課題（かだい）— đề tài"},
-  {id:"k04",char:"従",hanviet:"TÙNG",on:"ジュウ",kun:"したがう",meaning:"Tuân theo",example:"従業員（じゅうぎょういん）— nhân viên"},
-  {id:"k05",char:"採",hanviet:"THẢI / THÁI",on:"サイ",kun:"とる",meaning:"Tuyển dụng, lấy, hái",example:"採用（さいよう）— tuyển dụng"},
-  {id:"k06",char:"募",hanviet:"MỘ",on:"ボ",kun:"つのる",meaning:"Chiêu mộ, kêu gọi",example:"募集（ぼしゅう）— tuyển người"},
-  {id:"k07",char:"雇",hanviet:"CỐ",on:"コ",kun:"やとう",meaning:"Thuê, tuyển người",example:"解雇（かいこ）— sa thải"},
-  {id:"k08",char:"適",hanviet:"THÍCH",on:"テキ",kun:"—",meaning:"Thích hợp, phù hợp",example:"適応（てきおう）— thích ứng"},
-  {id:"k09",char:"般",hanviet:"BÀN",on:"ハン",kun:"—",meaning:"Chung, phổ biến",example:"一般的（いっぱんてき）— phổ biến"},
-  {id:"k10",char:"総",hanviet:"TỔNG",on:"ソウ",kun:"—",meaning:"Tổng hợp, toàn bộ",example:"総合（そうごう）— tổng hợp"},
-
-  {id:"k11",char:"企",hanviet:"XÍ",on:"キ",kun:"くわだてる",meaning:"Lên kế hoạch, doanh nghiệp",example:"企画（きかく）— kế hoạch"},
-  {id:"k12",char:"案",hanviet:"ÁN",on:"アン",kun:"—",meaning:"Đề án, ý tưởng",example:"提案（ていあん）— đề xuất"},
-  {id:"k13",char:"依",hanviet:"Ỷ",on:"イ",kun:"—",meaning:"Dựa vào, phụ thuộc",example:"依存（いぞん）— phụ thuộc"},
-  {id:"k14",char:"頼",hanviet:"LẠI",on:"ライ",kun:"たのむ",meaning:"Nhờ vả, tin cậy",example:"信頼（しんらい）— tin cậy"},
-  {id:"k15",char:"比",hanviet:"BÌ",on:"ヒ",kun:"くらべる",meaning:"So sánh",example:"対比（たいひ）— đối chiếu"},
-  {id:"k16",char:"較",hanviet:"GIÁC",on:"カク",kun:"—",meaning:"So sánh",example:"比較（ひかく）— so sánh"},
-  {id:"k17",char:"忙",hanviet:"MANG",on:"ボウ",kun:"いそがしい",meaning:"Bận rộn",example:"多忙（たぼう）— rất bận"},
-  {id:"k18",char:"慣",hanviet:"QUÁN",on:"カン",kun:"なれる",meaning:"Quen, làm quen",example:"習慣（しゅうかん）— thói quen"},
-  {id:"k19",char:"競",hanviet:"CẠNH",on:"キョウ",kun:"きそう",meaning:"Cạnh tranh, thi đấu",example:"競争（きょうそう）— cạnh tranh"},
-  {id:"k20",char:"養",hanviet:"DƯỠNG",on:"ヨウ",kun:"やしなう",meaning:"Nuôi dưỡng",example:"栄養（えいよう）— dinh dưỡng"},
-  {id:"k21",char:"兼",hanviet:"KIÊM",on:"ケン",kun:"かねる",meaning:"Kiêm nhiệm, kết hợp",example:"兼任（けんにん）— kiêm nhiệm"},
-  {id:"k22",char:"尊",hanviet:"TÔN",on:"ソン",kun:"とうとぶ",meaning:"Tôn trọng, quý trọng",example:"尊敬（そんけい）— kính trọng"},
-  {id:"k23",char:"敬",hanviet:"KÍNH",on:"ケイ",kun:"うやまう",meaning:"Kính trọng",example:"敬語（けいご）— kính ngữ"},
-  {id:"k24",char:"申",hanviet:"THÂN",on:"シン",kun:"もうす",meaning:"Nói, trình bày, đăng ký",example:"申請（しんせい）— xin cấp phép"},
-  {id:"k25",char:"参",hanviet:"THAM",on:"サン",kun:"まいる",meaning:"Tham gia, đến",example:"参加（さんか）— tham gia"},
-  {id:"k26",char:"致",hanviet:"TRÍ",on:"チ",kun:"いたす",meaning:"Thực hiện, gây ra",example:"一致（いっち）— nhất trí"},
-  {id:"k27",char:"召",hanviet:"TRIỆU",on:"ショウ",kun:"めす",meaning:"Triệu tập, gọi",example:"召集（しょうしゅう）— triệu tập"},
-  {id:"k28",char:"拝",hanviet:"BÁI",on:"ハイ",kun:"おがむ",meaning:"Bái, kính cẩn",example:"拝見（はいけん）— xem (khiêm nhường)"},
-  {id:"k29",char:"了",hanviet:"LIỄU",on:"リョウ",kun:"—",meaning:"Xong, hoàn tất",example:"完了（かんりょう）— hoàn thành"},
-  {id:"k30",char:"承",hanviet:"THỪA",on:"ショウ",kun:"うけたまわる",meaning:"Tiếp nhận, chấp thuận",example:"承諾（しょうだく）— đồng ý"},
-  {id:"k31",char:"伺",hanviet:"TÝ",on:"シ",kun:"うかがう",meaning:"Hỏi, đến thăm (khiêm nhường)",example:"伺う（うかがう）— hỏi, ghé thăm"},
-  {id:"k32",char:"頂",hanviet:"ĐỈNH",on:"チョウ",kun:"いただく",meaning:"Đỉnh, nhận (khiêm nhường)",example:"頂戴（ちょうだい）— nhận"}
-];
-export const grammar: Grammar[] = [
-  {id:"g01",pattern:"〜につき",meaning:"Vì, bởi vì…",usage:"Danh từ + につき. Cách nói trang trọng, thường gặp trong thông báo bằng văn bản.",example:"本日は定休日につき、お休みです。",translation:"Vì hôm nay là ngày nghỉ định kỳ nên cửa hàng nghỉ."},
-  {id:"g02",pattern:"〜を問わず",meaning:"Bất kể, không phân biệt…",usage:"Danh từ + を問わず. Thường dùng với tuổi tác, quốc tịch hoặc cặp từ đối lập.",example:"年齢を問わず、誰でも参加できます。",translation:"Bất kể tuổi tác, ai cũng có thể tham gia."},
-  {id:"g03",pattern:"〜にもかかわらず",meaning:"Mặc dù… nhưng…",usage:"Dùng khi thực tế trái với điều được dự đoán từ hoàn cảnh, thường thể hiện sự ngạc nhiên hoặc bất mãn.",example:"毎日遊んでいたにもかかわらず、テストで100点を取った。",translation:"Mặc dù ngày nào cũng chơi nhưng đã đạt 100 điểm."},
-
-  {id:"g04",pattern:"〜に応じて",meaning:"Tùy theo, đáp ứng tương ứng với…",usage:"Danh từ + に応じて / に応じた + danh từ. Chọn hành động phù hợp điều kiện hoặc yêu cầu.",example:"時代の変化に応じて、考え方も変わる。",translation:"Cách suy nghĩ cũng thay đổi theo biến chuyển của thời đại."},
-  {id:"g05",pattern:"〜にかかわらず",meaning:"Bất kể, không liên quan đến…",usage:"Danh từ hoặc cặp phủ định/khẳng định + にかかわらず. Dù điều kiện thế nào thì kết quả vẫn đúng.",example:"経験のあるなしにかかわらず、誰でも参加できる。",translation:"Bất kể có kinh nghiệm hay không, ai cũng được tham gia."},
-  {id:"g06",pattern:"お・ご〜願う",meaning:"Xin vui lòng…",usage:"お + động từ dạng ます bỏ ます + 願う; hoặc ご + danh từ Hán Nhật + 願う. Cách nhờ vả lịch sự.",example:"書類を作成したので、ご確認願います。",translation:"Tôi đã chuẩn bị tài liệu, xin vui lòng kiểm tra."},
-  {id:"g07",pattern:"お・ご〜申し上げる",meaning:"Tôi xin được… (khiêm nhường)",usage:"お + động từ dạng ます bỏ ます + 申し上げる hoặc ご + danh từ Hán Nhật + 申し上げる.",example:"今回の結果について、ご報告申し上げます。",translation:"Tôi xin được báo cáo kết quả lần này."},
-  {id:"g08",pattern:"〜ばと思う",meaning:"Mong rằng, giá mà…",usage:"Động từ thể ば / tính từ dạng điều kiện + と思う. Nêu mong muốn nhẹ nhàng, lịch sự.",example:"お時間があるときにご返信いただければと思います。",translation:"Mong anh/chị phản hồi khi có thời gian."},
-  {id:"g09",pattern:"〜ながら（も）",meaning:"Mặc dù… nhưng…",usage:"Động từ dạng ます bỏ ます + ながら（も）. Diễn tả hai sự việc trái kỳ vọng.",example:"知っていながら、何も言わなかった。",translation:"Mặc dù biết nhưng đã không nói gì."},
-  {id:"g10",pattern:"〜つつ（も）",meaning:"Dù… nhưng…",usage:"Động từ dạng ます bỏ ます + つつ（も）. Dạng văn viết biểu thị sự đối lập.",example:"悪いと知りつつも、やめられなかった。",translation:"Dù biết là không tốt nhưng vẫn không bỏ được."}
-];
+/**
+ * Dữ liệu website được nạp từ các file JSON đã kiểm tra tại data/.
+ * KHÔNG đọc PDF trực tiếp trong trình duyệt hoặc trong lần deploy.
+ * Luồng nhập liệu: materials/ -> scripts/extract_review.py ->
+ * .generated/review-queue.json -> người duyệt -> scripts/import_reviewed.mjs -> data/*.json
+ */
+import vocabJson from "@/data/vocabulary.json";
+import kanjiJson from "@/data/kanji.json";
+import grammarJson from "@/data/grammar.json";
+export type Origin = {document: string; page: number};
+export type Vocab = {id:string;word:string;reading:string;meaning:string;example:string;source?:Origin};
+export type Kanji = {id:string;char:string;hanviet:string;on:string;kun:string;meaning:string;example:string;source?:Origin};
+export type Grammar = {id:string;pattern:string;meaning:string;usage:string;example:string;translation:string;exercise?:{prompt:string;answer:string;alternatives?:string[]};source?:Origin};
+export const vocabulary: Vocab[] = vocabJson;
+export const kanji: Kanji[] = kanjiJson;
+export const grammar: Grammar[] = grammarJson;
