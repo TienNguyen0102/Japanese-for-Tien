@@ -6,7 +6,15 @@
     "on": "シュウ",
     "kun": "つく",
     "meaning": "Nhậm chức, đảm nhận",
-    "example": "就職（しゅうしょく）— tìm việc"
+    "example": "就職（しゅうしょく）— tìm việc",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 4
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k02",
@@ -15,7 +23,15 @@
     "on": "オウ",
     "kun": "こたえる",
     "meaning": "Đáp ứng, phản hồi",
-    "example": "応援（おうえん）— cổ vũ"
+    "example": "応援（おうえん）— cổ vũ",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 4
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k03",
@@ -24,7 +40,15 @@
     "on": "カ",
     "kun": "かす",
     "meaning": "Bài, bộ phận, áp đặt",
-    "example": "課題（かだい）— đề tài"
+    "example": "課題（かだい）— đề tài",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 4
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k04",
@@ -33,7 +57,15 @@
     "on": "ジュウ",
     "kun": "したがう",
     "meaning": "Tuân theo",
-    "example": "従業員（じゅうぎょういん）— nhân viên"
+    "example": "従業員（じゅうぎょういん）— nhân viên",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 5
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k05",
@@ -42,7 +74,15 @@
     "on": "サイ",
     "kun": "とる",
     "meaning": "Tuyển dụng, lấy, hái",
-    "example": "採用（さいよう）— tuyển dụng"
+    "example": "採用（さいよう）— tuyển dụng",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 5
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k06",
@@ -51,7 +91,15 @@
     "on": "ボ",
     "kun": "つのる",
     "meaning": "Chiêu mộ, kêu gọi",
-    "example": "募集（ぼしゅう）— tuyển người"
+    "example": "募集（ぼしゅう）— tuyển người",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 6
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k07",
@@ -60,7 +108,15 @@
     "on": "コ",
     "kun": "やとう",
     "meaning": "Thuê, tuyển người",
-    "example": "解雇（かいこ）— sa thải"
+    "example": "解雇（かいこ）— sa thải",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 6
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k08",
@@ -69,7 +125,15 @@
     "on": "テキ",
     "kun": "—",
     "meaning": "Thích hợp, phù hợp",
-    "example": "適応（てきおう）— thích ứng"
+    "example": "適応（てきおう）— thích ứng",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 6
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k09",
@@ -78,7 +142,15 @@
     "on": "ハン",
     "kun": "—",
     "meaning": "Chung, phổ biến",
-    "example": "一般的（いっぱんてき）— phổ biến"
+    "example": "一般的（いっぱんてき）— phổ biến",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 6
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k10",
@@ -87,7 +159,15 @@
     "on": "ソウ",
     "kun": "—",
     "meaning": "Tổng hợp, toàn bộ",
-    "example": "総合（そうごう）— tổng hợp"
+    "example": "総合（そうごう）— tổng hợp",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k11",
@@ -96,7 +176,15 @@
     "on": "キ",
     "kun": "くわだてる",
     "meaning": "Lên kế hoạch, doanh nghiệp",
-    "example": "企画（きかく）— kế hoạch"
+    "example": "企画（きかく）— kế hoạch",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k12",
@@ -105,7 +193,15 @@
     "on": "アン",
     "kun": "—",
     "meaning": "Đề án, ý tưởng",
-    "example": "提案（ていあん）— đề xuất"
+    "example": "提案（ていあん）— đề xuất",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k13",
@@ -114,7 +210,17 @@
     "on": "イ",
     "kun": "—",
     "meaning": "Dựa vào, phụ thuộc",
-    "example": "依存（いぞん）— phụ thuộc"
+    "example": "依存（いぞん）— phụ thuộc",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "hanviet_missing"
+    ]
   },
   {
     "id": "k14",
@@ -123,7 +229,15 @@
     "on": "ライ",
     "kun": "たのむ",
     "meaning": "Nhờ vả, tin cậy",
-    "example": "信頼（しんらい）— tin cậy"
+    "example": "信頼（しんらい）— tin cậy",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k15",
@@ -132,7 +246,15 @@
     "on": "ヒ",
     "kun": "くらべる",
     "meaning": "So sánh",
-    "example": "対比（たいひ）— đối chiếu"
+    "example": "対比（たいひ）— đối chiếu",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k16",
@@ -141,7 +263,15 @@
     "on": "カク",
     "kun": "—",
     "meaning": "So sánh",
-    "example": "比較（ひかく）— so sánh"
+    "example": "比較（ひかく）— so sánh",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k17",
@@ -150,7 +280,15 @@
     "on": "ボウ",
     "kun": "いそがしい",
     "meaning": "Bận rộn",
-    "example": "多忙（たぼう）— rất bận"
+    "example": "多忙（たぼう）— rất bận",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k18",
@@ -159,7 +297,15 @@
     "on": "カン",
     "kun": "なれる",
     "meaning": "Quen, làm quen",
-    "example": "習慣（しゅうかん）— thói quen"
+    "example": "習慣（しゅうかん）— thói quen",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k19",
@@ -168,7 +314,15 @@
     "on": "キョウ",
     "kun": "きそう",
     "meaning": "Cạnh tranh, thi đấu",
-    "example": "競争（きょうそう）— cạnh tranh"
+    "example": "競争（きょうそう）— cạnh tranh",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k20",
@@ -177,7 +331,15 @@
     "on": "ヨウ",
     "kun": "やしなう",
     "meaning": "Nuôi dưỡng",
-    "example": "栄養（えいよう）— dinh dưỡng"
+    "example": "栄養（えいよう）— dinh dưỡng",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k21",
@@ -186,7 +348,15 @@
     "on": "ケン",
     "kun": "かねる",
     "meaning": "Kiêm nhiệm, kết hợp",
-    "example": "兼任（けんにん）— kiêm nhiệm"
+    "example": "兼任（けんにん）— kiêm nhiệm",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k22",
@@ -195,7 +365,15 @@
     "on": "ソン",
     "kun": "とうとぶ",
     "meaning": "Tôn trọng, quý trọng",
-    "example": "尊敬（そんけい）— kính trọng"
+    "example": "尊敬（そんけい）— kính trọng",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k23",
@@ -204,7 +382,15 @@
     "on": "ケイ",
     "kun": "うやまう",
     "meaning": "Kính trọng",
-    "example": "敬語（けいご）— kính ngữ"
+    "example": "敬語（けいご）— kính ngữ",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k24",
@@ -213,7 +399,15 @@
     "on": "シン",
     "kun": "もうす",
     "meaning": "Nói, trình bày, đăng ký",
-    "example": "申請（しんせい）— xin cấp phép"
+    "example": "申請（しんせい）— xin cấp phép",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k25",
@@ -222,7 +416,15 @@
     "on": "サン",
     "kun": "まいる",
     "meaning": "Tham gia, đến",
-    "example": "参加（さんか）— tham gia"
+    "example": "参加（さんか）— tham gia",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k26",
@@ -231,7 +433,15 @@
     "on": "チ",
     "kun": "いたす",
     "meaning": "Thực hiện, gây ra",
-    "example": "一致（いっち）— nhất trí"
+    "example": "一致（いっち）— nhất trí",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k27",
@@ -240,7 +450,15 @@
     "on": "ショウ",
     "kun": "めす",
     "meaning": "Triệu tập, gọi",
-    "example": "召集（しょうしゅう）— triệu tập"
+    "example": "召集（しょうしゅう）— triệu tập",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k28",
@@ -249,7 +467,15 @@
     "on": "ハイ",
     "kun": "おがむ",
     "meaning": "Bái, kính cẩn",
-    "example": "拝見（はいけん）— xem (khiêm nhường)"
+    "example": "拝見（はいけん）— xem (khiêm nhường)",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k29",
@@ -258,7 +484,15 @@
     "on": "リョウ",
     "kun": "—",
     "meaning": "Xong, hoàn tất",
-    "example": "完了（かんりょう）— hoàn thành"
+    "example": "完了（かんりょう）— hoàn thành",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k30",
@@ -267,7 +501,15 @@
     "on": "ショウ",
     "kun": "うけたまわる",
     "meaning": "Tiếp nhận, chấp thuận",
-    "example": "承諾（しょうだく）— đồng ý"
+    "example": "承諾（しょうだく）— đồng ý",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 13
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "k31",
@@ -276,7 +518,17 @@
     "on": "シ",
     "kun": "うかがう",
     "meaning": "Hỏi, đến thăm (khiêm nhường)",
-    "example": "伺う（うかがう）— hỏi, ghé thăm"
+    "example": "伺う（うかがう）— hỏi, ghé thăm",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 13
+    },
+    "reviewed": false,
+    "issues": [
+      "hanviet_missing"
+    ]
   },
   {
     "id": "k32",
@@ -285,6 +537,1750 @@
     "on": "チョウ",
     "kun": "いただく",
     "meaning": "Đỉnh, nhận (khiêm nhường)",
-    "example": "頂戴（ちょうだい）— nhận"
+    "example": "頂戴（ちょうだい）— nhận",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 13
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k033",
+    "char": "妊",
+    "hanviet": "NHÂM",
+    "on": "ニン",
+    "kun": "—",
+    "meaning": "người đang mang thai",
+    "example": "→妊婦に席を譲る",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 14
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k034",
+    "char": "娠",
+    "hanviet": "THẦN",
+    "on": "シン",
+    "kun": "—",
+    "meaning": "sự mang thai(=壊妊 )",
+    "example": "→妊娠3ヶ月",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 14
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k035",
+    "char": "双",
+    "hanviet": "SONG",
+    "on": "ソウ",
+    "kun": "ふた",
+    "meaning": "sinh đôi",
+    "example": "→双子の兄弟",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 14
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k036",
+    "char": "誕",
+    "hanviet": "ĐẢN",
+    "on": "タン",
+    "kun": "—",
+    "meaning": "(sự) ra đời (→誕生日 )",
+    "example": "→お子さんの誕生",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 14
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k037",
+    "char": "脈",
+    "hanviet": "MẠCH",
+    "on": "ミャク",
+    "kun": "—",
+    "meaning": "mạch, nhịp",
+    "example": "→脈を取る",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 15
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k038",
+    "char": "拍",
+    "hanviet": "PHÁCH",
+    "on": "ハク・ヒョウ",
+    "kun": "—",
+    "meaning": "nhịp đập",
+    "example": "→脈拍が速い",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 15
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k039",
+    "char": "孫",
+    "hanviet": "TÔN",
+    "on": "ソン",
+    "kun": "まご",
+    "meaning": "cháu (nội/ngoại)",
+    "example": "→孫が生まれたところ",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 16
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k040",
+    "char": "封",
+    "hanviet": "PHONG",
+    "on": "フウ・ホウ",
+    "kun": "—",
+    "meaning": "sự niêm phong thư",
+    "example": "→封を切る",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 16
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k041",
+    "char": "筒",
+    "hanviet": "ĐỒNG",
+    "on": "トウ",
+    "kun": "つつ",
+    "meaning": "chế độ phong kiến",
+    "example": "→竹の筒に花を生ける",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 16
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k042",
+    "char": "宛",
+    "hanviet": "UYỂN",
+    "on": "",
+    "kun": "あて",
+    "meaning": "địa chỉ người nhận (=宛名 )",
+    "example": "→宛先を間違う",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 17
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k043",
+    "char": "菓",
+    "hanviet": "QUẢ",
+    "on": "カ",
+    "kun": "—",
+    "meaning": "bánh kẹo",
+    "example": "→和菓子",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 17
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k044",
+    "char": "周",
+    "hanviet": "CHU",
+    "on": "シュウ",
+    "kun": "まわ・り",
+    "meaning": "xung quanh(=周辺、周囲)",
+    "example": "→池の周りを散歩する",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 18
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k045",
+    "char": "囲",
+    "hanviet": "VI",
+    "on": "イ",
+    "kun": "かこ・む・かこ・う",
+    "meaning": "vây quanh",
+    "example": "→みんなでテーブルを囲んで座る",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 18
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k046",
+    "char": "協",
+    "hanviet": "HIỆP",
+    "on": "キョウ",
+    "kun": "—",
+    "meaning": "hợp tác",
+    "example": "→リーダーに協力する",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 19
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k047",
+    "char": "共",
+    "hanviet": "CỘNG",
+    "on": "キョウ",
+    "kun": "とも",
+    "meaning": "cùng nhau",
+    "example": "→共に生きる",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 19
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k048",
+    "char": "我",
+    "hanviet": "NGÃ",
+    "on": "ガ",
+    "kun": "われ・わ",
+    "meaning": "chúng tôi, chúng ta",
+    "example": "→我々は今何を成すべきだろうか",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k049",
+    "char": "援",
+    "hanviet": "VIÊN",
+    "on": "エン",
+    "kun": "—",
+    "meaning": "cổ vũ",
+    "example": "→ベトナムチームを応援する",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k050",
+    "char": "精",
+    "hanviet": "TINH",
+    "on": "セイ・ショウ",
+    "kun": "—",
+    "meaning": "tinh thần",
+    "example": "→強い精神を持つ",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k051",
+    "char": "抱",
+    "hanviet": "BÃO",
+    "on": "ホウ",
+    "kun": "だく・いだく・かかえる",
+    "meaning": "ôm (=抱きしめる)",
+    "example": "→母を抱く",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k052",
+    "char": "氏",
+    "hanviet": "THỊ",
+    "on": "シ",
+    "kun": "うじ",
+    "meaning": "dòng họ, xuất thân",
+    "example": "→氏より育ち",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k053",
+    "char": "僕",
+    "hanviet": "PHÓ",
+    "on": "ボク",
+    "kun": "—",
+    "meaning": "tôi/tớ (nam giới thường dùng, mang nghĩa thân",
+    "example": "→君と僕",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k054",
+    "char": "僚",
+    "hanviet": "LIÊU",
+    "on": "リョウ",
+    "kun": "—",
+    "meaning": "đồng nghiệp",
+    "example": "→僕と田中さんは同僚同士だ",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k055",
+    "char": "輩",
+    "hanviet": "BỐI",
+    "on": "ハイ",
+    "kun": "—",
+    "meaning": "đàn anh đi trước(><後輩:đàn em)",
+    "example": "→松本先輩",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k056",
+    "char": "誰",
+    "hanviet": "THÙY",
+    "on": "",
+    "kun": "だれ",
+    "meaning": "ai",
+    "example": "→あの人は誰ですか?",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k057",
+    "char": "届",
+    "hanviet": "GIỚI",
+    "on": "",
+    "kun": "とど・く・とど・ける",
+    "meaning": "đến nơi (đồ vật)",
+    "example": "→荷物が届いた",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k058",
+    "char": "券",
+    "hanviet": "KHOÁN",
+    "on": "ケン",
+    "kun": "—",
+    "meaning": "vé, phiếu",
+    "example": "→入場券",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k059",
+    "char": "贈",
+    "hanviet": "TẶNG",
+    "on": "ゾウ",
+    "kun": "おく・る",
+    "meaning": "tặng",
+    "example": "→贈答品を贈る",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k060",
+    "char": "畳",
+    "hanviet": "ĐIỆP",
+    "on": "ジョウ",
+    "kun": "たた・む・たたみ",
+    "meaning": "gấp",
+    "example": "→服を畳む",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k061",
+    "char": "床",
+    "hanviet": "SÀNG",
+    "on": "ショウ",
+    "kun": "とこ・ゆか",
+    "meaning": "sàn nhà",
+    "example": "→モップで床をふく",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k062",
+    "char": "軒",
+    "hanviet": "HIÊN",
+    "on": "ケン",
+    "kun": "のき",
+    "meaning": "mái hiên(=軒下 )",
+    "example": "→軒先の下で雨宿りしている",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k063",
+    "char": "玄",
+    "hanviet": "HUYỀN",
+    "on": "ゲン",
+    "kun": "くろ",
+    "meaning": "chuyên gia (><素人 :người nghiệp dư)",
+    "example": "→彼は玄人だ",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k064",
+    "char": "壁",
+    "hanviet": "BÍCH",
+    "on": "ヘキ",
+    "kun": "かべ",
+    "meaning": "bức tường",
+    "example": "→壁に絵をかける",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k065",
+    "char": "廊",
+    "hanviet": "LANG",
+    "on": "ロウ",
+    "kun": "—",
+    "meaning": "hành lang (=回廊 )",
+    "example": "→廊下を走る",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k066",
+    "char": "寮",
+    "hanviet": "LIÊU",
+    "on": "リョウ",
+    "kun": "—",
+    "meaning": "ký túc xá",
+    "example": "→会社の寮に住んでいる",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k067",
+    "char": "隣",
+    "hanviet": "LÂN",
+    "on": "リン",
+    "kun": "となり",
+    "meaning": "bên cạnh",
+    "example": "→山田さんの家は病院の隣だ",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k068",
+    "char": "敷",
+    "hanviet": "PHU",
+    "on": "フ",
+    "kun": "し・く",
+    "meaning": "trải ra",
+    "example": "→布団を敷く",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k069",
+    "char": "狭",
+    "hanviet": "HIỆP",
+    "on": "キョウ",
+    "kun": "せば・まる・せば・める",
+    "meaning": "hẹp lại",
+    "example": "→道が狭まる",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k070",
+    "char": "荘",
+    "hanviet": "TRANG",
+    "on": "ソウ",
+    "kun": "—",
+    "meaning": "nhà nghỉ dưỡng",
+    "example": "→夏休みの別荘に行く",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k071",
+    "char": "劇",
+    "hanviet": "KỊCH",
+    "on": "ゲキ",
+    "kun": "—",
+    "meaning": "vở kịch (Þ劇場 :nhà hát kịch)",
+    "example": "→劇場へ演劇を見に行く",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 28
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k072",
+    "char": "堂",
+    "hanviet": "ĐƯỜNG",
+    "on": "ドウ",
+    "kun": "—",
+    "meaning": "nhà ăn",
+    "example": "→食堂で昼ご飯を食べる",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 28
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k073",
+    "char": "展",
+    "hanviet": "TRIỂN",
+    "on": "テン",
+    "kun": "—",
+    "meaning": "trưng bày (Þ展示会 :buổi",
+    "example": "→作品を展示する",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 28
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k074",
+    "char": "宗",
+    "hanviet": "TÔNG",
+    "on": "シュウ・ソウ",
+    "kun": "—",
+    "meaning": "tôn giáo",
+    "example": "→宗教を信仰する",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 29
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k075",
+    "char": "恵",
+    "hanviet": "HUỆ",
+    "on": "ケイ・エ",
+    "kun": "めぐ・む",
+    "meaning": "cho, ban cho",
+    "example": "→お金を恵む",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 29
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k076",
+    "char": "販",
+    "hanviet": "PHIẾN",
+    "on": "ハン",
+    "kun": "—",
+    "meaning": "buôn bán",
+    "example": "→新商品を販売する",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 29
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k077",
+    "char": "購",
+    "hanviet": "CẤU",
+    "on": "コウ",
+    "kun": "—",
+    "meaning": "mua vào",
+    "example": "→製品を大量に購入しゅる",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k078",
+    "char": "値",
+    "hanviet": "TRỊ",
+    "on": "チ",
+    "kun": "あたい・ね",
+    "meaning": "xứng đáng",
+    "example": "→彼は尊重に値する",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k079",
+    "char": "額",
+    "hanviet": "NGẠCH",
+    "on": "ガク",
+    "kun": "ひたい",
+    "meaning": "trán",
+    "example": "→額にしわがある",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k080",
+    "char": "財",
+    "hanviet": "TÀI",
+    "on": "ザイ・サイ",
+    "kun": "—",
+    "meaning": "tài sản",
+    "example": "→財産を失う",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k081",
+    "char": "納",
+    "hanviet": "NẠP",
+    "on": "ノウ・ナッ・ナ",
+    "kun": "おさ・める・おさ・まる",
+    "meaning": "nộp",
+    "example": "→税金を納める",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k082",
+    "char": "減",
+    "hanviet": "GIẢM",
+    "on": "ゲン",
+    "kun": "へ・る・へ・らす",
+    "meaning": "giảm",
+    "example": "→子供の数が減るばかりだ",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k083",
+    "char": "損",
+    "hanviet": "TỔN",
+    "on": "ソン",
+    "kun": "そこ・なう・そこ・ねる",
+    "meaning": "làm tổn hại (=損 ねる)",
+    "example": "→健康を損なう",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 32
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k084",
+    "char": "拡",
+    "hanviet": "KHUẾCH",
+    "on": "カク",
+    "kun": "—",
+    "meaning": "phóng to, mở rộng (=拡張 、",
+    "example": "→地図を拡大する",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 32
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k085",
+    "char": "縮",
+    "hanviet": "SÚC",
+    "on": "シュク",
+    "kun": "ちぢ・む・ちぢ・まる",
+    "meaning": "co rút lại",
+    "example": "→セータが縮む",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 32
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k086",
+    "char": "泉",
+    "hanviet": "TUYỀN",
+    "on": "セン",
+    "kun": "いずみ",
+    "meaning": "suối",
+    "example": "→泉が流れている",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k087",
+    "char": "源",
+    "hanviet": "NGUYÊN",
+    "on": "ゲン",
+    "kun": "みなもと",
+    "meaning": "nguồn",
+    "example": "→この川の源は山中湖だ",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k088",
+    "char": "沈",
+    "hanviet": "TRẦM",
+    "on": "チン",
+    "kun": "しず・む・しず・める",
+    "meaning": "lặn, chìm, chìm đắm (=沈没 )",
+    "example": "→太陽が沈む",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k089",
+    "char": "井",
+    "hanviet": "TỈNH",
+    "on": "ショウ・セイ",
+    "kun": "い",
+    "meaning": "giếng (Þ井戶水 :nước giếng)",
+    "example": "→井戶を掘る",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k090",
+    "char": "沢",
+    "hanviet": "TRẠCH",
+    "on": "タク",
+    "kun": "さわ",
+    "meaning": "thành thị",
+    "example": "→沢を登る",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k091",
+    "char": "詰",
+    "hanviet": "CẬT",
+    "on": "キツ",
+    "kun": "つ・まる・つ・める",
+    "meaning": "bị nghẹt",
+    "example": "→鼻が詰まる",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k092",
+    "char": "瓶",
+    "hanviet": "BÌNH",
+    "on": "ビン",
+    "kun": "—",
+    "meaning": "lọ hoa (Þビール瓶 :chai bia、ガラス",
+    "example": "→机の上に花瓶が飾ってある",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k093",
+    "char": "粒",
+    "hanviet": "LẠP",
+    "on": "リュウ",
+    "kun": "つぶ",
+    "meaning": "đồ đóng chai",
+    "example": "→雪の粒",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k094",
+    "char": "酢",
+    "hanviet": "TẠC",
+    "on": "サク",
+    "kun": "す",
+    "meaning": "giấm (Þ甘酢 :giấm ngọt)",
+    "example": "→酢を入れる",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k095",
+    "char": "糖",
+    "hanviet": "ĐƯỜNG",
+    "on": "トウ",
+    "kun": "—",
+    "meaning": "a xít axetic",
+    "example": "→砂糖を入れる",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k096",
+    "char": "辛",
+    "hanviet": "TÂN",
+    "on": "シン",
+    "kun": "から・い・つら・い",
+    "meaning": "cay",
+    "example": "→辛い食べ物は美味しい",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k097",
+    "char": "刷",
+    "hanviet": "XOÁT",
+    "on": "サツ",
+    "kun": "す・る",
+    "meaning": "in (=印刷 する)",
+    "example": "→新聞を刷る",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k098",
+    "char": "枠",
+    "hanviet": "KHUNG",
+    "on": "",
+    "kun": "わく",
+    "meaning": "khung (Þ窓枠 :khung cửa sổ)",
+    "example": "→枠に写真を入れる",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k099",
+    "char": "縦",
+    "hanviet": "TÚNG",
+    "on": "ジュウ",
+    "kun": "たて",
+    "meaning": "chiều dọc (Þ縦書 き:viết theo chiều dọc)",
+    "example": "→頭を縦に振る",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k100",
+    "char": "斜",
+    "hanviet": "TÀ",
+    "on": "シャ",
+    "kun": "なな・め",
+    "meaning": "nghiêng, xéo",
+    "example": "→斜め後ろの席",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k101",
+    "char": "端",
+    "hanviet": "ĐOAN",
+    "on": "タン",
+    "kun": "はし・は",
+    "meaning": "mép",
+    "example": "→橋の端を歩く",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 37
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k102",
+    "char": "隅",
+    "hanviet": "NGUNG",
+    "on": "グウ",
+    "kun": "すみ",
+    "meaning": "góc",
+    "example": "→部屋の隅",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 37
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k103",
+    "char": "含",
+    "hanviet": "HÀM",
+    "on": "ガン",
+    "kun": "ふく・む・ふく・める",
+    "meaning": "ngậm, bao gồm",
+    "example": "→口に水を含む",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k104",
+    "char": "混",
+    "hanviet": "HỖN",
+    "on": "コン",
+    "kun": "ま・じる・ま・ざる",
+    "meaning": "lẫn lộn",
+    "example": "→米の中に⻨が混じっている",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k105",
+    "char": "溶",
+    "hanviet": "DONG",
+    "on": "ヨウ",
+    "kun": "と・ける・と・かす",
+    "meaning": "tan",
+    "example": "→氷が溶けた",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 39
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k106",
+    "char": "汁",
+    "hanviet": "TRẤP",
+    "on": "ジュウ",
+    "kun": "しる",
+    "meaning": "nước cốt, nước súp (Þ味噌汁 :súp Miso)",
+    "example": "→レモンの汁を絞る",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 39
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k107",
+    "char": "丼",
+    "hanviet": "ĐẢM",
+    "on": "",
+    "kun": "どんぶり・どん",
+    "meaning": "cái bát",
+    "example": "→丼にご飯を盛る",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 39
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k108",
+    "char": "盛",
+    "hanviet": "THỊNH",
+    "on": "セイ",
+    "kun": "も・る・さか・る",
+    "meaning": "cho (đồ ăn) vào",
+    "example": "→皿におかずを盛る",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 39
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k109",
+    "char": "契",
+    "hanviet": "KHẾ",
+    "on": "ケイ",
+    "kun": "ちぎ・る",
+    "meaning": "kết nghĩa, thề hẹn",
+    "example": "→義兄弟の契り",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 40
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k110",
+    "char": "賃",
+    "hanviet": "NHẪM",
+    "on": "チン",
+    "kun": "—",
+    "meaning": "tiền thuê nhà",
+    "example": "→家賃を払う",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 40
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k111",
+    "char": "仮",
+    "hanviet": "GIẢ",
+    "on": "カ・ケ",
+    "kun": "かり",
+    "meaning": "giả sử, tạm thời (Þ仮免許 :bằng lái xe tạm",
+    "example": "→仮に私があなたの立場なら",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 41
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k112",
+    "char": "証",
+    "hanviet": "CHỨNG",
+    "on": "ショウ",
+    "kun": "—",
+    "meaning": "chứng minh (Þ身分証明書 :",
+    "example": "→無実を証明する",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 41
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k113",
+    "char": "域",
+    "hanviet": "VỰC",
+    "on": "イキ",
+    "kun": "—",
+    "meaning": "vùng (Þ区域 :khu vực )",
+    "example": "→台風の影響 をよく受ける地域",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 42
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k114",
+    "char": "清",
+    "hanviet": "THANH",
+    "on": "セイ",
+    "kun": "きよ・い・きよ・まる",
+    "meaning": "tinh khiết",
+    "example": "→清い心",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 42
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k115",
+    "char": "掃",
+    "hanviet": "TẢO",
+    "on": "ソウ",
+    "kun": "は・く",
+    "meaning": "quét, chải",
+    "example": "→箒 で床を掃く",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 42
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k116",
+    "char": "整",
+    "hanviet": "CHỈNH",
+    "on": "セイ",
+    "kun": "ととの・える・ととの・う",
+    "meaning": "điều chỉnh",
+    "example": "→本棚をきれいに整える",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 43
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k117",
+    "char": "汚",
+    "hanviet": "Ô",
+    "on": "オ",
+    "kun": "よご・す・よご・れる",
+    "meaning": "làm bẩn",
+    "example": "→服を汚す",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 43
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k118",
+    "char": "阪",
+    "hanviet": "PHẢN",
+    "on": "ハン",
+    "kun": "さか",
+    "meaning": "Osaka và Kobe",
+    "example": "→京阪電車",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k119",
+    "char": "埼",
+    "hanviet": "KÌ",
+    "on": "",
+    "kun": "さい",
+    "meaning": "phủ Osaka",
+    "example": "",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k120",
+    "char": "栃",
+    "hanviet": "DẺ",
+    "on": "",
+    "kun": "とち",
+    "meaning": "tỉnh Tochigi",
+    "example": "",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k121",
+    "char": "茨",
+    "hanviet": "TÌ",
+    "on": "",
+    "kun": "いばら",
+    "meaning": "con đường chông gai",
+    "example": "→人生は茨の道だ",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k122",
+    "char": "梨",
+    "hanviet": "LÊ",
+    "on": "",
+    "kun": "なし",
+    "meaning": "tỉnh Ibaraki",
+    "example": "→果物の中で一番好きなのは梨だ",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k123",
+    "char": "群",
+    "hanviet": "QUẦN",
+    "on": "グン",
+    "kun": "む・れる・む・れ",
+    "meaning": "tỉnh Yamanashi",
+    "example": "→鳥たちが群れている",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k124",
+    "char": "鹿",
+    "hanviet": "LỘC",
+    "on": "",
+    "kun": "しか・か",
+    "meaning": "con hươu (Þ子鹿 :hươu con)",
+    "example": "→鹿の角",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
+  },
+  {
+    "id": "k125",
+    "char": "奈",
+    "hanviet": "NẠI",
+    "on": "ナ",
+    "kun": "—",
+    "meaning": "tỉnh Kagoshima",
+    "example": "",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k126",
+    "char": "媛",
+    "hanviet": "VIỆN",
+    "on": "エン",
+    "kun": "—",
+    "meaning": "người phụ nữ tài năng",
+    "example": "",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k127",
+    "char": "阜",
+    "hanviet": "PHỤ",
+    "on": "フ",
+    "kun": "—",
+    "meaning": "tỉnh Gifu",
+    "example": "",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k128",
+    "char": "岡",
+    "hanviet": "CƯƠNG",
+    "on": "",
+    "kun": "おか",
+    "meaning": "tỉnh Okayama",
+    "example": "",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k129",
+    "char": "崎",
+    "hanviet": "KHI",
+    "on": "",
+    "kun": "さき",
+    "meaning": "tỉnh Shizuoka",
+    "example": "",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k130",
+    "char": "丘",
+    "hanviet": "KHÂU",
+    "on": "キュウ",
+    "kun": "おか",
+    "meaning": "đồi (=丘陵 )",
+    "example": "→湖を見下ろす丘",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k131",
+    "char": "丁",
+    "hanviet": "ĐINH",
+    "on": "チョウ・テイ",
+    "kun": "—",
+    "meaning": "khu phố ~",
+    "example": "→3丁目",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "k132",
+    "char": "塚",
+    "hanviet": "TRỦNG",
+    "on": "",
+    "kun": "つか",
+    "meaning": "mô đất, mộ",
+    "example": "→一里塚を見る",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "on_missing"
+    ]
   }
 ]

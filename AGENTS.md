@@ -9,3 +9,7 @@
 7. Follow the user's confirmed scope: 20 vocab, 10 Kanji, 3 grammar patterns as independent daily targets; practice in multiple-choice and typing modes; review wrong answers. No unrequested features.
 8. Run `npm run content:check` and (with dependencies available) `npm run typecheck && npm run build` before shipping. Be honest if full build cannot be performed.
 9. The source material may be copyrighted. Keep its distribution limited to authorized private use.
+
+## Quyết định đã được chủ sở hữu phê duyệt
+
+Chủ tài liệu yêu cầu đưa dữ liệu PDF đã trích xuất trực tiếp lên phần học **dù chưa kiểm duyệt từng mục**, với nhãn `reviewed:false`; không đoán bù dữ liệu rỗng. Sử dụng `scripts/publish-draft.mjs` cho dữ liệu mới; quy trình chạy tự động trong `.github/workflows/review-materials.yml`. Các lưu ý duyệt thủ công ở trên vẫn là hướng dẫn đảm bảo chất lượng, không phải điều kiện chặn nhập liệu khi chủ sở hữu đã đồng ý hiển thị bản chưa duyệt.

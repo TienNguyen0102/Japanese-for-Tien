@@ -6,6 +6,14 @@
     "usage": "Danh từ + につき. Cách nói trang trọng, thường gặp trong thông báo bằng văn bản.",
     "example": "本日は定休日につき、お休みです。",
     "translation": "Vì hôm nay là ngày nghỉ định kỳ nên cửa hàng nghỉ.",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "本日は定休日＿＿、お休みです。",
       "answer": "につき"
@@ -18,6 +26,14 @@
     "usage": "Danh từ + を問わず. Thường dùng với tuổi tác, quốc tịch hoặc cặp từ đối lập.",
     "example": "年齢を問わず、誰でも参加できます。",
     "translation": "Bất kể tuổi tác, ai cũng có thể tham gia.",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 13
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "年齢＿＿、誰でも参加できます。",
       "answer": "を問わず"
@@ -30,6 +46,14 @@
     "usage": "Dùng khi thực tế trái với điều được dự đoán từ hoàn cảnh, thường thể hiện sự ngạc nhiên hoặc bất mãn.",
     "example": "毎日遊んでいたにもかかわらず、テストで100点を取った。",
     "translation": "Mặc dù ngày nào cũng chơi nhưng đã đạt 100 điểm.",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 14
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "毎日遊んでいた＿＿、テストで100点を取った。",
       "answer": "にもかかわらず"
@@ -42,6 +66,14 @@
     "usage": "Danh từ + に応じて / に応じた + danh từ. Chọn hành động phù hợp điều kiện hoặc yêu cầu.",
     "example": "時代の変化に応じて、考え方も変わる。",
     "translation": "Cách suy nghĩ cũng thay đổi theo biến chuyển của thời đại.",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 15
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "時代の変化＿＿、考え方も変わる。",
       "answer": "に応じて"
@@ -54,10 +86,34 @@
     "usage": "Danh từ hoặc cặp phủ định/khẳng định + にかかわらず. Dù điều kiện thế nào thì kết quả vẫn đúng.",
     "example": "経験のあるなしにかかわらず、誰でも参加できる。",
     "translation": "Bất kể có kinh nghiệm hay không, ai cũng được tham gia.",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 16
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "経験のあるなし＿＿、誰でも参加できる。",
       "answer": "にかかわらず"
     }
+  },
+  {
+    "id": "g011",
+    "pattern": "特別な敬語",
+    "meaning": "Kính ngữ đặc biệt Bảng tôn kính ngữ đặc biệt.",
+    "usage": "Trong các tình huống giao dịch kinh doanh , những từ kính ngữ đặc biệt như trong bảng trên  cũng thường được sử dụng.",
+    "example": "今日の午後は大切なお客様がお見えになるので、会議室をきれいに掃除してく",
+    "translation": "Chiều hôm nay có một vị khách quan trọng đến nên hãy dọn phòng họp sạch sẽ.",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "g06",
@@ -66,6 +122,14 @@
     "usage": "お + động từ dạng ます bỏ ます + 願う; hoặc ご + danh từ Hán Nhật + 願う. Cách nhờ vả lịch sự.",
     "example": "書類を作成したので、ご確認願います。",
     "translation": "Tôi đã chuẩn bị tài liệu, xin vui lòng kiểm tra.",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "書類を作成したので、ご確認＿＿。",
       "answer": "願います"
@@ -78,6 +142,14 @@
     "usage": "お + động từ dạng ます bỏ ます + 申し上げる hoặc ご + danh từ Hán Nhật + 申し上げる.",
     "example": "今回の結果について、ご報告申し上げます。",
     "translation": "Tôi xin được báo cáo kết quả lần này.",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "今回の結果について、ご報告＿＿。",
       "answer": "申し上げます"
@@ -90,10 +162,54 @@
     "usage": "Động từ thể ば / tính từ dạng điều kiện + と思う. Nêu mong muốn nhẹ nhàng, lịch sự.",
     "example": "お時間があるときにご返信いただければと思います。",
     "translation": "Mong anh/chị phản hồi khi có thời gian.",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 28
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "お時間があるときにご返信＿＿。",
       "answer": "いただければと思います"
     }
+  },
+  {
+    "id": "g012",
+    "pattern": "〜まして",
+    "meaning": "",
+    "usage": "Thế vận hội Olympic năm 2020 đã được tổ chức ở Tokyo. Thưa Thầy, em có điều muốn trao đổi với thầy về cách học ạ.",
+    "example": "最近の環境問題に関しまして、どう思われますか。",
+    "translation": "Anh nghĩ như thế nào liên quan đến vấn đề môi trường thời gian gần đây.",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 29
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
+  },
+  {
+    "id": "g013",
+    "pattern": "〜とか",
+    "meaning": "",
+    "usage": "Theo như trưởng phòng thì nghe đâu là anh Tanaka sẽ kết hôn vào năm sau. Nghe đâu là bố của anh Tom là giám đốc công ty IT.  Ghen tị quá Theo như lời đồn thì nghe đâu là giám đốc mới nghiêm khắc.",
+    "example": "部⻑によると、田中さんは来年結婚するとか。",
+    "translation": "Theo như trưởng phòng thì nghe đâu là anh Tanaka sẽ kết hôn vào năm sau.",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
   },
   {
     "id": "g09",
@@ -102,6 +218,14 @@
     "usage": "Động từ dạng ます bỏ ます + ながら（も）. Diễn tả hai sự việc trái kỳ vọng.",
     "example": "知っていながら、何も言わなかった。",
     "translation": "Mặc dù biết nhưng đã không nói gì.",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "知ってい＿＿、何も言わなかった。",
       "answer": "ながら"
@@ -114,9 +238,517 @@
     "usage": "Động từ dạng ます bỏ ます + つつ（も）. Dạng văn viết biểu thị sự đối lập.",
     "example": "悪いと知りつつも、やめられなかった。",
     "translation": "Dù biết là không tốt nhưng vẫn không bỏ được.",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 39
+    },
+    "reviewed": false,
+    "issues": [],
     "exercise": {
       "prompt": "悪いと知り＿＿、やめられなかった。",
       "answer": "つつも"
     }
+  },
+  {
+    "id": "g014",
+    "pattern": "〜つつある",
+    "meaning": "Ngày càng,...",
+    "usage": "Càng trở về đêm, bữa tiệc càng sôi động. Lửa của ngọn nến đang lụi dần. Thời tiết ngày càng về xuân. Tôi xao xuyến nhớ về ngày đầu tiên gặp ông xã. Cùng với việc xã hội ngày càng hiện đại hóa, mối quan hệ xóm giềng càng hời hợt.",
+    "example": "遅くなっていき、パーティーは盛り上がりつつある。",
+    "translation": "Càng trở về đêm, bữa tiệc càng sôi động.",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 42
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g015",
+    "pattern": "〜ものの/〜とはいうものの",
+    "meaning": "Đúng là... nhưng...",
+    "usage": "Đúng là ngày nghỉ đó, nhưng mà công việc tồn lại nhiều, tôi chẳng thể nghỉ ngơi được. Đúng là tôi đã mua đồ mới đấy, nhưng vì dịch COVID nên mãi mà chẳng có cơ hội được Đúng là ông tôi khỏe mạnh đó, nhưng dạo gần đây ông không còn nghe rõ nữa.",
+    "example": "休みとはいうものの、仕事が溜まっていて全然休むことができない。",
+    "translation": "Đúng là ngày nghỉ đó, nhưng mà công việc tồn lại nhiều, tôi chẳng thể nghỉ ngơi được.",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 43
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g016",
+    "pattern": "〜からといって",
+    "meaning": "",
+    "usage": "Cho dẫu có tiền cũng không thể nói rằng có thể tự do làm được mọi thứ. Cho dẫu luôn có hàng dài khách xếp hàng cũng không chắc rằng đồ ăn ở tiệm đó ngon. Cho dẫu còn trẻ tuổi, cũng không chắc là cậu ấy sẽ không làm được việc.",
+    "example": "金持ちだからって、何でも自由にできると言うわけではない。",
+    "translation": "Cho dẫu có tiền cũng không thể nói rằng có thể tự do làm được mọi thứ.",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
+  },
+  {
+    "id": "g017",
+    "pattern": "〜もかまわず",
+    "meaning": "Không màn...",
+    "usage": "Không màn đến việc đã từng bị cắm sừng, anh ta vẫn cầu hôn bạn gái. Không màn đến ánh mắt của người khác, chúng tôi cãi nhau trận to giữa đường. Không màn đèn đỏ, người đó vẫn băng qua đường.",
+    "example": "裏切られたのもかまわず、彼は彼女にプロポーズした。",
+    "translation": "Không màn đến việc đã từng bị cắm sừng, anh ta vẫn cầu hôn bạn gái.",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 52
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g018",
+    "pattern": "〜にわたって",
+    "meaning": "Trong suốt...",
+    "usage": "Ô nhiễm biển trên diện rộng đã trở thành vấn nạn.",
+    "example": "がいこう    たほうめん          かつやく",
+    "translation": "Anh ta hoạt động xuyên suốt các lĩnh vực từ chính trị, kinh tế đến cả ngoại giao.",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g019",
+    "pattern": "〜を通じて/〜を通して",
+    "meaning": "Thông qua Trong suốt",
+    "usage": "Chúng tôi quen nhau thông qua một người bạn thân. Từ trước đến nay tôi luôn học được nhiều thứ thông qua việc đọc sách. Việc gặp mặt người lạ qua các ứng dụng như SNS thường mang lại nguy hiểm. Sử dụng A như một phương tiện, vật trung gian,... để làm B.",
+    "example": "友人を通して、僕たちは知り合いました。",
+    "translation": "Chúng tôi quen nhau thông qua một người bạn thân.",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g020",
+    "pattern": "〜にそって",
+    "meaning": "Dựa theo",
+    "usage": "",
+    "example": "A を基準にしてB をやると言いたい時に使います。",
+    "translation": "Sử dụng khi muốn nói, đặt A làm tiêu chuẩn/ chuẩn mực để thực hiện B.",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g021",
+    "pattern": "〜にこたえて",
+    "meaning": "Đáp lại",
+    "usage": "Đáp lại lời kêu gọi encore (biểu diễn lại) của khán giả, anh ấy đã hát thêm 1 bài nữa. Chúng tôi tổ chức bán hạ giá theo như mong muốn của khách hàng. Đại hội này tôi sẽ cố gắng hết sức để đáp lại hi vọng của mọi người.",
+    "example": "アンコールに応え、もう1曲歌ってくれた。",
+    "translation": "Đáp lại lời kêu gọi encore (biểu diễn lại) của khán giả, anh ấy đã hát thêm 1 bài nữa.",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 58
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g022",
+    "pattern": "〜にしたら",
+    "meaning": "Đứng trên lập trường của...thì...",
+    "usage": "tôi ngược lại nghe như bới móc vì ghen tỵ. Diễn đạt ý nghĩa “Nếu đứng trên lập trường của A mà suy nghĩa (nói) thì B”. Người nói, đặt mình vào cương vị của A để suy đoán cảm xúc, suy nghĩ của A. Vì thế, A thường là danh từ chỉ người, B thường kết thúc bằng đuôi 「~だろう、~かもしれない」thể hiện sự suy đoán của người nói.",
+    "example": "国⺠にしたら、税金が安ければ安いほどいいですが、政府にしたら逆 だろ",
+    "translation": "Đứng trên lập trường của nhân dân, tiền thuế càng thấp càng tốt, nhưng đứng trên lập",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g023",
+    "pattern": "〜からして",
+    "meaning": "Chỉ từ...",
+    "usage": "Chỉ cần nhìn tóc ở bồn rửa mặt, tôi chắc mẩm anh trai vừa dẫn bạn gái về phòng. Nhà hàng này, chỉ từ bầu không khí thôi cũng biết khá là sang trọng. A đã như vậy thì đương nhiên tổng thể (mọi thứ còn lại) cũng thế. A là một yếu tố, điểm không quan trọng. Vế sau thường đi với câu chỉ nghĩa tiêu cực.",
+    "example": "職場の机の上からしていつも散かっているのだから、自分の部屋はもっと汚い",
+    "translation": "Chỉ cần nhìn mặt bàn bừa bộn nơi làm việc của anh ta, cũng biết được có lẽ phòng ốc ở",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g024",
+    "pattern": "〜からみると",
+    "meaning": "Từ phương diện...",
+    "usage": "Từ lập trường, quan điểm, căn cứ phán đoán của A mà B. Vế B thường đi biểu thị phán đoán, ý kiến.",
+    "example": "親から見ると、子供にはいくつになっても子供です。",
+    "translation": "Từ góc nhìn của bố mẹ, con dù bao nhiêu tường cũng là con nít.",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 69
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g025",
+    "pattern": "〜上",
+    "meaning": "Trên phương diện",
+    "usage": "・経験上 (dựa trên kinh nghiệm) ・安全上 (về mặt an toàn) Đứng từ quan điểm của A thì B. Phán đoán từ phương diện của A thì B. Mẫu câu này thường đi với một số từ cố định như trên, nên chúng ta cùng nhớ luôn",
+    "example": "あのアニメは子供の教育上よくありません。",
+    "translation": "Bộ phim hoạt hình đó trên mặt giáo dục trẻ em thì không tốt chút nào.",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 71
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g026",
+    "pattern": "〜のもと（で/に）",
+    "meaning": "Dưới...",
+    "usage": "Tất cả mọi người đều bình đẳng trên pháp luật. Hội thao được tổ chức hoành tráng dưới bầu trời xanh trong vắt. Ngày nay ít khi nào tôi thấy đám trẻ được vui đùa khỏe khoắn dưới ánh nắng mặt trời.",
+    "example": "人は皆、法のもとに平等 である。",
+    "translation": "Tất cả mọi người đều bình đẳng trên pháp luật.",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 73
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g027",
+    "pattern": "〜ものだ/〜ないものだ（当然）",
+    "meaning": "Đương nhiên...",
+    "usage": "Học sinh thì đương nhiên phải học tập.A Đương nhiên ai cũng ghét làm việc tăng ca. Dầu nổi lên trên mặt nước (sự thật hiển nhiên).",
+    "example": "誰でも、残業はいやなものです。",
+    "translation": "Đương nhiên ai cũng ghét làm việc tăng ca.",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g028",
+    "pattern": "〜ものだ/ものではない（忠告・義務）",
+    "meaning": "Nên...",
+    "usage": "Nên làm... Đương nhiên/ theo thường thức cần làm... Mẫu ngữ pháp sử dụng khi muốn nói theo thường thức xã hội cần làm như thế. Đôi khi được sử dụng để chú ý, ra lệnh một cách nhẹ nhàng. Mang sắc thái bề trên nên không nên nói với người có vai vế cao hơn. 「もんだ」là cách nói suồng sã của ngữ pháp này.",
+    "example": "頑張ってやっている人に催促するものではない。",
+    "translation": "Không nên hối thúc người đang cố gắng làm việc.",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 81
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g029",
+    "pattern": "〜ものだ/もんだ（回想）",
+    "meaning": "Đã thường",
+    "usage": "Sử dụng khi hồi tưởng lại những thói quen, điều hay làm ở quá khứ. Thường sử dụng với Không sử dụng để chỉ những việc chỉ làm 1 lần. Khi đuôi ngữ pháp chuyển thành thể quá khứ 「~ものだった」sẽ mang sắc thái lưu luyến, cảm thán nhiều hơn. Trong hội thoại được biến tấu thành「~もんだ」.",
+    "example": "この辺りは昔、午後の6 時からバイク一台でも通らなく静かだったものだ。",
+    "translation": "Ngày xưa, ở khu này từ 6 giờ tối trở đi không có một chiếc xe nào qua lại, thường rất yên",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 83
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g030",
+    "pattern": "〜たいものだ（お願い）",
+    "meaning": "Ao ước",
+    "usage": "Một lần thôi cũng được, tôi muốn có cuộc sống có thể mua đồ không cần quan tâm giá cả.",
+    "example": "一度でいいから値段を見ずに買い物できる生活を送りたいものです。",
+    "translation": "Một lần thôi cũng được, tôi muốn có cuộc sống có thể mua đồ không cần quan tâm giá cả.",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 85
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g031",
+    "pattern": "〜ものだ（感嘆）",
+    "meaning": "Quá",
+    "usage": "cảm thán, hồi tưởng, kinh ngạc. Không sử dụng những động từ mang tính ý chí của người nói. Thường được sử dụng với những phó từ như よく(thường), ずいぶん(khá là), tính từ thể hiện sự chủ quan của người nói. Khi dùng để diễn tả cảm xúc bất ngờ thường đi chung với よくも(まあ)(làm sao có thể)",
+    "example": "日本の北海道からベトナムに取り寄せる時間は二日しかかからないのは早いも",
+    "translation": "Đặt hàng từ Hokkaido, Nhật Bản về Việt Nam chỉ cần 2 ngày, quá nhanh!",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 86
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g032",
+    "pattern": "〜ことに",
+    "meaning": "Quá...",
+    "usage": "Phía trước 「〜ことに」là từ thể hiện cảm xúc, tình cảm; phía sau là nội dung cụ thể diễn giải cho nó. Sử dụng khi muốn nhấn mạnh tâm trạng của người nói. Ngữ pháp mang sắc thái khá trang trọng, có thể dùng được trong văn viết. ※Không đi với câu thể hiện ý chí của người nói. Ngữ pháp này thường đi với những cụm từ nhất định, nên bạn hãy ghi nhớ nó luôn nhé.",
+    "example": "困ったことに帰り道スーパーに寄り道をすることを忘れてしまった。",
+    "translation": "Chết thật! Tôi quên mất ghé vào siêu thị trên đường về. Bữa tối nay đành phải ăn mỳ gói.",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 94
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g033",
+    "pattern": "〜ことだろう/〜ことか",
+    "meaning": "Rất...",
+    "usage": "Em đã thử bộ đồ này bao nhiêu lần rồi thế. Hơn 1 tiếng rồi đó. Ở buổi họp mặt bạn bè tiểu học, tôi đã gặp lại những người bạn cùng lớp 10 năm trước. Mọi người thường nói rằng tôi thông minh, nhưng chỉ mình tôi biết được để đậu kỳ thi này tôi phải thức trắng bao đêm để học bài.",
+    "example": "この服を何回も試着したことか。もう1 時間が経ったよ。",
+    "translation": "Em đã thử bộ đồ này bao nhiêu lần rồi thế. Hơn 1 tiếng rồi đó.",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 96
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g034",
+    "pattern": "〜だけあって",
+    "meaning": "Không hổ danh",
+    "usage": "Không hổ danh là bác sĩ khoa nhi, cách chơi đùa với mấy đứa nhóc của anh ấy thật giỏi. Bởi vì là A (điều không bình thường) nên đương nhiên B. Thường được sử dụng với nghĩa cảm nhận, đánh giá cao “Đúng như địa vị, năng lực, tài năng đó”. Thường đi chung với 「さすが」 Không sử dụng để nói về tương lai, ý chí, mệnh lệnh, suy đoán của người nói.",
+    "example": "1. さすがミミ先輩だけあって、1週間分の仕事を3 日だけでできぱきとして完成",
+    "translation": "Không hổ danh là tiền bối My My, chị ấy chỉ cần 3 ngày nhanh chóng làm xong lượng",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g035",
+    "pattern": "〜ものがある",
+    "meaning": "Cảm thấy",
+    "usage": "viên cũng không dễ dàng gì. Đón lễ trưởng thành của đứa con gái bé bỏng thật xúc động.",
+    "example": "彼女の日本語の上達ぶりを見ると目を見張るものがある。",
+    "translation": "Tôi cảm thấy ngạc nhiên khi nhìn vào (tốc độ) cải thiện khả năng tiếng Nhật của cô ấy.",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 99
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g036",
+    "pattern": "〜ものなら",
+    "meaning": "Nếu có thể",
+    "usage": "A là một điều rất khó có thể thành hiện thực. Về ý nghĩa, giống với mẫu ngữ pháp giả định 「〜なら」 mà chúng ta học ở N4, nhưng 「〜ものなら」nhấn mạnh hơn về tính khó có thể xảy ra của sự việc. 「やれるものならやってみろよ (nếu bạn có thể làm được, thì cứ thử làm đi)」là quán ngữ rất thường được sử dụng để động viên khích lệ, nên bạn hãy học thuộc luôn",
+    "example": "飛べるものなら、世界一周をしたいなぁ。私の一生のお願いです。",
+    "translation": "Nếu có thể bay tôi muốn bay vòng quanh thế giới. Đó là ước nguyên cả đời của tôi đó.",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 100
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g037",
+    "pattern": "〜を契機に",
+    "meaning": "Nhân cơ hội",
+    "usage": "Sau khi sinh em bé, tôi đã thay đổi lối tư duy sống của mình. Có ý nghĩa “Nhân dịp làm A để làm B” giống với ngữ pháp 「〜きっかけに」đã học ở N3. Thế nhưng, trong trường hợp trang trọng ngữ pháp「〜を契機に」 thường được sử dụng nhiều hơn. B là vế chỉ “Khởi đầu của điều gì đó”, “Bắt đầu một thay đổi mới”.",
+    "example": "引っ越しするのを契機 にして、座り心地のソファを買いました。",
+    "translation": "Nhân dịp chuyển nhà, tôi đã mua một chiếc sô pha thoải mái hơn.",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 109
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g038",
+    "pattern": "〜にあたって",
+    "meaning": "Khi",
+    "usage": "Giống với ngữ pháp「〜際に」đã học ở N3. Mang nghĩa “Thực hiện B trước khi làm A là những sự việc đặc biệt, quan trọng. Đây là cách nói trang trọng thường dùng trong diễn thuyết, chào hỏi lịch sự.",
+    "example": "かいさい                                けいざいはってん",
+    "translation": "Trước khi tổ chức lễ vận hội Olympic, cần phải điều tra tình hình phát triển kinh tế và trị",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g039",
+    "pattern": "〜折に",
+    "meaning": "Khi",
+    "usage": "折に触れて(=機会がある時はいつも)(nếu có cơ hội thì lúc nào cũng) 折も折(ちょうどその時)(ngay đúng lúc đó) Ngữ pháp này trang trọng hơn 「〜時に」. Thường được dùng trong những bối cảnh sử Thường sử dụng trong những dịp, cơ hội tốt, nên vế sau rất hiếm khi chỉ sự việc tiêu cực. Có một số quán ngữ thường đi kèm với mẫu ngữ pháp như trên, nên hãy học thuộc nó",
+    "example": "今度お伺いする折に、その件について相談させてください。",
+    "translation": "Xin cho phép tôi thảo luận về vấn đề này khi gặp mặt lần tiếp theo.",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g040",
+    "pattern": "〜につけ",
+    "meaning": "Cứ mỗi khi",
+    "usage": "(nếu có cơ hội thì lúc nào cũng) Sử dụng khi muốn nói, cứ hễ vô tình làm hành động nào đó thì tâm trạng, sự việc sẽ (tự nhiên) trở nên ... A và B không phải là hành động mang tính ý chí. Trong trường hợp A, B mang ý nghĩa trái ngược, mang nghĩa ”Trong trường hợp Có một số quán ngữ thường sử dụng với ngữ pháp này, nên hãy cùng học thuộc",
+    "example": "空を見るにつけ山を見るにつけ故郷を思い出してしまいます。",
+    "translation": "Cứ mỗi khi nhìn trời, nhìn núi tôi lại nhớ về cố hương.",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 113
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g041",
+    "pattern": "〜まい",
+    "meaning": "Không...đâu Chắc chắn sẽ không...",
+    "usage": "Không...đâu. (sẽ không) Sử dụng khi muốn “Chắc sẽ không làm hành động... đâu”. 「〜まい」mang tính suy đoán chắc chắn hơn 「ではあるまか」.Bởi vì thể hiện suy đoán của người nói, nên chủ ngữ trong câu có thể là ngôi thứ 3. Bởi vì là cách nói cũ, khá cứng nên thường được sử dụng trong văn viết.",
+    "example": "コロナ禍 が収まってもこのエリアの活気を前ほどすぐに取り戻せるではある",
+    "translation": "Tình hình Corona có cải tiến tốt hơn thì sự náo nhiệt ở khu vực cũng khó có thể nhanh",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 121
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g042",
+    "pattern": "〜かねる",
+    "meaning": "Không thể",
+    "usage": "(Có muốn) cũng không thể làm. Sử dụng khi muốn nói đứng từ tình huống, vị trí của người nói thì “Không thể làm được...”. Hãy chú ý rằng ngữ pháp này không thể dùng để chỉ năng lực của một Cách nói cứng, lịch sự, nên thường được sử dụng để từ chối một cách khéo léo trong dịch vụ, kinh doanh.",
+    "example": "残念ながら、この状況では例年のように行事を行いかねます。",
+    "translation": "Thật đáng tiếc nhưng với tình hình như thế này, chúng tôi không thể tổ chức sự kiện",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 124
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g043",
+    "pattern": "〜かねない",
+    "meaning": "Có lẽ sẽ...",
+    "usage": "Vừa đi vừa dùng điện thoại có khả năng gặp tai nạn đấy. Nếu là cô ấy thì có khả năng sẽ nói với đứa nhóc điều kinh khủng là “Ông già noel không",
+    "example": "彼は100点を取るためだったら、カンニングをしかねない。",
+    "translation": "Anh ấy thì chắc có khả năng vì đạt được 100 điểm mà gian lận lắm.",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 126
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "g044",
+    "pattern": "〜得る",
+    "meaning": "Có thể",
+    "usage": "thể tin nổi)」thì ngược lại, được sử dụng rất thường xuyên trong hội thoại hằng Riêng với「得る」ta có 2 cách đọc là 「える」và「うる」. Tất cả các trường hợp còn lại đều đọc 「得」là 「え」. Một lưu ý khác, ngữ pháp này không được sử dụng để chỉ “năng lực”, khả năng có thể, không thể làm được (điều gì đó).",
+    "example": "将来、宇宙旅行はあり得ることだ。",
+    "translation": "Tương lai, du lịch vũ trụ là hoàn toàn có thể xảy ra.",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 127
+    },
+    "reviewed": false,
+    "issues": []
   }
 ]

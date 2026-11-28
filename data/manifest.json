@@ -1,19 +1,45 @@
 {
-  "program": "N2 - HKI1 - Quyển 1",
+  "program": "Japanese for Tien — JLPT N2",
+  "status": "published-from-pdf-extraction-with-review-flags",
   "sources": [
     {
-      "id": "n2-vocabulary-grammar-1",
-      "file": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
-      "pages": 130,
-      "contentTypes": ["vocabulary", "grammar"]
+      "document": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
+      "pages": 50,
+      "byType": {
+        "kanji": 132
+      },
+      "status": "published-as-extracted-needs-review"
     },
     {
-      "id": "n2-kanji-1",
-      "file": "[N2-HKI1][KANJI - QUYỂN 1].pdf",
-      "pages": 50,
-      "contentTypes": ["kanji"]
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "pages": 130,
+      "byType": {
+        "vocabulary": 398,
+        "grammar": 44
+      },
+      "status": "published-as-extracted-needs-review"
     }
   ],
-  "dataStatus": "partially-curated",
-  "note": "Chỉ data/*.json đã được rà soát mới dùng để tạo bài học; việc trích xuất PDF không tự công bố nội dung."
+  "counts": {
+    "vocabulary": {
+      "count": 402,
+      "importedCandidates": 398,
+      "reviewNeeded": 402
+    },
+    "kanji": {
+      "count": 132,
+      "importedCandidates": 132,
+      "reviewNeeded": 132
+    },
+    "grammar": {
+      "count": 44,
+      "importedCandidates": 44,
+      "reviewNeeded": 44
+    }
+  },
+  "note": "Dữ liệu được đưa lên theo yêu cầu của chủ tài liệu; hiện mới xử lý Quyển 1 trong bản ZIP. Workflow khi chạy trong GitHub sẽ đọc cả 4 PDF để bổ sung Quyển 2. reviewed:false cần kiểm tra, không bịa các trường rỗng.",
+  "awaitingImport": [
+    "[N2-HKI2][KANJI - QUYỂN 2].pdf",
+    "[N2-HKI2][NP-TV-QUYỂN 2][5.2022].pdf"
+  ]
 }

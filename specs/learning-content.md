@@ -39,3 +39,21 @@ Một ngày vẫn được ghi nhận khi mới học một phần. Có kiểm t
 ## Phạm vi hiện tại
 
 Dữ liệu đã được nhập một phần: 40 từ vựng, 32 Kanji và 10 mẫu ngữ pháp từ hai tài liệu N2 Quyển 1. Hai tệp PDF có lần lượt 130 và 50 trang. Chưa nhập đầy đủ toàn bộ quyển. Đây là số lượng dữ liệu khởi đầu, không phải số lượng chính thức của tài liệu.
+
+## Mở rộng nguồn 4 file PDF
+
+Danh sách `materials/` dự kiến gồm cả hai Quyển 1 và hai Quyển 2 (chi tiết trong `data/manifest.json`). Dùng `scripts/build_catalog_draft.py` cho lần nhập dữ liệu đầy đủ, tạo `catalog-draft.json`. Kết quả `reviewed:false` không phải bản hoàn tất. Chỉ xuất bản các mục đã xác minh từng trường, gắn trang nguồn chính xác và giữ ID đã có. Với PDF nhiều cột hoặc furigana không tin cậy, không tự đặt nghĩa, cách đọc hay đáp án.
+
+
+## Quyết định mới từ chủ tài liệu — 28/11/2026
+
+Chủ tài liệu xác nhận quyền sử dụng và yêu cầu **ghi đè dữ liệu web bằng các mục trích xuất từ toàn bộ PDF**, không chờ duyệt thủ công toàn bộ. Phân biệt rõ trạng thái:
+
+- `reviewed: false`: bản trích xuất tự động, cần kiểm tra có thể sai nghĩa/furigana/ví dụ; **hiển thị cảnh báo rõ trên thẻ học**.
+- Dữ liệu rỗng giữ rỗng, không bịa. Không tạo bài kiểm tra yêu cầu đáp án rỗng.
+- Giữ lại ID đã dùng để tránh mất lịch sử học.
+- Chạy `python scripts/build_catalog_draft.py` rồi `node scripts/publish-draft.mjs`.
+- Workflow `.github/workflows/review-materials.yml` trích cả 4 PDF, kiểm tra số nguồn, ghi dữ liệu JSON, commit về `main`.
+- Không công khai nhầm dữ liệu trích xuất là "đã được kiểm tra đầy đủ".
+
+Mục này là ngoại lệ rõ ràng cho quy định trước đó đòi rà soát mọi mục trước khi xuất bản.

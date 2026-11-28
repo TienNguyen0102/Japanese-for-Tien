@@ -20,7 +20,7 @@ for (const [type, fields] of Object.entries(TYPES)) {
     }
     if (allIds.has(id)) {console.error(`Trùng ID: ${id}`); errors++;}
     allIds.add(id);
-    for (const field of fields) if (typeof row?.[field] !== "string" || !row[field].trim()) {
+    for (const field of fields) if (typeof row?.[field] !== "string" || (!row[field].trim() && row.reviewed !== false)) {
       console.error(`${type}[${i}].${field} trống/không hợp lệ`); errors++;
     }
     if (row?.source !== undefined) {
@@ -37,4 +37,4 @@ for (const [type, fields] of Object.entries(TYPES)) {
   console.log(`${type}: ${rows.length} mục`);
 }
 if (errors) {console.error(`Phát hiện ${errors} lỗi dữ liệu`); process.exit(1);}
-console.log("Kiểm tra cấu trúc dữ liệu: OK. Việc này không thay thế việc đối chiếu PDF gốc.");
+console.log("Kiểm tra cấu trúc dữ liệu: OK. Mục reviewed:false có thể còn thiếu dữ liệu, cần đối chiếu PDF gốc.");

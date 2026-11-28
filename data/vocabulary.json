@@ -4,279 +4,6039 @@
     "word": "エントリーする",
     "reading": "エントリーする",
     "meaning": "Ứng tuyển, đăng ký dự tuyển",
-    "example": "いくつかの企業にエントリーした。"
+    "example": "いくつかの企業にエントリーした。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v02",
     "word": "アピールする",
     "reading": "アピールする",
     "meaning": "Thể hiện, làm nổi bật bản thân",
-    "example": "面接で自分をアピールする。"
+    "example": "面接で自分をアピールする。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v03",
     "word": "対応する",
     "reading": "たいおうする",
     "meaning": "Đối ứng, xử lý, đáp lại",
-    "example": "面接の質問に対応する。"
+    "example": "面接の質問に対応する。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
-    "id": "v04",
-    "word": "内定",
-    "reading": "ないてい",
+    "id": "v041",
+    "word": "内定する",
+    "reading": "ないていする",
     "meaning": "Quyết định tuyển dụng",
-    "example": "三つの会社から内定をもらった。"
+    "example": "三つの会社から内定をもらった。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v05",
     "word": "辞退する",
     "reading": "じたいする",
     "meaning": "Từ chối",
-    "example": "第一志望以外は辞退した。"
+    "example": "第一志望以外は辞退した。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v06",
     "word": "志望する",
     "reading": "しぼうする",
     "meaning": "Có nguyện vọng, mong muốn ứng tuyển",
-    "example": "A社の営業を志望している。"
+    "example": "A社の営業を志望している。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v07",
     "word": "携わる",
     "reading": "たずさわる",
     "meaning": "Tham gia, làm công việc liên quan đến",
-    "example": "福祉の仕事に携わりたい。"
+    "example": "福祉の仕事に携わりたい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v08",
     "word": "生かす",
     "reading": "いかす",
     "meaning": "Phát huy, tận dụng",
-    "example": "専門が生かせる仕事をしたい。"
+    "example": "専門が生かせる仕事をしたい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v09",
     "word": "動機",
     "reading": "どうき",
     "meaning": "Động cơ, lý do",
-    "example": "志望動機をうまく伝える。"
+    "example": "志望動機をうまく伝える。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v10",
     "word": "熱意",
     "reading": "ねつい",
     "meaning": "Sự nhiệt tình, nhiệt huyết",
-    "example": "仕事への熱意を伝える。"
+    "example": "仕事への熱意を伝える。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v11",
     "word": "協調する",
     "reading": "きょうちょうする",
     "meaning": "Hợp tác, hòa đồng",
-    "example": "同僚と協調する。"
+    "example": "同僚と協調する。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v12",
     "word": "肝心な",
     "reading": "かんじんな",
     "meaning": "Quan trọng, cốt yếu",
-    "example": "協調性が肝心だ。"
+    "example": "協調性が肝心だ。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
   },
   {
     "id": "v13",
     "word": "精一杯",
     "reading": "せいいっぱい",
     "meaning": "Hết sức mình",
-    "example": "精一杯頑張りたい。"
+    "example": "精一杯頑張りたい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v14",
     "word": "望ましい",
     "reading": "のぞましい",
     "meaning": "Đáng mong muốn",
-    "example": "語学のできる人が望ましい。"
+    "example": "語学のできる人が望ましい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v15",
     "word": "心得る",
     "reading": "こころえる",
     "meaning": "Hiểu rõ, nhận thức được",
-    "example": "社会人としての心得を持つ。"
+    "example": "社会人としての心得を持つ。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v16",
     "word": "不問",
     "reading": "ふもん",
     "meaning": "Không yêu cầu, không xét đến",
-    "example": "経験不問と書いてある。"
+    "example": "経験不問と書いてある。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v17",
     "word": "制限",
     "reading": "せいげん",
     "meaning": "Giới hạn, hạn chế",
-    "example": "年齢の制限は書いていない。"
+    "example": "年齢の制限は書いていない。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v18",
     "word": "好ましい",
     "reading": "このましい",
     "meaning": "Được ưa chuộng, thích hợp",
-    "example": "黒のスーツが好ましい。"
+    "example": "黒のスーツが好ましい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
-    "id": "v19",
-    "word": "公平な",
-    "reading": "こうへいな",
+    "id": "v042",
+    "word": "公平(な)",
+    "reading": "こうへい",
     "meaning": "Công bằng",
-    "example": "採用は公平に決められる。"
+    "example": "この会社の採用は公平に決められる。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v20",
     "word": "せめて",
     "reading": "せめて",
     "meaning": "Ít nhất, tối thiểu",
-    "example": "せめて一社だけでも内定が欲しい。"
+    "example": "せめて一社だけでも内定が欲しい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v043",
+    "word": "自覚する",
+    "reading": "じかくする",
+    "meaning": "Tự giác",
+    "example": "就職後は社会人としての自覚を持とう",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v044",
+    "word": "いよいよ",
+    "reading": "いよいよ",
+    "meaning": "Cuối cùng thì",
+    "example": "いよいよ、春から社会人だ。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v045",
+    "word": "貴社",
+    "reading": "きしゃ",
+    "meaning": "QUÝ XÃ Qúy công ty",
+    "example": "ぜひ、貴社で働かせていただきたいです。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v046",
+    "word": "御中",
+    "reading": "おんちゅう",
+    "meaning": "Kính gửi",
+    "example": "会社への手紙には会社名の後に、「御中」と書く。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v21",
     "word": "従業員",
     "reading": "じゅうぎょういん",
     "meaning": "Nhân viên, người lao động",
-    "example": "この会社の従業員は約1000人だ。"
+    "example": "この会社の従業員は約1000人だ。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v22",
     "word": "重役",
     "reading": "じゅうやく",
     "meaning": "Lãnh đạo, cán bộ cấp cao",
-    "example": "重役と会う機会がない。"
+    "example": "重役と会う機会がない。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v23",
     "word": "人事",
     "reading": "じんじ",
     "meaning": "Nhân sự",
-    "example": "人事の担当者に呼ばれた。"
+    "example": "人事の担当者に呼ばれた。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v24",
     "word": "方針",
     "reading": "ほうしん",
     "meaning": "Phương châm, phương hướng",
-    "example": "社長が今後の方針を述べた。"
+    "example": "社長が今後の方針を述べた。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v25",
     "word": "資本",
     "reading": "しほん",
     "meaning": "Vốn, tư bản",
-    "example": "会社が資本金を増やした。"
+    "example": "会社が資本金を増やした。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v26",
     "word": "業績",
     "reading": "ぎょうせき",
     "meaning": "Thành tích, kết quả kinh doanh",
-    "example": "業績が伸びている。"
+    "example": "業績が伸びている。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v27",
     "word": "売れ行き",
     "reading": "うれゆき",
     "meaning": "Tình hình bán hàng, sức tiêu thụ",
-    "example": "この商品の売れ行きはいい。"
+    "example": "この商品の売れ行きはいい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v28",
     "word": "コスト",
     "reading": "コスト",
     "meaning": "Chi phí",
-    "example": "予想以上にコストがかかる。"
+    "example": "予想以上にコストがかかる。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v29",
     "word": "大手",
     "reading": "おおて",
     "meaning": "Công ty lớn, quy mô lớn",
-    "example": "大手ではないが有名な会社だ。"
+    "example": "大手ではないが有名な会社だ。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
-    "id": "v30",
-    "word": "民間",
+    "id": "v047",
+    "word": "⺠間",
     "reading": "みんかん",
-    "meaning": "Tư nhân, dân sự",
-    "example": "民間の企業で働きたい。"
+    "meaning": "Tư nhân",
+    "example": "公務員ではなく、⺠間の企業で働きたい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v31",
     "word": "出世する",
     "reading": "しゅっせする",
     "meaning": "Thăng tiến, thành đạt",
-    "example": "出世して社長になりたい。"
-  },
-  {
-    "id": "v32",
-    "word": "転勤する",
-    "reading": "てんきんする",
-    "meaning": "Thuyên chuyển công tác trong cùng công ty",
-    "example": "うちの会社は転勤が多い。"
+    "example": "出世して社長になりたい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v33",
     "word": "有給休暇",
     "reading": "ゆうきゅうきゅうか",
     "meaning": "Nghỉ phép có lương",
-    "example": "有給休暇が取りやすい。"
+    "example": "有給休暇が取りやすい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v34",
     "word": "赴任する",
     "reading": "ふにんする",
     "meaning": "Đến nơi mới để nhận nhiệm vụ",
-    "example": "大阪支店へ赴任する。"
+    "example": "大阪支店へ赴任する。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v35",
     "word": "支給する",
     "reading": "しきゅうする",
     "meaning": "Chi trả, cấp phát",
-    "example": "給料は月末に支給される。"
+    "example": "給料は月末に支給される。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v36",
     "word": "得る",
     "reading": "える",
     "meaning": "Có được, đạt được",
-    "example": "上司の許可を得た。"
+    "example": "上司の許可を得た。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v37",
     "word": "果たす",
     "reading": "はたす",
     "meaning": "Hoàn thành, thực hiện trọn",
-    "example": "責任を果たした。"
+    "example": "責任を果たした。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v048",
+    "word": "モニター",
+    "reading": "モニター",
+    "meaning": "Kiểm chứng",
+    "example": "お店や商品のモニターをして、ポイントをもらった。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v38",
     "word": "ビジネス",
     "reading": "ビジネス",
     "meaning": "Kinh doanh",
-    "example": "ビジネスチャンスをつかみたい。"
+    "example": "ビジネスチャンスをつかみたい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v39",
     "word": "プロジェクト",
     "reading": "プロジェクト",
     "meaning": "Dự án",
-    "example": "大きなプロジェクトが始まる。"
+    "example": "大きなプロジェクトが始まる。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
   },
   {
     "id": "v40",
     "word": "組む",
     "reading": "くむ",
     "meaning": "Hợp tác, lập nhóm",
-    "example": "先輩とチームを組む。"
+    "example": "先輩とチームを組む。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v049",
+    "word": "取り引きする",
+    "reading": "",
+    "meaning": "Giao dịch",
+    "example": "うちの会社は一流企業と引き取りがある。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v050",
+    "word": "就く",
+    "reading": "つく",
+    "meaning": "Nắm giữ chức vụ công việc",
+    "example": "希望していた仕事に就くことができた。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v051",
+    "word": "アポイント",
+    "reading": "アポイント",
+    "meaning": "Cuộc hẹn",
+    "example": "メールで打ち合わせのアポイントを取った。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v052",
+    "word": "生きがい",
+    "reading": "いきがい",
+    "meaning": "Lẽ sống",
+    "example": "仕事に生きがいを感じている。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v053",
+    "word": "じかに",
+    "reading": "じかに",
+    "meaning": "Trực tiếp",
+    "example": "この件は上司にじかに報告した方がいい。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v054",
+    "word": "改めて",
+    "reading": "あらためて",
+    "meaning": "Một lần nữa",
+    "example": "改めてこちらからご連絡します。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v055",
+    "word": "意図する",
+    "reading": "いとする",
+    "meaning": "Ý ĐỒ Ý đồ",
+    "example": "プロジェクトが意図した通りに進まない。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v056",
+    "word": "新たな",
+    "reading": "あらたな",
+    "meaning": "Mới",
+    "example": "新たなプロジェクトが進んでいる。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v057",
+    "word": "抱く",
+    "reading": "いだく",
+    "meaning": "Ấp ủ",
+    "example": "夢を抱いて、日本で働いている。",
+    "lesson": 1,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v058",
+    "word": "敬意",
+    "reading": "けいい",
+    "meaning": "KÍNH Ý Sự tôn kính, kính trọng",
+    "example": "お年寄りに敬意を持って、話す。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v059",
+    "word": "敬う",
+    "reading": "うやまう",
+    "meaning": "Kính trọng",
+    "example": "目上の人を心から、敬う。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v060",
+    "word": "忠告",
+    "reading": "ちゅうこく",
+    "meaning": "Lời cảnh báo, nhắc nhở",
+    "example": "祖父の忠告は今も役に立っている。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v061",
+    "word": "的確な",
+    "reading": "てきかくな",
+    "meaning": "Chính xác",
+    "example": "上司は部下",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v062",
+    "word": "サポートする",
+    "reading": "サポートする",
+    "meaning": "Hỗ trợ",
+    "example": "新入社員は先輩たちにサポートしてもらう。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v063",
+    "word": "威張る",
+    "reading": "いばる",
+    "meaning": "Kiêu căng, ngạo mạn",
+    "example": "部下に対して、威張る上司にはなりたくない。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v064",
+    "word": "押し付ける",
+    "reading": "おつける",
+    "meaning": "Áp đặt ,ép buộc",
+    "example": "先輩に仕事を押し付けられた。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v065",
+    "word": "ご無沙汰",
+    "reading": "ごぶさた",
+    "meaning": "Không liên lạc trong thời gian dài",
+    "example": "先生、ご無沙汰しております",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v066",
+    "word": "恐縮する",
+    "reading": "きょうしゅくする",
+    "meaning": "Thật ngại, áy náy",
+    "example": "ご無沙汰している先生から連絡があり、恐縮した。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v067",
+    "word": "信頼する",
+    "reading": "しんらいする",
+    "meaning": "Tin cậy, tin tưởng",
+    "example": "あの先輩は信頼できる人だと思う。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v068",
+    "word": "従う",
+    "reading": "したがう",
+    "meaning": "Tuân theo",
+    "example": "社員は会社の規則に従わなければならない。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v069",
+    "word": "頷く",
+    "reading": "うなずく",
+    "meaning": "Gật đầu",
+    "example": "上司は私の話を、いつも頷きながら、聞いてくれる。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v070",
+    "word": "詫びる",
+    "reading": "わびる",
+    "meaning": "Xin lỗi",
+    "example": "仕事のミスを上司に詫びた。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v071",
+    "word": "やる気",
+    "reading": "",
+    "meaning": "Hứng thú, cảm hứng",
+    "example": "上司にやる気をアピールして、プロジェクトに参加した。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v072",
+    "word": "お世辞",
+    "reading": "おせじ",
+    "meaning": "Tâng bốc , nịnh hót",
+    "example": "あの人はお世辞がうまい。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v073",
+    "word": "ごまをする",
+    "reading": "ごまをする",
+    "meaning": "Xu nịnh",
+    "example": "上司にごまをするなんて、いやだ。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v074",
+    "word": "上等な",
+    "reading": "じょうとうな",
+    "meaning": "Cao cấp",
+    "example": "夏と冬に、クライアントに上等なワインを贈る。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v075",
+    "word": "苦痛",
+    "reading": "くつう",
+    "meaning": "Đau khổ",
+    "example": "残業が毎日続くのは苦痛だ。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v076",
+    "word": "夫人",
+    "reading": "ふじん",
+    "meaning": "Phu nhân , người vợ",
+    "example": "今日、部⻑夫人に初めてお会いした。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v077",
+    "word": "ベテラン",
+    "reading": "ベテラン",
+    "meaning": "Kì cựu",
+    "example": "ベテランの上司にクライアントの情報を教えてもらう。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v078",
+    "word": "平社員",
+    "reading": "たいらしゃいん",
+    "meaning": "Nhân viên quèn",
+    "example": "入社",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v079",
+    "word": "退職",
+    "reading": "たいしょく",
+    "meaning": "Nghỉ việc",
+    "example": "来月から今の会社を退職する。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v080",
+    "word": "転職",
+    "reading": "てんしょく",
+    "meaning": "Chuyển việc",
+    "example": "もっと稼げる会社に転職したい。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v081",
+    "word": "首になる",
+    "reading": "くびになる",
+    "meaning": "Bị sa thải",
+    "example": "先週、会社を首になってしまった。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v082",
+    "word": "独立",
+    "reading": "どくりつ",
+    "meaning": "Độc lập,Ra riêng",
+    "example": "いつか独立して、自分の会社を持ちたい。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v083",
+    "word": "着々(と)",
+    "reading": "ちゃくちゃく",
+    "meaning": "Từng bước vững chắc",
+    "example": "独立する準備を着々と進めている。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v084",
+    "word": "フリー(な)",
+    "reading": "フリー(な)",
+    "meaning": "Tự do, miễn phí",
+    "example": "今フリーで仕事をしている。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v085",
+    "word": "不平",
+    "reading": "ふへい",
+    "meaning": "Sự bất bình",
+    "example": "彼は会社への不平を並べた末、辞めた。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v086",
+    "word": "満足する",
+    "reading": "まんぞくする",
+    "meaning": "Sự hài lòng, thoả mãn",
+    "example": "今の仕事に満足していないので、転職したい。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v087",
+    "word": "辛抱する",
+    "reading": "しんぼうする",
+    "meaning": "Nhẫn nhục, chịu đựng",
+    "example": "あと",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v088",
+    "word": "ぐっと",
+    "reading": "ぐっと",
+    "meaning": "Kìm nén , đè nén",
+    "example": "嫌なことがあっても、辞めずに、ぐっと我慢する。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v089",
+    "word": "負う",
+    "reading": "おう",
+    "meaning": "Gánh chịu",
+    "example": "彼は仕事のミスの責任を負って、退職した。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v090",
+    "word": "溶け込む",
+    "reading": "とこむ",
+    "meaning": "Hoà nhập",
+    "example": "会社の雰囲気に溶け込めず、転職した。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v091",
+    "word": "やむを得ず慣",
+    "reading": "やむをえ",
+    "meaning": "Bất đắc dĩ",
+    "example": "やむを得ず、あと半年会社に残ることにした。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v092",
+    "word": "立ち上げる",
+    "reading": "たあげる",
+    "meaning": "Thành lập Khởi động",
+    "example": "退職して、自分の会社を立ち上げた。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v093",
+    "word": "試みる",
+    "reading": "こころみる",
+    "meaning": "Thử",
+    "example": "来年、独立を試みるつもりだ。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v094",
+    "word": "悔やむ",
+    "reading": "くやむ",
+    "meaning": "Hối hận , tiếc nuối",
+    "example": "前の会社を辞めたことを悔やんでいる。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v095",
+    "word": "見送る",
+    "reading": "みおくる",
+    "meaning": "Xem xét lại Tiễn",
+    "example": "退職は、しばらく、見送ることにした。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v096",
+    "word": "逃す",
+    "reading": "のがす",
+    "meaning": "Bỏ lỡ",
+    "example": "この転職のチャンスを逃したくない。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v097",
+    "word": "重なる",
+    "reading": "かさなる",
+    "meaning": "Chồng chất",
+    "example": "仕事でミスが重なり、自信を失った。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v098",
+    "word": "引き止める",
+    "reading": "ひとめる",
+    "meaning": "Can ngăn, chặn lại",
+    "example": "退職したかったが、上司に引き止められた。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v099",
+    "word": "特殊な",
+    "reading": "とくしゅな",
+    "meaning": "Đặc thù",
+    "example": "この仕事は特殊な能力が必要だ。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v100",
+    "word": "身の回り",
+    "reading": "みまわり",
+    "meaning": "Xung quanh mình",
+    "example": "明日退職するので、身の回りのものを片付ける。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v101",
+    "word": "状況",
+    "reading": "じょうきょう",
+    "meaning": "Tình hình",
+    "example": "会社の状況を見て、退職届を出すつもりだ。",
+    "lesson": 2,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v102",
+    "word": "一家",
+    "reading": "いっか",
+    "meaning": "Cả nhà",
+    "example": "田中さん一家は⻑野に住んでいる。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v103",
+    "word": "ホームヘルパー",
+    "reading": "ホームヘルパー",
+    "meaning": "Người giúp việc",
+    "example": "ホームヘルパーは週",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v104",
+    "word": "役目",
+    "reading": "やくめ",
+    "meaning": "Vai trò",
+    "example": "育児は親の役目だ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v105",
+    "word": "しつけ",
+    "reading": "しつけ",
+    "meaning": "Việc giáo dục (về khuôn phép, nề nếp)",
+    "example": "子供のしつけは大切だ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v106",
+    "word": "養う",
+    "reading": "やしなう",
+    "meaning": "Nuôi dưỡng",
+    "example": "父は一家を養っている。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v107",
+    "word": "継ぐ",
+    "reading": "つぐ",
+    "meaning": "Kế thừa",
+    "example": "父の仕事を継ぐことになった。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v108",
+    "word": "介護する",
+    "reading": "かいごする",
+    "meaning": "Chăm sóc",
+    "example": "家族はみんなで祖母を介護している。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v109",
+    "word": "出産する",
+    "reading": "しゅっさんする",
+    "meaning": "Sinh đẻ",
+    "example": "この病院で出産することにした。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v110",
+    "word": "妊娠する",
+    "reading": "にんしんする",
+    "meaning": "Mang thai",
+    "example": "妹は妊娠3ヶ月だ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v111",
+    "word": "ありがたい",
+    "reading": "ありがたい",
+    "meaning": "Biết ơn, đáng quý",
+    "example": "手伝ってくれて、本当にありがたい。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v112",
+    "word": "つくづく(と)",
+    "reading": "つくづく(と)",
+    "meaning": "Sâu sắc",
+    "example": "家族のありがたさをつくづくと感じる。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v113",
+    "word": "説得する",
+    "reading": "せっとくする",
+    "meaning": "Thuyết phục",
+    "example": "3ヶ月説得した末、やっと父が納得してくれた。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v114",
+    "word": "逆らう",
+    "reading": "さからう",
+    "meaning": "Chống đối, ngược lại",
+    "example": "未成年の子供はよく親に逆らう。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v115",
+    "word": "反省する",
+    "reading": "はんせいする",
+    "meaning": "Kiểm điểm",
+    "example": "過去にしたことを反省して!",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v116",
+    "word": "放っておく",
+    "reading": "ほうっておく",
+    "meaning": "Phớt lờ",
+    "example": "昨日兄と喧嘩したので、今日彼に放っておかれている。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v117",
+    "word": "言いつける",
+    "reading": "",
+    "meaning": "Mách lẻo",
+    "example": "妹は母に僕がサボったのを言いつけた。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v118",
+    "word": "甘える",
+    "reading": "あまえる",
+    "meaning": "Nhõng nhẽo",
+    "example": "妹はいつも甘えている。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v119",
+    "word": "世間知らず",
+    "reading": "せけんしらず",
+    "meaning": "Ngây thơ không hiểu sự đời",
+    "example": "弟は世間知らずだ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v120",
+    "word": "縁",
+    "reading": "えん",
+    "meaning": "Duyên",
+    "example": "縁があったおかげで、私たちは友達になれた。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v121",
+    "word": "頼もしい",
+    "reading": "たのもしい",
+    "meaning": "Đáng tin cậy",
+    "example": "彼女は頼もしそうだ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v122",
+    "word": "見習う",
+    "reading": "みならう",
+    "meaning": "Noi gương",
+    "example": "クラス⻑は真面目な人なので、見習いべきだ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v123",
+    "word": "慰める",
+    "reading": "なぐさめる",
+    "meaning": "An ủi",
+    "example": "元彼と別れた時、彼女は私のそばにいて、なぐさめてくれた。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v124",
+    "word": "察する",
+    "reading": "さっする",
+    "meaning": "Cảm thông",
+    "example": "僕の気持ちを察してくれて、本当ありがとう!",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v125",
+    "word": "思いやり",
+    "reading": "",
+    "meaning": "Sự quan tâm",
+    "example": "友達の思いやりはありがたいことだ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v126",
+    "word": "何気ない",
+    "reading": "なにげない",
+    "meaning": "Thoải mái",
+    "example": "友達との何気ない会話はいつもとても楽しい。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v127",
+    "word": "打ち明ける",
+    "reading": "うあける",
+    "meaning": "Tiết lộ",
+    "example": "親友だけに秘密を打ち明ける。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v128",
+    "word": "あえて",
+    "reading": "あえて",
+    "meaning": "Dám",
+    "example": "親友なので、あえて打ち明けたよ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v129",
+    "word": "盛り上がる",
+    "reading": "もあがる",
+    "meaning": "Sôi động, nổi lên",
+    "example": "彼のおかげで、パーティーが盛り上がった。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v130",
+    "word": "からかう",
+    "reading": "からかう",
+    "meaning": "Trêu chọc",
+    "example": "クラスメートによくからかわれる。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v131",
+    "word": "ふざける",
+    "reading": "ふざける",
+    "meaning": "Đùa giỡn",
+    "example": "友達とふざけて、転んだ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v132",
+    "word": "恵まれる",
+    "reading": "めぐまれる",
+    "meaning": "May mắn có được",
+    "example": "いい友達に恵まれている。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v133",
+    "word": "幹事",
+    "reading": "かんじ",
+    "meaning": "Người điều hành/tổ chức",
+    "example": "中間との飲み会では、いつも僕が幹事だ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v134",
+    "word": "大半",
+    "reading": "たいはん",
+    "meaning": "Phần lớn",
+    "example": "日の大半の時間を友達と過ごしている。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v135",
+    "word": "久しい",
+    "reading": "ひさしい",
+    "meaning": "Đã lâu",
+    "example": "高校時代の友達に久しく会っていない。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v136",
+    "word": "初対面",
+    "reading": "しょたいめん",
+    "meaning": "Lần đầu gặp mặt",
+    "example": "鈴木さんとは初対面だ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v137",
+    "word": "おじぎする",
+    "reading": "おじぎする",
+    "meaning": "Cúi chào",
+    "example": "彼は誰にあっても、おじぎします。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v138",
+    "word": "大家",
+    "reading": "おおや",
+    "meaning": "Chủ nhà",
+    "example": "私のアパートの大家さんは親切な人だ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v139",
+    "word": "飼い主",
+    "reading": "かぬし",
+    "meaning": "Chủ nuôi",
+    "example": "犬にとって、飼い主は家族だ。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v140",
+    "word": "心当たり",
+    "reading": "こころあたり",
+    "meaning": "Biết",
+    "example": "仕事を探しているんですけど、どこがいいか心当たりがありますか?",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v141",
+    "word": "交わす",
+    "reading": "かわす",
+    "meaning": "Trao đổi",
+    "example": "私たちと近所の家族はよく美味しい食べ物を交わしている。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v142",
+    "word": "呼び止める",
+    "reading": "よとめる",
+    "meaning": "Gọi chặn lại",
+    "example": "アパートの前で管理人さんに呼び止められた。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v143",
+    "word": "振り返る",
+    "reading": "ふかえる",
+    "meaning": "Ngoảnh lại, nhìn lại",
+    "example": "後ろを振り返った。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v144",
+    "word": "再会する",
+    "reading": "さいかいする",
+    "meaning": "Gặp lại",
+    "example": "子供頃の友人に再会したい。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v145",
+    "word": "結びつく",
+    "reading": "むすびつく",
+    "meaning": "Nhớ ra, gắn với",
+    "example": "山田さんの顔が結びつけない。",
+    "lesson": 3,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v146",
+    "word": "コミュニケーション",
+    "reading": "コミュニケーション",
+    "meaning": "Sự giao tiếp",
+    "example": "言語はコミュニケーションのためだ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v147",
+    "word": "ネットワーク",
+    "reading": "ネットワーク",
+    "meaning": "Mạng lưới kết nối",
+    "example": "知り合いのネットワークを広げたい。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v148",
+    "word": "直接",
+    "reading": "ちょくせつ",
+    "meaning": "Trực tiếp",
+    "example": "彼に直接に話たい。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v149",
+    "word": "とっさ(に)",
+    "reading": "とっさ(に)",
+    "meaning": "Dứt khoát, ngay lập tức",
+    "example": "小学校の友達に会った時、とっさに名前が思い出せない。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v150",
+    "word": "てっきり",
+    "reading": "てっきり",
+    "meaning": "Cứ tưởng là",
+    "example": "",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "v151",
+    "word": "招く",
+    "reading": "まねく",
+    "meaning": "Mời, gây ra",
+    "example": "彼の話し方は誤解を招いた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v152",
+    "word": "込める",
+    "reading": "こめる",
+    "meaning": "Với tất cả",
+    "example": "お母さんは心を込めて子供に料理を作ってあげた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v153",
+    "word": "大いに",
+    "reading": "おおいに",
+    "meaning": "Nhiều",
+    "example": "彼に大いに助けられた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v154",
+    "word": "気配りする",
+    "reading": "きくばりする",
+    "meaning": "Chu đáo",
+    "example": "これは気配りのいる仕事だ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v155",
+    "word": "ぐち",
+    "reading": "ぐち",
+    "meaning": "Sự than vãn",
+    "example": "君のぐちはもう聞きたくないよ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v156",
+    "word": "カップル",
+    "reading": "カップル",
+    "meaning": "Cặp đôi",
+    "example": "二人はいいカップルだ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v157",
+    "word": "同士",
+    "reading": "どうし",
+    "meaning": "Cùng là...",
+    "example": "二人は恋人同士だ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v158",
+    "word": "つり合う",
+    "reading": "つりあう",
+    "meaning": "Hợp",
+    "example": "彼らはつりあっているね!",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v159",
+    "word": "視線",
+    "reading": "しせん",
+    "meaning": "Ánh mắt",
+    "example": "私たちはお互いに視線を合わせた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v160",
+    "word": "見つめる",
+    "reading": "みつめる",
+    "meaning": "Nhìm chằm chằm",
+    "example": "彼女は知らない人に見つめられた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v161",
+    "word": "うつむく",
+    "reading": "うつむく",
+    "meaning": "Cúi đầu",
+    "example": "彼女は恥ずかしそうにうつむいた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v162",
+    "word": "合コン",
+    "reading": "ごうコン",
+    "meaning": "Tiệc gặp mặt làm quen",
+    "example": "私たちは合コンで知り合った。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v163",
+    "word": "アプローチする",
+    "reading": "アプローチする",
+    "meaning": "",
+    "example": "彼のことが好きなので先にアプローチした。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
+  },
+  {
+    "id": "v164",
+    "word": "運命",
+    "reading": "うんめい",
+    "meaning": "Định mệnh",
+    "example": "私たちがお互いに出会ったのは運命だ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v165",
+    "word": "花嫁",
+    "reading": "はなよめ",
+    "meaning": "Cô dâu",
+    "example": "花嫁はやっぱり美人だね!",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v166",
+    "word": "プロポーズする",
+    "reading": "プロポーズする",
+    "meaning": "",
+    "example": "クリスマスに彼女にプロポースするつもりだ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
+  },
+  {
+    "id": "v167",
+    "word": "誓う",
+    "reading": "ちかう",
+    "meaning": "Thề",
+    "example": "彼女を幸せにすると誓った。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v168",
+    "word": "探る",
+    "reading": "さぐる",
+    "meaning": "Thăm dò, mò mẫm",
+    "example": "親友が彼の気持ちを探りてくれた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v169",
+    "word": "こそこそする",
+    "reading": "こそこそする",
+    "meaning": "Lén lút",
+    "example": "私は彼女とこそこそ付き合っている。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v170",
+    "word": "禁物",
+    "reading": "きんもつ",
+    "meaning": "Điều cấm kỵ",
+    "example": "付き合いには嘘は禁物だ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v171",
+    "word": "囁く",
+    "reading": "ささやく",
+    "meaning": "Thì thầm",
+    "example": "彼は「愛してる」と囁いた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v172",
+    "word": "口実",
+    "reading": "こうじつ",
+    "meaning": "Viện lí do",
+    "example": "夫はいつも頭痛を口実にして、家事の手伝いを全くしてくれない。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v173",
+    "word": "決意する",
+    "reading": "",
+    "meaning": "QUYẾT Ý Quyết định",
+    "example": "彼女にプロポースするのを決意した。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v174",
+    "word": "いわば",
+    "reading": "いわば",
+    "meaning": "Có thể nói...",
+    "example": "この結婚は私にとって、いわば冗談のようだ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v175",
+    "word": "むしろ",
+    "reading": "むしろ",
+    "meaning": "Ngược lại",
+    "example": "彼らは恋人同士というよりむしろライバル同士だと思うよ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v176",
+    "word": "誤解する",
+    "reading": "ごかいする",
+    "meaning": "Hiểu lầm",
+    "example": "話し方のせいで、彼に誤解されてしまった。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v177",
+    "word": "避ける",
+    "reading": "さける",
+    "meaning": "Lảng tránh",
+    "example": "彼の告白が心配なので、一週間避けていた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v178",
+    "word": "ばかにする",
+    "reading": "ばかにする",
+    "meaning": "Coi thường",
+    "example": "いつも彼にばかにされている。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v179",
+    "word": "貶す",
+    "reading": "けなす",
+    "meaning": "Dèm pha",
+    "example": "彼はいつも人を貶してばかりいる。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 49
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v180",
+    "word": "裏切る",
+    "reading": "うらぎりる",
+    "meaning": "Phản bội, phụ lại",
+    "example": "信じていた人に裏切られた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v181",
+    "word": "だます",
+    "reading": "だます",
+    "meaning": "Lừa gạt",
+    "example": "知り合いにだまされた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v182",
+    "word": "にらむ",
+    "reading": "にらむ",
+    "meaning": "Lườm",
+    "example": "彼女は怖い視線で彼をにらんだ。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v183",
+    "word": "黙る",
+    "reading": "だまる",
+    "meaning": "Im lặng",
+    "example": "彼女に怒られる時、黙るしかない。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v184",
+    "word": "口論する",
+    "reading": "こうろんする",
+    "meaning": "Cãi nhau",
+    "example": "こんなことだけで君と口論したくない。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v185",
+    "word": "殴る",
+    "reading": "なぐる",
+    "meaning": "Đánh",
+    "example": "彼女は結婚してから",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v186",
+    "word": "怒鳴る",
+    "reading": "どなる",
+    "meaning": "Gào lên",
+    "example": "怒るあまり、怒鳴った。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v187",
+    "word": "うらむ",
+    "reading": "うらむ",
+    "meaning": "Hận",
+    "example": "裏切られたので、彼女を恨んでいる。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v188",
+    "word": "追い出す",
+    "reading": "おだす",
+    "meaning": "Đuổi đi",
+    "example": "父に家を追い出された。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v189",
+    "word": "仲間外れ",
+    "reading": "なかまはずれ",
+    "meaning": "Cô lập",
+    "example": "クラスメートに仲間外れにされた。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v190",
+    "word": "ばらす",
+    "reading": "ばらす",
+    "meaning": "Tiết lộ, tháo rời",
+    "example": "人の秘密をばらすなんて、ひどい!",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v191",
+    "word": "ささいな",
+    "reading": "ささいな",
+    "meaning": "Nhỏ nhặt",
+    "example": "ささいな問題だから、それほど怒ることはないよ!",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v192",
+    "word": "きっぱり(と)",
+    "reading": "きっぱり(と)",
+    "meaning": "Dứt khoát",
+    "example": "彼に告白されたけど、きっぱりと断った。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v193",
+    "word": "気まずい",
+    "reading": "きまずい",
+    "meaning": "Khó xử",
+    "example": "告白を断った後、私たちは気まずくなった。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 51
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v194",
+    "word": "台無し",
+    "reading": "だいなし",
+    "meaning": "Công cốc",
+    "example": "彼女と親しくする努力は台無しになっちゃった。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 51
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v195",
+    "word": "今更",
+    "reading": "いまさら",
+    "meaning": "Đến bây giờ mới...",
+    "example": "今更謝っては遅かった。",
+    "lesson": 4,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 51
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v196",
+    "word": "一人住まい",
+    "reading": "ひとりずまい",
+    "meaning": "Sống một mình",
+    "example": "一人住まいは自由だけど、寂しいこともある。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v197",
+    "word": "一戶建て",
+    "reading": "いっこだて",
+    "meaning": "Nhà nguyên căn",
+    "example": "",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "v198",
+    "word": "物置",
+    "reading": "ものおき",
+    "meaning": "Phòng chứa đồ",
+    "example": "使わない物は物置に入れておいてください。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v199",
+    "word": "洗面所",
+    "reading": "せんめんしょ",
+    "meaning": "Phòng rửa mặt",
+    "example": "洗濯機は洗面所に置く。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v200",
+    "word": "間取り",
+    "reading": "まどり",
+    "meaning": "Sơ đồ nhà",
+    "example": "間取りの図を見せてください。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v201",
+    "word": "手前",
+    "reading": "てまえ",
+    "meaning": "Phía trước mặt",
+    "example": "手前の交差点を左折してください。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v202",
+    "word": "温もり",
+    "reading": "ぬくもり",
+    "meaning": "Ấm áp",
+    "example": "温もりのある家族を作りたい。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v203",
+    "word": "頑丈な",
+    "reading": "がんじょうな",
+    "meaning": "Bền vững",
+    "example": "我が家は頑丈なので、地震があっても大丈夫だ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v204",
+    "word": "新築する",
+    "reading": "しんちくする",
+    "meaning": "Mới xây",
+    "example": "このマンションは新築なのに、古そうね。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v205",
+    "word": "点検する",
+    "reading": "てんけんする",
+    "meaning": "Bảo dưỡng",
+    "example": "エレベーターは点検中で、階段を使用してください。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v206",
+    "word": "防犯",
+    "reading": "ぼうはん",
+    "meaning": "Phòng chống tội phạm",
+    "example": "このマンションは防犯の設備が備えてあります。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 62
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v207",
+    "word": "警備する",
+    "reading": "けいびする",
+    "meaning": "Bảo vệ",
+    "example": "",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "v208",
+    "word": "賃貸",
+    "reading": "ちんたい",
+    "meaning": "Sự cho thuê",
+    "example": "",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "v209",
+    "word": "敷金",
+    "reading": "しききん",
+    "meaning": "Tiền cọc",
+    "example": "アパートを借りる時、敷金が必要だ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v210",
+    "word": "更新する",
+    "reading": "こうしんする",
+    "meaning": "Gia hạn",
+    "example": "もうすぐこのアパートの契約を更新しなければならない。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v211",
+    "word": "ぞっとする",
+    "reading": "ぞっとする",
+    "meaning": "Rùng mình",
+    "example": "近所は昨日泥棒に入られたことを聞いて、ぞっとした。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v212",
+    "word": "決まり",
+    "reading": "きまり",
+    "meaning": "Quy định",
+    "example": "ここではペットを飼ってはいけない決まりがある。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v213",
+    "word": "物音",
+    "reading": "ものおと",
+    "meaning": "Tiếng động",
+    "example": "毎晩、上の部屋から変な物音がする。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v214",
+    "word": "税金",
+    "reading": "ぜいきん",
+    "meaning": "Tiền thuế",
+    "example": "明日は税金を納めなければならないよ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v215",
+    "word": "公共料金",
+    "reading": "こうきょうりょうきん",
+    "meaning": "Tiền phí sinh hoạt",
+    "example": "日本の公共料金は私の国よりずっと高い。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v216",
+    "word": "手数料",
+    "reading": "てすうりょう",
+    "meaning": "Phí dịch vụ",
+    "example": "この銀行は手数料が高い。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v217",
+    "word": "出費する",
+    "reading": "しゅっぴする",
+    "meaning": "Chi tiêu",
+    "example": "最近、出費が増えてきた。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v218",
+    "word": "立て替える",
+    "reading": "たかえる",
+    "meaning": "Trả trước (hộ ai đó)",
+    "example": "財布を忘れたので、友達に飲み会の勘定を立て替えてもらった。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v219",
+    "word": "返済する",
+    "reading": "へんさいする",
+    "meaning": "Hoàn trả",
+    "example": "毎月のローンの返済が大変だ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v220",
+    "word": "差し引く",
+    "reading": "さひく",
+    "meaning": "Khấu trừ",
+    "example": "遅刻したのは給料から差し引く。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v221",
+    "word": "残高",
+    "reading": "ざんだか",
+    "meaning": "Số dư",
+    "example": "時々、銀行口座の残高をチェックする。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v222",
+    "word": "ごく",
+    "reading": "ごく",
+    "meaning": "Cực kỳ",
+    "example": "この料理はごくうまいよ!",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v223",
+    "word": "せいぜい",
+    "reading": "せいぜい",
+    "meaning": "Cùng lắm cũng chỉ..., hết mức có thể",
+    "example": "私の給料はせいぜい月20万ぐらいだ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v224",
+    "word": "せっせと",
+    "reading": "せっせと",
+    "meaning": "Chăm chỉ",
+    "example": "せっせとバイトをしている。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v225",
+    "word": "大まかな",
+    "reading": "おおまかな",
+    "meaning": "Đại khái",
+    "example": "時間がないから、大まかに説明します。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v226",
+    "word": "赤字",
+    "reading": "あかじ",
+    "meaning": "",
+    "example": "困った。今月も赤字だ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 64
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
+  },
+  {
+    "id": "v227",
+    "word": "好物",
+    "reading": "こうぶつ",
+    "meaning": "Món yêu thích",
+    "example": "私の好物は牛肉だ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v228",
+    "word": "好き嫌い",
+    "reading": "すきらい",
+    "meaning": "Kén chọn",
+    "example": "子供の頃から食べ物に好き嫌いが多い。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v229",
+    "word": "うまい",
+    "reading": "うまい",
+    "meaning": "Ngon, giỏi",
+    "example": "ここのカレーライスはうまい!",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v230",
+    "word": "飽きる",
+    "reading": "あきる",
+    "meaning": "Chán",
+    "example": "僕は飽きっぽい人だ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v231",
+    "word": "くどい",
+    "reading": "くどい",
+    "meaning": "Nặng mùi, dai dẳng",
+    "example": "ベトナムのマムトムは美味しいけど、くどい匂いがある。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v232",
+    "word": "渋い",
+    "reading": "しぶい",
+    "meaning": "Chát",
+    "example": "このバナナはまだ緑なので、渋い。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v233",
+    "word": "物足りない",
+    "reading": "ものたりない",
+    "meaning": "Không thoả mãn",
+    "example": "この料理はまずくないが、物足りない気がする。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v234",
+    "word": "かじる",
+    "reading": "かじる",
+    "meaning": "Gặm",
+    "example": "りんごを一口かじった。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v235",
+    "word": "いける",
+    "reading": "いける",
+    "meaning": "Có thể",
+    "example": "彼はスポーツなら何でもいける。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v236",
+    "word": "ファミレス",
+    "reading": "ファミレス",
+    "meaning": "Nhà hàng gia đình",
+    "example": "晩ご飯はファミレスで食べるつもりだ。",
+    "lesson": 5,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v237",
+    "word": "オーダーする",
+    "reading": "オーダーする",
+    "meaning": "Gọi món",
+    "example": "オーダーを伺って、よろしいでしょうか。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v238",
+    "word": "主食",
+    "reading": "しゅしょく",
+    "meaning": "Món chính",
+    "example": "主食はご飯だ。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v239",
+    "word": "バイキング",
+    "reading": "バイキング",
+    "meaning": "Ăn tự chọn",
+    "example": "て!",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v240",
+    "word": "生",
+    "reading": "なま",
+    "meaning": "Tươi sống",
+    "example": "",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing"
+    ]
+  },
+  {
+    "id": "v241",
+    "word": "トレイ",
+    "reading": "トレイ",
+    "meaning": "Khay",
+    "example": "トレー新しい家のために新しい器を食べたい。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v242",
+    "word": "器",
+    "reading": "うつわ",
+    "meaning": "Đồ đựng",
+    "example": "新しい家のために新しい器を食べたい。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v243",
+    "word": "粗末な",
+    "reading": "そまつな",
+    "meaning": "Sơ sài",
+    "example": "最近、忙しいので食事は粗末になった。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v244",
+    "word": "特製",
+    "reading": "とくせい",
+    "meaning": "Món đồ được làm đặc biệt",
+    "example": "結婚記念日のに特製ケーキを作った。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v245",
+    "word": "催促する",
+    "reading": "さいそくする",
+    "meaning": "Hối thúc",
+    "example": "料理がなかなか来ないので、催促した。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v246",
+    "word": "会計する",
+    "reading": "かいけいする",
+    "meaning": "Tính tiền",
+    "example": "お会計、お願いします。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v247",
+    "word": "ずらり(と)",
+    "reading": "ずらり(と)",
+    "meaning": "Hàng dài",
+    "example": "客はずらりと並んで、入店を待っている。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 76
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v248",
+    "word": "購入する",
+    "reading": "こうにゅうする",
+    "meaning": "Mua vào",
+    "example": "ショッピーで家具を購入した。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v249",
+    "word": "(お)買い得",
+    "reading": "かどく",
+    "meaning": "Mua với giá hời",
+    "example": "スーパーのお買い得商品を毎日チェックしている。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v250",
+    "word": "価格",
+    "reading": "かかく",
+    "meaning": "Giá cả",
+    "example": "価格が毎年上がる。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v251",
+    "word": "金額",
+    "reading": "きんがく",
+    "meaning": "Số tiền",
+    "example": "この店では買った金額によって、クジビクができる。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v252",
+    "word": "手頃な",
+    "reading": "てごろな",
+    "meaning": "Phải chăng (giá cả)",
+    "example": "この店の商品はデザインが素敵で、値段も手頃だ。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v253",
+    "word": "返品する",
+    "reading": "へんぴんする",
+    "meaning": "Trả lại hàng",
+    "example": "買ったばかりなのに故障したので、返品した。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v254",
+    "word": "扱う",
+    "reading": "あつかう",
+    "meaning": "Bán, sử dụng, đối xử",
+    "example": "あの店は輸入品を扱っている。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v255",
+    "word": "実物",
+    "reading": "じつぶつ",
+    "meaning": "Vật thật",
+    "example": "実物は写真と少し異なる。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v256",
+    "word": "消費税",
+    "reading": "しょうひぜい",
+    "meaning": "Thuế tiêu dùng",
+    "example": "この価格には消費税が入っていますか。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v257",
+    "word": "オークション",
+    "reading": "オークション",
+    "meaning": "Buổi đấu giá",
+    "example": "この絵はオークションで買った。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v258",
+    "word": "包装する",
+    "reading": "ほうそうする",
+    "meaning": "Đóng gói",
+    "example": "これを包装してお願いします。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v259",
+    "word": "タブる",
+    "reading": "タブる",
+    "meaning": "Trùng lặp",
+    "example": "同じ本をタブって買ってしまった。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v260",
+    "word": "わりと",
+    "reading": "わりと",
+    "meaning": "Tương đối",
+    "example": "あの店のラーメンはわりと美味しい。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v261",
+    "word": "止す",
+    "reading": "よす",
+    "meaning": "",
+    "example": "タバコをよしなさい!",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
+  },
+  {
+    "id": "v262",
+    "word": "スペース",
+    "reading": "スペース",
+    "meaning": "Khoảng trống",
+    "example": "このスペースに置いといて!",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v263",
+    "word": "粒",
+    "reading": "つぶ",
+    "meaning": "Hạt",
+    "example": "顔にご飯粒が付いている。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v264",
+    "word": "チラシ",
+    "reading": "チラシ",
+    "meaning": "Tờ rơi",
+    "example": "近くのレストランのチラシを拾った。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v265",
+    "word": "月日",
+    "reading": "つきひ",
+    "meaning": "Ngày tháng",
+    "example": "月日が速く経った。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v266",
+    "word": "日時",
+    "reading": "にちじ",
+    "meaning": "Ngày giờ",
+    "example": "会議の日時はメールでお知らせいたします。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v267",
+    "word": "日中",
+    "reading": "にっちゅう",
+    "meaning": "Ban ngày",
+    "example": "日中はアルバイトをしている。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v268",
+    "word": "年中",
+    "reading": "ねんじゅう",
+    "meaning": "Suốt cả năm",
+    "example": "父は年中ゴルフをしている。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v269",
+    "word": "年代",
+    "reading": "ねんだい",
+    "meaning": "Những năm..., thế hệ",
+    "example": "この曲は1990年代に流行した。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v270",
+    "word": "ただ今",
+    "reading": "",
+    "meaning": "Bây giờ",
+    "example": "ただ今、社⻑は会議中だ。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v271",
+    "word": "先ほど",
+    "reading": "",
+    "meaning": "Lúc nãy",
+    "example": "先ほど、出張先に到着したばかりだ。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 78
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v272",
+    "word": "後日",
+    "reading": "ごじつ",
+    "meaning": "Hôm sau",
+    "example": "後日、電話をおかけ直しします。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v273",
+    "word": "従来",
+    "reading": "じゅうらい",
+    "meaning": "Từ trước đến nay",
+    "example": "従来のやり方を変えた方がいい。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v274",
+    "word": "いずれ",
+    "reading": "いずれ",
+    "meaning": "Rồi một ngày nào đó",
+    "example": "いずれ子供たちも自立して、家を出ていく。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v275",
+    "word": "すでに",
+    "reading": "すでに",
+    "meaning": "Đã",
+    "example": "会議はすでに終わった。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v276",
+    "word": "あらかじめ",
+    "reading": "あらかじめ",
+    "meaning": "Trước",
+    "example": "あらかじめ資料をコピーしておいてください。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v277",
+    "word": "一時",
+    "reading": "いちじ",
+    "meaning": "Tạm thời",
+    "example": "大雨のため、新幹線は一時ストップした。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v278",
+    "word": "あくる",
+    "reading": "あくる",
+    "meaning": "Tiếp theo",
+    "example": "大雪が降った。あくる朝、外は真っ白だった。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v279",
+    "word": "永遠に",
+    "reading": "",
+    "meaning": "Vĩnh viễn",
+    "example": "永遠に君のことを愛してる。",
+    "lesson": 6,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing"
+    ]
+  },
+  {
+    "id": "v280",
+    "word": "夜明け",
+    "reading": "よあけ",
+    "meaning": "Rạng sáng",
+    "example": "毎日、夜明け頃に起床して、運動している。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v281",
+    "word": "起床する",
+    "reading": "きしょうする",
+    "meaning": "Thức dậy",
+    "example": "就寝(する):",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v282",
+    "word": "フレッシュな",
+    "reading": "フレッシュな",
+    "meaning": "Tươi",
+    "example": "フレッシュな果物はやっぱり美味しいね!",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v283",
+    "word": "合間",
+    "reading": "あいま",
+    "meaning": "Thời gian trống",
+    "example": "仕事の合間に漢字を勉強する。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v284",
+    "word": "間",
+    "reading": "ま",
+    "meaning": "Thời gian trống",
+    "example": "忙しくて、食べる間もないほどだ。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v285",
+    "word": "乳製品",
+    "reading": "にゅうせいひん",
+    "meaning": "Sản phẩm làm từ sữa",
+    "example": "ヨーグルトは乳製品だ。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v286",
+    "word": "見出し",
+    "reading": "みだし",
+    "meaning": "Đầu đề",
+    "example": "新聞の見出しを読んだ。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v287",
+    "word": "もたれる",
+    "reading": "もたれる",
+    "meaning": "Tựa vào, nặng (bụng)",
+    "example": "この料理は胃にもたれる。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v288",
+    "word": "欠かす",
+    "reading": "かかす",
+    "meaning": "Thiếu",
+    "example": "お金は欠かせないものだ。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v289",
+    "word": "替える",
+    "reading": "かえる",
+    "meaning": "Đổi",
+    "example": "給料をもらった後、車を替えたい。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 90
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v290",
+    "word": "這う",
+    "reading": "はう",
+    "meaning": "Bò",
+    "example": "ありは机を這っている。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v291",
+    "word": "すれ違う",
+    "reading": "すれちがう",
+    "meaning": "Lướt qua (ngược chiều)",
+    "example": "今日、道で元カノとすれ違った。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v292",
+    "word": "一切(〜ない)",
+    "reading": "いっさい",
+    "meaning": "Hoàn toàn không",
+    "example": "彼の過去は一切知りません。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v293",
+    "word": "ろくに(〜ない)",
+    "reading": "ろくに(〜ない)",
+    "meaning": "",
+    "example": "最近、ろくに食べなかったので5キロも痩せた。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing"
+    ]
+  },
+  {
+    "id": "v294",
+    "word": "てきぱき(と)",
+    "reading": "てきぱき(と)",
+    "meaning": "Nhanh chóng",
+    "example": "彼女はてきぱきと仕事を解決した。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v295",
+    "word": "周辺",
+    "reading": "しゅうへん",
+    "meaning": "Xung quanh",
+    "example": "毎朝、公園の周辺を散歩している。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v296",
+    "word": "食物",
+    "reading": "しょくもつ",
+    "meaning": "Đồ ăn",
+    "example": "食物によって食べ方が違う。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v297",
+    "word": "物干し",
+    "reading": "ものほし",
+    "meaning": "Chỗ phơi đồ",
+    "example": "物干しから布団を外して、押し入れにしまった。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v298",
+    "word": "寄り道する",
+    "reading": "よみちする",
+    "meaning": "Tiện đường ghé vào",
+    "example": "帰る途中で、コンビニに寄り道した。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v299",
+    "word": "削る",
+    "reading": "けずる",
+    "meaning": "Cắt giảm, gọt",
+    "example": "予算は削られた。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v300",
+    "word": "思い浮かべる",
+    "reading": "おもうかべる",
+    "meaning": "Liên tưởng",
+    "example": "この本を読んで、自分の過去を思い浮かべた。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v301",
+    "word": "嗅ぐ",
+    "reading": "かぐ",
+    "meaning": "Ngửi",
+    "example": "悪い匂いを嗅いだとたん、吐き出した。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v302",
+    "word": "めりはり",
+    "reading": "めりはり",
+    "meaning": "Nhịp độ",
+    "example": "日課を決めて、生活にめりはりをつけている。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v303",
+    "word": "換気する",
+    "reading": "かんきする",
+    "meaning": "Thông gió",
+    "example": "帰った後、まず窓を開けて換気した。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v304",
+    "word": "いったん",
+    "reading": "いったん",
+    "meaning": "Tạm thời",
+    "example": "いったん止めて、地図を見る。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v305",
+    "word": "後回し",
+    "reading": "あとまわし",
+    "meaning": "Để sau",
+    "example": "結婚なんか後回しにして、まずお金を稼ぎたい。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v306",
+    "word": "ゆったり(と)",
+    "reading": "ゆったり(と)",
+    "meaning": "Thoải mái",
+    "example": "家に帰ったら、ゆったりした気分で過ごす。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v307",
+    "word": "かなえる",
+    "reading": "かなえる",
+    "meaning": "Đạt được",
+    "example": "夢をかなえるために、頑張っている。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v308",
+    "word": "用心する",
+    "reading": "ようじんする",
+    "meaning": "Cẩn trọng",
+    "example": "一人暮らしなので、いつも用心している。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v309",
+    "word": "ほぼ",
+    "reading": "ほぼ",
+    "meaning": "Hầu như",
+    "example": "病気がほぼ治った。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v310",
+    "word": "炊事する",
+    "reading": "すいじする",
+    "meaning": "Nấu ăn",
+    "example": "彼女は炊事が上手だよ。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v311",
+    "word": "煮える",
+    "reading": "にえる",
+    "meaning": "Chín",
+    "example": "魚が煮えて、いい匂いがする。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v312",
+    "word": "味付けする",
+    "reading": "あじつけする",
+    "meaning": "Nêm nếm",
+    "example": "炊事には味付けはすごく大切だ。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v313",
+    "word": "薄める",
+    "reading": "うすめる",
+    "meaning": "Làm nhạt/loãng đi",
+    "example": "味がかなり濃いので、少し水を入れて、薄めた。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v314",
+    "word": "冷やす",
+    "reading": "ひやす",
+    "meaning": "Bây giờ",
+    "example": "皆が",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v315",
+    "word": "千切る",
+    "reading": "ちぎる",
+    "meaning": "Xé",
+    "example": "鶏肉を千切って、コショウ、塩、玉ねぎ、レモンの葉と混ぜた。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v316",
+    "word": "工夫する",
+    "reading": "くふうする",
+    "meaning": "Bỏ công",
+    "example": "母が工夫した料理なので、食べ切った。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v317",
+    "word": "リクエストする",
+    "reading": "リクエストする",
+    "meaning": "Yêu cầu",
+    "example": "家族のリクエストで、メニューを決めた。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v318",
+    "word": "献立",
+    "reading": "こんだて",
+    "meaning": "Thực đơn",
+    "example": "毎日、献立を考えるのは大変だ。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v319",
+    "word": "流し",
+    "reading": "ながし",
+    "meaning": "Bồn rửa",
+    "example": "流しで果物を洗う。",
+    "lesson": 7,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v320",
+    "word": "舐める",
+    "reading": "なめる",
+    "meaning": "Liếm",
+    "example": "ヨーグルトを少し舐めてみた。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v321",
+    "word": "固まる",
+    "reading": "かたまる",
+    "meaning": "Đông cứng",
+    "example": "冷蔵庫に入れたサラダが固まった。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v322",
+    "word": "臭い",
+    "reading": "くさい",
+    "meaning": "Hôi thối",
+    "example": "この料理は臭い!",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v323",
+    "word": "添える",
+    "reading": "そえる",
+    "meaning": "Thêm vào",
+    "example": "サラダにトマトを添えた。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v324",
+    "word": "挟む",
+    "reading": "はさむ",
+    "meaning": "Kẹp, chen ngang",
+    "example": "パンにバーターを挟む。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v325",
+    "word": "余分な",
+    "reading": "よぶんな",
+    "meaning": "Phần dư",
+    "example": "余分に用意しておいた方がいい。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v326",
+    "word": "もてなす",
+    "reading": "もてなす",
+    "meaning": "Tiếp đãi",
+    "example": "先日、手料理でお客様をもてなした。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v327",
+    "word": "賞味期限",
+    "reading": "しょうみきげん",
+    "meaning": "Thời hạn sử dụng tốt nhất",
+    "example": "買い物の時、賞味期限を消費期限を見なければならない。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v328",
+    "word": "手作り",
+    "reading": "てづくり",
+    "meaning": "Thủ công",
+    "example": "高価のプレゼントより、手作りの物の方が好きだ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v329",
+    "word": "清掃する",
+    "reading": "せいそうする",
+    "meaning": "Sự dọn dẹp",
+    "example": "年末の清掃は大変だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 104
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v330",
+    "word": "分類する",
+    "reading": "ぶんるいする",
+    "meaning": "Phân loại",
+    "example": "ごみを分類しなければならない。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v331",
+    "word": "可燃ごみ",
+    "reading": "かねんごみ",
+    "meaning": "Rác cháy được",
+    "example": "ここでは火曜日を金曜日は可燃ゴミの日だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v332",
+    "word": "資源ごみ",
+    "reading": "しげんごみ",
+    "meaning": "Rác tái sinh",
+    "example": "資源ごみはリサイクルできるごみのことだ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v333",
+    "word": "粗大ごみ",
+    "reading": "そだいごみ",
+    "meaning": "Rác cỡ lớn",
+    "example": "日本では、粗大ごみを捨てるとき有料だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v334",
+    "word": "すすぐ",
+    "reading": "すすぐ",
+    "meaning": "Xả, súc",
+    "example": "洗濯物をすすぐ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v335",
+    "word": "泥",
+    "reading": "どろ",
+    "meaning": "Bùn",
+    "example": "靴に泥が付いている。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v336",
+    "word": "生臭い",
+    "reading": "なまぐさい",
+    "meaning": "Hôi tanh",
+    "example": "この料理は生臭い匂いがする。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v337",
+    "word": "狂う",
+    "reading": "くるう",
+    "meaning": "Điên khùng, xáo trộn",
+    "example": "気が狂うほど彼女のことを思い出している。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v338",
+    "word": "吸収する",
+    "reading": "きゅうしゅうする",
+    "meaning": "Hấp thụ, hút",
+    "example": "彼女は栄養の吸収が悪いので、どんなに食べても太らない。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 105
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v339",
+    "word": "表示する",
+    "reading": "ひょうじする",
+    "meaning": "Biểu thị",
+    "example": "このズボンには素材の表示がない。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v340",
+    "word": "双子",
+    "reading": "ふたご",
+    "meaning": "Sinh đôi",
+    "example": "二人は双子の兄弟だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v341",
+    "word": "しゃぶる",
+    "reading": "しゃぶる",
+    "meaning": "Mút",
+    "example": "あの子は飴をしゃぶっている。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v342",
+    "word": "おむつ",
+    "reading": "おむつ",
+    "meaning": "Tã",
+    "example": "そろそろおむつを取り替える時間だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v343",
+    "word": "衣類",
+    "reading": "いるい",
+    "meaning": "Quần áo",
+    "example": "冬の衣類を出そう!",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v344",
+    "word": "入れ替える",
+    "reading": "いかえる",
+    "meaning": "Thay đổi",
+    "example": "年に",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v345",
+    "word": "知恵",
+    "reading": "ちえ",
+    "meaning": "Trí tuệ",
+    "example": "人間の知恵は無限だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v346",
+    "word": "不用品",
+    "reading": "ふようひん",
+    "meaning": "Đồ dùng không cần thiết",
+    "example": "不用品を処分してください。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v347",
+    "word": "処分する",
+    "reading": "しょぶんする",
+    "meaning": "Vứt bỏ, xử phạt",
+    "example": "不用品を処分してください。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v348",
+    "word": "段ボール",
+    "reading": "だんボール",
+    "meaning": "Thùng các-tông",
+    "example": "本を段ボールに入れておいた。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v349",
+    "word": "アンテナ",
+    "reading": "アンテナ",
+    "meaning": "Nêm nếm",
+    "example": "炊事には味付けはすごく大切だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v350",
+    "word": "はがす",
+    "reading": "はがす",
+    "meaning": "Bóc ra",
+    "example": "絵とかポスターとか全部壁からはがした。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 106
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v351",
+    "word": "引っ掛かる",
+    "reading": "ひかかる",
+    "meaning": "Vướng vào",
+    "example": "シャツは椅子に引っかかって、破れた。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v352",
+    "word": "担ぐ",
+    "reading": "かつぐ",
+    "meaning": "Vác, tin",
+    "example": "肩に荷物を担ぐ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v353",
+    "word": "吊るす",
+    "reading": "つるす",
+    "meaning": "Treo",
+    "example": "服をハンガーに吊るす。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v354",
+    "word": "一変する",
+    "reading": "いっぺんする",
+    "meaning": "Hoàn toàn thay đổi",
+    "example": "一人暮らしを初めて以来、生活が一変する。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v355",
+    "word": "まさに",
+    "reading": "まさに",
+    "meaning": "Đúng là",
+    "example": "まさにこの店のうどんは最高だ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v356",
+    "word": "いっそ",
+    "reading": "いっそ",
+    "meaning": "Thà",
+    "example": "北海道に転勤するくらいなら、いっそ会社を辞めた方がましだ。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v357",
+    "word": "さっさとする",
+    "reading": "さっさとする",
+    "meaning": "Nhanh chóng",
+    "example": "さっさと荷物を片付けて!",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v358",
+    "word": "居心地",
+    "reading": "いごこち",
+    "meaning": "Cảm thẩy dễ chịu khi ở",
+    "example": "この部屋はとても居心地がいい。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v359",
+    "word": "くたびれる",
+    "reading": "くたびれる",
+    "meaning": "Mệt mỏi, sờn",
+    "example": "今日はくたびれる日だね。",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 107
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v360",
+    "word": "中身",
+    "reading": "なかみ",
+    "meaning": "Nội dung/vật bên trong",
+    "example": "このはこの中身は何?",
+    "lesson": 8,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 108
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v361",
+    "word": "下町",
+    "reading": "したまち",
+    "meaning": "Khu phố cổ buôn bán",
+    "example": "私は東京の下町で生まれた。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v362",
+    "word": "辺り",
+    "reading": "あたり",
+    "meaning": "Chung quanh",
+    "example": "この辺りはマンションが多い。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v363",
+    "word": "住宅",
+    "reading": "じゅうたく",
+    "meaning": "Nhà ở",
+    "example": "この辺りは高級な住宅が多い。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v364",
+    "word": "地区",
+    "reading": "ちく",
+    "meaning": "Khu vực",
+    "example": "ここは地震が多い地区だ。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v365",
+    "word": "人通り",
+    "reading": "ひとどおり",
+    "meaning": "Người đi đường",
+    "example": "商店街には人通りが多い。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v366",
+    "word": "中間",
+    "reading": "ちゅうかん",
+    "meaning": "Khoảng giữa",
+    "example": "会社と駅の中間に中華レストランがある。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v367",
+    "word": "境",
+    "reading": "さかい",
+    "meaning": "Ranh giới",
+    "example": "この公園は県と県の境にある。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v368",
+    "word": "坂",
+    "reading": "さか",
+    "meaning": "Dốc",
+    "example": "この坂は本当に険しい。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v369",
+    "word": "築く",
+    "reading": "きずく",
+    "meaning": "Xây dựng",
+    "example": "幸せな家族を築きたい。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v370",
+    "word": "落書きする",
+    "reading": "らくがきする",
+    "meaning": "Viết/vẽ bậy",
+    "example": "壁に落書きをしないでください。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v371",
+    "word": "強化する",
+    "reading": "きょうかする",
+    "meaning": "Đẩy mạnh",
+    "example": "このマンションには環境を守る活動を強化している。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 117
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v372",
+    "word": "絶える",
+    "reading": "たえる",
+    "meaning": "Ngưng",
+    "example": "引っ越しした後、元の近所の人との連絡が絶えた。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v373",
+    "word": "避難する",
+    "reading": "ひなんする",
+    "meaning": "Lánh nạn",
+    "example": "地震の場合は近くの公園に避難する。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v374",
+    "word": "抽選する",
+    "reading": "ちゅうせんする",
+    "meaning": "Rút thăm",
+    "example": "アパートの忘年会の抽選で近くのスーパーの割引券が当たった。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v375",
+    "word": "訓練する",
+    "reading": "くんれんする",
+    "meaning": "Huấn luyện",
+    "example": "この町では年に1回、避難訓練を行う。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v376",
+    "word": "見回る",
+    "reading": "みまわる",
+    "meaning": "Theo dõi",
+    "example": "毎晩、パトカーが住宅地を見回っている。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v377",
+    "word": "活気",
+    "reading": "かっき",
+    "meaning": "Sức sống",
+    "example": "この町は活気にあふれる。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v378",
+    "word": "知事",
+    "reading": "ちじ",
+    "meaning": "Tỉnh trưởng",
+    "example": "この県の知事が罷免された。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v379",
+    "word": "自治体",
+    "reading": "じちたい",
+    "meaning": "Tổ chức tự trị",
+    "example": "日本に都道府県、市町村などの自治体がある。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v380",
+    "word": "署名する",
+    "reading": "しょめいする",
+    "meaning": "Ký tên",
+    "example": "こちらに、ご署名をお願いいたします。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v381",
+    "word": "施設",
+    "reading": "しせつ",
+    "meaning": "Cơ sở công cộng",
+    "example": "町の新しい施設がもうすぐできる。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v382",
+    "word": "修正する",
+    "reading": "しゅうせいする",
+    "meaning": "Sửa lại",
+    "example": "住所が間違っているので、修正してください。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v383",
+    "word": "収集する",
+    "reading": "しゅうしゅうする",
+    "meaning": "Thu thập",
+    "example": "この事件に関する情報を収集している。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v384",
+    "word": "配布する",
+    "reading": "はいふする",
+    "meaning": "Phân phát",
+    "example": "資料の音声はインターネットで無料配布されている。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v385",
+    "word": "処理する",
+    "reading": "しょりする",
+    "meaning": "Xử lý",
+    "example": "彼女はトラブルの処理が上手だ。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v386",
+    "word": "提供する",
+    "reading": "ていきょうする",
+    "meaning": "Cung cấp",
+    "example": "役所は生活に必要な情報を提供した。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v387",
+    "word": "需要",
+    "reading": "じゅよう",
+    "meaning": "Nhu cầu",
+    "example": "役所は住⺠の需要に応えられない。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v388",
+    "word": "福祉",
+    "reading": "ふくし",
+    "meaning": "Phúc lợi",
+    "example": "この町は福祉制度がいい。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v389",
+    "word": "年度",
+    "reading": "ねんど",
+    "meaning": "Năm tài khóa",
+    "example": "新しい年度は",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v390",
+    "word": "用途",
+    "reading": "ようと",
+    "meaning": "Công dụng Làm mới",
+    "example": "この機は色々な用途がある。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v391",
+    "word": "応える",
+    "reading": "こたえる",
+    "meaning": "Đáp lại, đáp ứng",
+    "example": "政府の呼び掛けに応えた。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v392",
+    "word": "ロッカー",
+    "reading": "ロッカー",
+    "meaning": "Tủ khóa",
+    "example": "ロッカーに入れた。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v393",
+    "word": "故郷",
+    "reading": "こきょう",
+    "meaning": "Quê hương",
+    "example": "雨が降るたびに、故郷を思い出す。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v394",
+    "word": "地元",
+    "reading": "じもと",
+    "meaning": "Địa phương",
+    "example": "食料品は地元の市場で買う。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v395",
+    "word": "帰省する",
+    "reading": "きせいする",
+    "meaning": "Về quê",
+    "example": "今年の夏休みに帰省するつもりだ。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v396",
+    "word": "離れる",
+    "reading": "はなれる",
+    "meaning": "Cách xa Rời xa",
+    "example": "今、家族と離れて暮らしている。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v397",
+    "word": "はるか(な)",
+    "reading": "はるか(な)",
+    "meaning": "Xa xôi",
+    "example": "この物語ははるか昔からある。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v398",
+    "word": "アクセスする",
+    "reading": "アクセスする",
+    "meaning": "Cách đi Truy cập",
+    "example": "ここから桜駅までのアクセスが分かる?",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v399",
+    "word": "改善する",
+    "reading": "かいぜんする",
+    "meaning": "Cải thiện",
+    "example": "この町の交通が改善された。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v400",
+    "word": "つかむ",
+    "reading": "つかむ",
+    "meaning": "Nắm bắt, Nắm được Nắm",
+    "example": "いいチャンスをつかみたい。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v401",
+    "word": "誇り",
+    "reading": "ほこり",
+    "meaning": "Sự tự hào",
+    "example": "子供は親の誇りだ。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v402",
+    "word": "行事",
+    "reading": "ぎょうじ",
+    "meaning": "Sự kiện",
+    "example": "運動大会はこの町の年中行事だ。",
+    "lesson": 9,
+    "volume": 1,
+    "source": {
+      "document": "[N2-HKI1][NP-TV-QUYỂN 1].pdf",
+      "page": 120
+    },
+    "reviewed": false,
+    "issues": []
+  },
+  {
+    "id": "v04",
+    "word": "内定",
+    "reading": "ないてい",
+    "meaning": "Quyết định tuyển dụng",
+    "example": "三つの会社から内定をもらった。",
+    "legacy": true
+  },
+  {
+    "id": "v19",
+    "word": "公平な",
+    "reading": "こうへいな",
+    "meaning": "Công bằng",
+    "example": "採用は公平に決められる。",
+    "legacy": true
+  },
+  {
+    "id": "v30",
+    "word": "民間",
+    "reading": "みんかん",
+    "meaning": "Tư nhân, dân sự",
+    "example": "民間の企業で働きたい。",
+    "legacy": true
+  },
+  {
+    "id": "v32",
+    "word": "転勤する",
+    "reading": "てんきんする",
+    "meaning": "Thuyên chuyển công tác trong cùng công ty",
+    "example": "うちの会社は転勤が多い。",
+    "legacy": true
   }
 ]

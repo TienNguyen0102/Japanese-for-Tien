@@ -10,7 +10,8 @@
     "content:check": "node scripts/validate-content.mjs",
     "content:extract": "python scripts/extract_review.py",
     "content:import": "node scripts/import-reviewed.mjs",
-    "prebuild": "node scripts/validate-content.mjs"
+    "prebuild": "node scripts/validate-content.mjs",
+    "content:publish-draft": "node scripts/publish-draft.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

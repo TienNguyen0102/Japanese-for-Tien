@@ -4,12 +4,12 @@ Web học từ vựng, Kanji và ngữ pháp tiếng Nhật N2 cho mục đích 
 
 ## Tình trạng
 
-- Từ vựng: **40 mục** đã có trên web (chưa phải toàn bộ Quyển 1).
-- Kanji: **32 chữ** đã có trên web (chưa phải toàn bộ Quyển 1).
-- Ngữ pháp: **10 mẫu** đã có trên web (chưa phải toàn bộ Quyển 1).
+- Từ vựng: **402 mục** đang có trong bản code chuẩn bị upload (398 ứng viên Quyển 1 + 4 mục cũ giữ lại, chưa hoàn tất kiểm tra).
+- Kanji: **132 chữ** trích xuất Quyển 1 (chưa hoàn tất kiểm tra).
+- Ngữ pháp: **44 mẫu** trích xuất Quyển 1 (chưa hoàn tất kiểm tra).
 - Luyện tập trắc nghiệm + tự gõ, ôn câu sai, tiến độ 20/10/3/ngày độc lập, lịch sử trên trình duyệt.
 
-**Điểm mới V1.2:** Nội dung bài học tách khỏi giao diện thành `data/*.json`. Mẫu ngữ pháp mới có thể có câu điền chỗ trống riêng, không cần cập nhật danh sách hardcode trong giao diện. Có hướng dẫn xử lý PDF (`specs/learning-content.md`), công cụ tạo bản nháp cần đối chiếu PDF và công cụ nhập dữ liệu đã kiểm duyệt.
+**Điểm mới V1.2:** Nội dung bài học tách khỏi giao diện thành `data/*.json`. Mẫu ngữ pháp mới có thể có câu điền chỗ trống riêng, không cần cập nhật danh sách hardcode trong giao diện. Có hướng dẫn xử lý PDF (`specs/learning-content.md`), công cụ tạo bản nháp, công cụ nhập dữ liệu đã kiểm duyệt và công cụ cho phép xuất bản dữ liệu trích xuất chưa kiểm duyệt với cảnh báo.
 
 ## Cấu trúc thư mục
 
@@ -55,3 +55,22 @@ Giữ ID cũ của từng mục. Tiến độ và lịch sử sử dụng `local
 ## Bản quyền
 
 Chỉ lưu PDF khi có quyền sử dụng phù hợp. Tránh phát tán tài liệu gốc và hàng đợi trích xuất công khai. Repo Private không biến tài liệu thành nội dung được phép tái phân phối.
+
+## Nhập toàn bộ tài liệu (HKI1/HKI2)
+
+**Lưu ý quan trọng:** Bốn PDF trong GitHub không tự trở thành bài học. Khi repo đã Private, vào **Actions → Extract all N2 material candidates (review required) → Run workflow** để trích xuất từ toàn bộ `materials/*.pdf`. Tải artifact `japanese-all-materials-review` để kiểm tra nội dung. Script tạo bản nháp (không tự điền các trường thiếu và không đưa lên web). Sau khi kiểm tra từng mục và bổ sung `reviewed:true`, dùng `scripts/import-reviewed.mjs` để đưa vào `data/*.json`.
+
+Trong phiên làm việc 28/11/2026, đã đọc đầy đủ hai PDF Quyển 1 tại môi trường trích xuất, tạo **398 ứng viên từ vựng, 132 Kanji và 44 ngữ pháp**; tất cả vẫn là dữ liệu thô cần xác minh. Hai tài liệu Quyển 2 chỉ xác nhận có trong repo, chưa tải được tệp gốc vào môi trường để kiểm duyệt. Không được ghi nhận là “đã nhập toàn bộ” cho tới khi bốn tài liệu đều qua kiểm tra.
+
+Tránh chuyển PDF và file thô sang `public/` hoặc trang web công khai nếu không có quyền tái phân phối nội dung.
+
+
+## Tự động nhập toàn bộ PDF vào website (yêu cầu mới)
+
+Tác giả tài liệu cho phép đưa bản trích xuất lên website ngay cả khi một số mục chưa được đối chiếu thủ công.
+
+- **Dữ liệu hiện tại trong ZIP này:** trích từ 2 PDF Quyển 1 đang có trong phiên xử lý, cùng các mục cũ cần giữ ID; xem `data/manifest.json`.
+- **Nhập đủ Quyển 1 và Quyển 2:** upload các file ZIP này vào repository, giữ nguyên 4 PDF trong `materials/`; mở GitHub → Actions → **Import all N2 PDFs to website data** → **Run workflow**. Workflow sẽ trích cả 4 PDF, lưu `data/*.json`, và commit. Khi Vercel nhận commit, web có thể cập nhật.
+- Trên thẻ học, dữ liệu chưa duyệt được gắn cảnh báo; trường không trích được giữ rỗng, không tự bịa. Bài kiểm tra bỏ qua loại câu hỏi thiếu đáp án.
+- Trước khi chạy workflow, trong **Settings → Actions → General → Workflow permissions** bảo đảm GitHub Actions có quyền ghi Contents (nếu repository cho phép).
+- Nếu muốn hoàn tác, sử dụng tính năng Revert trên commit nhập dữ liệu, không cần force-push.
