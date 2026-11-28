@@ -18,28 +18,41 @@
         "grammar": 44
       },
       "status": "published-as-extracted-needs-review"
+    },
+    {
+      "document": "[N2-HKI2][KANJI - QUYỂN 2].pdf",
+      "pages": 56,
+      "byType": {
+        "kanji": 140
+      },
+      "status": "published-as-extracted-needs-review"
+    },
+    {
+      "document": "[N2-HKI2][NP-TV-QUYỂN 2][5.2022].pdf",
+      "pages": 133,
+      "byType": {
+        "vocabulary": 359,
+        "grammar": 47
+      },
+      "status": "published-as-extracted-needs-review"
     }
   ],
   "counts": {
     "vocabulary": {
-      "count": 402,
-      "importedCandidates": 398,
-      "reviewNeeded": 402
+      "count": 761,
+      "importedCandidates": 757,
+      "reviewNeeded": 761
     },
     "kanji": {
-      "count": 132,
-      "importedCandidates": 132,
-      "reviewNeeded": 132
+      "count": 269,
+      "importedCandidates": 272,
+      "reviewNeeded": 269
     },
     "grammar": {
-      "count": 44,
-      "importedCandidates": 44,
-      "reviewNeeded": 44
+      "count": 91,
+      "importedCandidates": 91,
+      "reviewNeeded": 91
     }
   },
-  "note": "Dữ liệu được đưa lên theo yêu cầu của chủ tài liệu; hiện mới xử lý Quyển 1 trong bản ZIP. Workflow khi chạy trong GitHub sẽ đọc cả 4 PDF để bổ sung Quyển 2. reviewed:false cần kiểm tra, không bịa các trường rỗng.",
-  "awaitingImport": [
-    "[N2-HKI2][KANJI - QUYỂN 2].pdf",
-    "[N2-HKI2][NP-TV-QUYỂN 2][5.2022].pdf"
-  ]
+  "note": "Đã đưa các mục trích xuất vào phần học theo yêu cầu của chủ tài liệu. Trường trống không được đoán; một số cách đọc/nghĩa có thể cần đối chiếu PDF. Các PDF không được phân tích có thể còn thiếu."
 }
