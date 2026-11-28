@@ -1,35 +1,39 @@
 # Japanese for Tien 🇯🇵
 
-Website tự học tiếng Nhật N2, bản V1.
+Website học tiếng Nhật N2 cá nhân, xây dựng bằng Next.js 15 + React 19 + TypeScript.
 
-## Tính năng
+## Những chức năng đang có (V1.1)
 
-- Học riêng 3 phần: **20 từ vựng**, **10 Kanji**, **3 mẫu ngữ pháp** mỗi ngày (mục tiêu, không bắt buộc hoàn thành).
-- Thẻ kiến thức có cách đọc, ý nghĩa, từ ghép, ví dụ.
-- Bài kiểm tra chọn nghĩa, chọn cách đọc, điền từ/ngữ pháp theo câu, ghép chữ với âm Hán Việt và ôn câu sai.
-- Ghi nhận nội dung học mỗi ngày, lưu tiến độ và câu trả lời sai trên **localStorage**, theo từng trình duyệt (chưa đồng bộ đa thiết bị).
-- Responsive desktop/mobile.
+- **Từ vựng:** 40 từ đã nhập từ Quyển 1; cách đọc, nghĩa và ví dụ.
+- **Kanji:** 32 chữ đã nhập từ Quyển 1; âm On/Kun, nghĩa, âm Hán Việt và từ ghép.
+- **Ngữ pháp:** 10 mẫu đã nhập từ Quyển 1; công thức, giải thích và ví dụ.
+- **Mục tiêu theo ngày:** 20 từ, 10 Kanji, 3 mẫu ngữ pháp. Từng phần được theo dõi độc lập.
+- **Lịch sử:** lưu lại hoạt động theo ngày, tổng số mục từng học, số câu đúng/tổng lượt trả lời.
+- **Bài kiểm tra:** trắc nghiệm chọn nghĩa, chọn cách đọc, điền mẫu và **tự gõ đáp án**.
+- **Ôn tập:** giữ danh sách câu sai và cho luyện lại.
 
-## Khởi chạy
+**Dữ liệu lưu bằng `localStorage` trên chính trình duyệt**. Chưa có tài khoản hay đồng bộ giữa các thiết bị. Nên tránh xóa dữ liệu trình duyệt nếu muốn giữ lịch sử.
 
-Yêu cầu Node.js 20+.
+Phiên bản V1.1 có cơ chế chuyển tiến độ V1 cũ (`jft-progress-v1`) sang cấu trúc V2 (`jft-progress-v2`) khi nâng cấp. Các câu hỏi làm sai cũ tiếp tục lưu nếu vẫn tìm được ID.
+
+## Cài và chạy
 
 ```bash
 npm install
 npm run dev
 ```
 
-Mở http://localhost:3000. Kiểm tra kiểu dữ liệu: `npm run typecheck`. Triển khai: import repository vào Vercel, framework Next.js, deploy.
+Mở `http://localhost:3000`. Kiểm tra bằng `npm run typecheck` và `npm run build`.
+
+## Triển khai
+
+1. Upload **nội dung bên trong** thư mục này lên nhánh `main` của GitHub (không upload ZIP nguyên khối).
+2. Kết nối GitHub repository với Vercel; chọn Next.js và Root Directory `./` nếu các file `package.json`, `app`, `lib` ở gốc.
+3. Mỗi lần commit lên `main`, Vercel sẽ tự triển khai nếu cấu hình tự động deploy được bật.
 
 ## Nguồn dữ liệu
 
-Dữ liệu ban đầu trong `lib/data.ts`, nhập thủ công dựa trên hai PDF N2 – Ngân Sakumi Quyển 1 do người dùng cung cấp:
-- Ngữ pháp & từ vựng: trang in 7–8, 12–14.
-- Kanji: trang in 3–5.
+- `[N2-HKI1][NP-TV-QUYỂN 1].pdf` — từ vựng và ngữ pháp.
+- `[N2-HKI1][KANJI - QUYỂN 1].pdf` — Hán tự.
 
-**Đây là bộ dữ liệu mẫu ngày đầu**, không phải toàn bộ tài liệu PDF. Một số ví dụ rút ngắn/biên soạn để phù hợp bài kiểm tra. Cần kiểm chứng trước khi mở rộng ra toàn quyển; tránh đưa lỗi trong bản PDF vào dữ liệu.
-
-## Lưu ý
-
-- Không có đăng nhập, server database hay Vercel project được tạo sẵn.
-- Bài tập là trắc nghiệm có phản hồi ngay; chưa có kéo-thả nối cặp hoặc nhập tự do. Có thể nâng cấp trong các phiên bản kế tiếp.
+Dữ liệu hiện mới được nhập **một phần** để kiểm tra UX và tính đúng đắn. Không tuyên bố đây là toàn bộ nội dung hai quyển. Những câu ví dụ rút ngắn/biên soạn cần được rà soát tiếp trước khi mở rộng toàn bộ tài liệu.
