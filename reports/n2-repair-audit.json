@@ -1,0 +1,1559 @@
+{
+  "status": "source_grounded_repair_unreviewed",
+  "sourceDocuments": {
+    "[N2-HKI2][KANJI - QUYỂN 2].pdf": 56,
+    "[N2-HKI2][NP-TV-QUYỂN 2][5.2022].pdf": 133,
+    "[N2-HKI1][KANJI - QUYỂN 1].pdf": 50,
+    "[N2-HKI1][NP-TV-QUYỂN 1].pdf": 130,
+    "[N2-HKI3][NP-TV-QUYỂN 3].pdf": 120,
+    "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf": 63
+  },
+  "missingSourceFiles": [],
+  "ocrPages": 135,
+  "ocrErrors": [],
+  "before": {
+    "vocabulary": {
+      "word": 0,
+      "reading": 359,
+      "meaning": 139,
+      "example": 115
+    },
+    "kanji": {
+      "char": 0,
+      "on": 35,
+      "kun": 0,
+      "hanviet": 16,
+      "meaning": 39,
+      "example": 45
+    },
+    "grammar": {
+      "pattern": 0,
+      "meaning": 54,
+      "usage": 54,
+      "example": 25,
+      "translation": 36
+    }
+  },
+  "after": {
+    "vocabulary": {
+      "word": 0,
+      "reading": 357,
+      "meaning": 126,
+      "example": 111
+    },
+    "kanji": {
+      "char": 0,
+      "on": 56,
+      "kun": 0,
+      "hanviet": 39,
+      "meaning": 34,
+      "example": 97
+    },
+    "grammar": {
+      "pattern": 0,
+      "meaning": 24,
+      "usage": 54,
+      "example": 25,
+      "translation": 36
+    }
+  },
+  "recoveredFields": {
+    "grammar.meaning": 30,
+    "kanji.hanviet": 2,
+    "kanji.meaning": 20,
+    "kanji.on": 5,
+    "vocabulary.example": 4,
+    "vocabulary.meaning": 13,
+    "vocabulary.reading": 2
+  },
+  "changesByVolume": {
+    "1": {
+      "vocabulary.reading": 2,
+      "vocabulary.example": 4,
+      "vocabulary.meaning": 3,
+      "kanji.on": 1,
+      "grammar.meaning": 2
+    },
+    "2": {
+      "vocabulary.meaning": 4,
+      "kanji.meaning": 1,
+      "kanji.on": 1,
+      "grammar.meaning": 28
+    },
+    "3": {
+      "vocabulary.meaning": 6,
+      "kanji.meaning": 19,
+      "kanji.hanviet": 2,
+      "kanji.on": 3
+    }
+  },
+  "newKanjiCandidates": 63,
+  "newKanjiByDocument": {
+    "[N2-HKI2][KANJI - QUYỂN 2].pdf": 11,
+    "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf": 52
+  },
+  "unresolvedExamples": [
+    {
+      "type": "vocabulary",
+      "id": "v595",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI2][NP-TV-QUYỂN 2][5.2022].pdf",
+        "page": 65
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v762",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 7
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v763",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 7
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v766",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 7
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v767",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 7
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v768",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 7
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v769",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 8
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v770",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 8
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v771",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 8
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v772",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 8
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v773",
+      "fieldMissing": [
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 8
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v774",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 8
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v775",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 8
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v776",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v777",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v778",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v779",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v780",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v781",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v782",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v783",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v785",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 9
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v786",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v787",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v788",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v789",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v790",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v791",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v792",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v793",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v795",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v796",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v797",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v798",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 10
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v799",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 11
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v800",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 11
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v801",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 11
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v802",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 11
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v803",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 11
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v804",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 11
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v805",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 12
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v806",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 12
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v808",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 12
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v809",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 12
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v810",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 19
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v812",
+      "fieldMissing": [
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 19
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v815",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 20
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v816",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 20
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v817",
+      "fieldMissing": [
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 21
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v818",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 21
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v819",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 21
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v820",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 21
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v821",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 21
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v822",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 22
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v823",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 22
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v824",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 22
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v825",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 22
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v826",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 22
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v827",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 22
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v828",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 23
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v830",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 23
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v833",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 23
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v834",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 24
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v835",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 24
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v836",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 24
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v837",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 24
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v839",
+      "fieldMissing": [
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v840",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v842",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v843",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v844",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v845",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v846",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v847",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v848",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 25
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v850",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 26
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v852",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 26
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v853",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 26
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v854",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 26
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v855",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 26
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v856",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 26
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v857",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 26
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v858",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 27
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v861",
+      "fieldMissing": [
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 27
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v862",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 27
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v863",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 27
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v864",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 27
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v866",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 27
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v867",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 28
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v868",
+      "fieldMissing": [
+        "reading",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 28
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v869",
+      "fieldMissing": [
+        "reading"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 28
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v870",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 30
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v871",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 30
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v872",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 30
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v873",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 31
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v874",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 31
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v875",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 31
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v876",
+      "fieldMissing": [
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 31
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v878",
+      "fieldMissing": [
+        "reading",
+        "meaning"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 31
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    },
+    {
+      "type": "vocabulary",
+      "id": "v879",
+      "fieldMissing": [
+        "reading",
+        "meaning",
+        "example"
+      ],
+      "source": {
+        "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+        "page": 31
+      },
+      "reason": [
+        "headword_not_found"
+      ]
+    }
+  ],
+  "unresolvedCount": 428,
+  "notes": [
+    "Recovered values are from source PDF spans and remain unreviewed.",
+    "Do not use empty/unverified fields as quiz answers.",
+    "Numbered Kanji entries not detected as large glyphs can still be missing."
+  ]
+}

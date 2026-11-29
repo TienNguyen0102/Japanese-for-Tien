@@ -196,7 +196,7 @@
   {
     "id": "g013",
     "pattern": "〜とか",
-    "meaning": "",
+    "meaning": "Nghe đâu là...",
     "usage": "Theo như trưởng phòng thì nghe đâu là anh Tanaka sẽ kết hôn vào năm sau. Nghe đâu là bố của anh Tom là giám đốc công ty IT.  Ghen tị quá Theo như lời đồn thì nghe đâu là giám đốc mới nghiêm khắc.",
     "example": "部⻑によると、田中さんは来年結婚するとか。",
     "translation": "Theo như trưởng phòng thì nghe đâu là anh Tanaka sẽ kết hôn vào năm sau.",
@@ -208,7 +208,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -286,7 +289,7 @@
   {
     "id": "g016",
     "pattern": "〜からといって",
-    "meaning": "",
+    "meaning": "Cho dẫu... cũng không hẳn....",
     "usage": "Cho dẫu có tiền cũng không thể nói rằng có thể tự do làm được mọi thứ. Cho dẫu luôn có hàng dài khách xếp hàng cũng không chắc rằng đồ ăn ở tiệm đó ngon. Cho dẫu còn trẻ tuổi, cũng không chắc là cậu ấy sẽ không làm được việc.",
     "example": "金持ちだからって、何でも自由にできると言うわけではない。",
     "translation": "Cho dẫu có tiền cũng không thể nói rằng có thể tự do làm được mọi thứ.",
@@ -298,7 +301,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -933,7 +939,7 @@
   {
     "id": "g054",
     "pattern": "〜てまで/〜までして",
-    "meaning": "",
+    "meaning": "Không... đến mức...",
     "usage": "Đến mức làm cả chuyện ... Mẫu ngữ pháp này thường được sử dụng để biểu thị cảm xúc “Để làm B mà phải thực hiện điều khó khăn như A”; “Không muốn làm điều không tốt như A để đạt được B”. Trong nhiều trường hợp được sử dụng để thể hiện ý phê phán của người nói.",
     "example": "美味しそうなケーキだが、高いお金を払ってまで食べたくない。",
     "translation": "Chiếc bánh ấy ngon đấy, nhưng tôi không muốn ăn nói đến mức phải trả một mức giá",
@@ -945,13 +951,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g055",
     "pattern": "〜よりほかない",
-    "meaning": "",
+    "meaning": "Đành phải",
     "usage": "Cái áo trắng của tôi đã bị dơ. Có giặt cũng không sạch nên chẳng có cách nào đành phải Bởi vì không ai giúp đỡ tôi, nên chẳng có cách nào tôi đành phải làm một mình. Ngoài ra không có phương pháp/ cách thức nào khác. Sử dụng khi trong tâm trạng muốn từ bỏ.",
     "example": "白い服が汚れてしまった。洗っても落ちないから、捨てるよりほかない。",
     "translation": "Cái áo trắng của tôi đã bị dơ. Có giặt cũng không sạch nên chẳng có cách nào đành phải",
@@ -963,7 +972,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -985,7 +997,7 @@
   {
     "id": "g057",
     "pattern": "〜はもとより",
-    "meaning": "",
+    "meaning": "Đương nhiên, nhưng...",
     "usage": "Nhân viên mới là đương nhiên nhưng ngay cả nhân viên ưu tú cũng còn nhiều điều cần Người hâm mộ bóng đá là đương nhiên rồi, nhưng nhiều người dân cũng đến để chào đón đội tuyển quốc gia Việt Nam.",
     "example": "彼は勉強はもとよりスポーツもできます。",
     "translation": "Anh ấy học thì đương nhiên giỏi rồi, nhưng đến chơi thể thao cũng rất tuyệt.",
@@ -997,7 +1009,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1019,7 +1034,7 @@
   {
     "id": "g059",
     "pattern": "〜ことなく",
-    "meaning": "",
+    "meaning": "Mà không",
     "usage": "Mùa hè năm nay mát mẻ, nên có vẻ có thể trải qua mà không cần bật máy lạnh. Để nâng cao trình độ, ngay cả ngày nghỉ họ cũng học hành mà không nghỉ ngơi. Trong kỳ thi đừng luống cuống mà hãy giữ bình tĩnh giải bài cho đến cuối cùng.",
     "example": "今年の夏は涼しいので、クーラーをつけることなく過ごせそうだ",
     "translation": "Mùa hè năm nay mát mẻ, nên có vẻ có thể trải qua mà không cần bật máy lạnh.",
@@ -1031,13 +1046,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g060",
     "pattern": "〜だけ",
-    "meaning": "",
+    "meaning": "Làm thì cứ làm",
     "usage": "Chiếc đầm này, tuyệt đẹp. Tuy có lẽ sẽ không hợp với tôi đâu, nhưng mặc thì tôi vẫn A: Sau 5 ngày nghỉ phép liên tiếp, lại muốn xin nghỉ vì việc riêng, thật khó nói quá. B: Hôm nay nhìn trưởng phòng có vẻ có tâm trạng tốt đó, nên xin thì cứ xin thử đi. Chuyện yêu đương đồng tính,  (tuy khó đó) nhưng cứ nên thử nói với ba mẹ trước đi. Sử dụng khi muốn nói “Có lẽ là không được, nhưng tôi cũng sẽ làm thử”",
     "example": "このドレス、素敵だよね。似合わないかもしれないけど、着るだけ着てみよう",
     "translation": "Chiếc đầm này, tuyệt đẹp. Tuy có lẽ sẽ không hợp với tôi đâu, nhưng mặc thì tôi vẫn",
@@ -1049,7 +1067,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1071,7 +1092,7 @@
   {
     "id": "g062",
     "pattern": "〜に加えて",
-    "meaning": "",
+    "meaning": "Hơn nữa",
     "usage": "Khi tranh luận, không chỉ kỹ năng biện luận mà việc có thể đưa ra những dữ liệu hợp lý cũng rất quan trọng. hơn nữa thời gian khởi động máy cũng lâu.",
     "example": "ディベートする時、論じるスキルに加 て、論理的なデータを述べられるかと",
     "translation": "Khi tranh luận, không chỉ kỹ năng biện luận mà việc có thể đưa ra những dữ liệu hợp lý",
@@ -1083,13 +1104,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g063",
     "pattern": "〜上に",
-    "meaning": "",
+    "meaning": "Không những...mà còn",
     "usage": "",
     "example": "ユニクロは安い上に質もよく多くの人から愛されているブランドだ。",
     "translation": "Uniqlo là nhãn hiệu không những giá thành rẻ mà chất lượng cũng tốt nên được nhiều",
@@ -1101,14 +1125,17 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing",
-      "usage_missing"
+      "usage_missing",
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g064",
     "pattern": "〜か〜ないかのうちに",
-    "meaning": "",
+    "meaning": "Ngay khoảnh khắc",
     "usage": "B xảy ra gần như đồng thời với A. Sử dụng khi muốn nói B xảy ra gần như cùng lúc, hay xảy ra ngay sau khi sự việc/ biến Vế B không đi với ngữ pháp thể hiện ý chí. Chỉ sử dụng để thuật lại những sự việc đã xảy ra trong thực tế, nên vế sau không đi với thể ý chí, hay nhờ vả, phủ định,....; ngoài ra cần phải nhớ là câu này luôn đi với thể quá",
     "example": "作った文章を上書き保存したかしないかのうちに友達に「やめて」と叫ばれ",
     "translation": "Ngay khoảnh khắc tôi lưu đè đoạn văn vừa hoàn thành, tôi đã bị đứa bạn hét lên “Ngừng",
@@ -1120,13 +1147,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g065",
     "pattern": "〜か〜まいか",
-    "meaning": "",
+    "meaning": "Không biết có nên hay không",
     "usage": "Có vẻ như anh ấy đang đau đầu việc có nên hoạt động chung một ngành với bố mẹ hay Cứ tới mùa này thì mỗi sáng là phân vân không biết có nên mang dù đi hay không.",
     "example": "指導先生に出すまでに論文を編集しようかすまいか迷っています。",
     "translation": "Tôi phân vân trước khi nộp cho giáo viên hướng dẫn có nên biên tập lại bài luận văn hay",
@@ -1138,7 +1168,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1160,7 +1193,7 @@
   {
     "id": "g067",
     "pattern": "〜ざるを得ない",
-    "meaning": "",
+    "meaning": "Bắt buộc phải...",
     "usage": "Bởi vì không tấn công sẽ bị tấn không nên bắt buộc phải tấn công. Mang ý nghĩa “Phải làm ...”, “Dẫu thế nào cũng cần làm...”. Thể hiện rằng ngoài phương pháp đó không có cách thức hay sự lựa chọn nào khác. Tuy không muốn làm điều đó nhưng đang ở trong tình huống không thể trốn tránh. Thường được sử dụng trong văn viết.",
     "example": "台風接近のため、1ヶ月間ずっと楽しんでいたイベントを中止せざるを得ない",
     "translation": "Bởi vì bão đang đến gần, nên bắt buộc phải dừng sự kiện tôi mong chờ suốt một tháng.",
@@ -1172,13 +1205,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g068",
     "pattern": "〜たことにする",
-    "meaning": "",
+    "meaning": "Giả vờ",
     "usage": "Để tránh việc giữa anh em xảy ra tranh giành, tôi giả vờ như không có tiền mặc dù giàu Cậu mà sao chép những thông tin trên mạng và giả vờ như mình viết là bị lộ ngay đó.",
     "example": "ぎゃくてん          やぶ",
     "translation": "Tôi muốn giả vờ như không có chuyện bị đối thủ lật ngược bàn thắng.",
@@ -1190,13 +1226,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g069",
     "pattern": "〜というものではない",
-    "meaning": "",
+    "meaning": "Không hẳn",
     "usage": "Mang ý nghĩa “Thông thường thì... nhưng không phải lúc nào cũng đúng”. Được sử dụng giống như「〜わけではない (không hẳn là)」(phủ định không Trong khi 「〜というものでもない」là cách phủ định nhẹ nhàng, thì 「〜と いうものではない」mang sắc thái phủ định mạnh hơn. Cũng có khi vế trước 「〜ば」 được lược bỏ để sử dụng.",
     "example": "結婚は愛があればいいというものでもない。",
     "translation": "Không hẳn nếu kết hôn vì tình yêu thì sẽ tốt.",
@@ -1208,7 +1247,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1230,7 +1272,7 @@
   {
     "id": "g071",
     "pattern": "〜はさておき",
-    "meaning": "",
+    "meaning": "Tạm gác",
     "usage": "Mang ý nghĩa “Trước tiên hãy để vấn đề A qua một bên”, “A không phải là chủ đề nói chuyện hiện tại”. Sử dụng khi muốn chuyển chủ đề của cuộc nói chuyện sang nội dung khác mang Cũng có dạng đi với “Nghi vấn từ +か”",
     "example": "世間の評価はさておき、私は良かったと思う。",
     "translation": "Bỏ qua lời đánh giá của mọi người, tôi nghĩ bạn đã làm rất tốt.",
@@ -1242,7 +1284,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1266,7 +1311,7 @@
   {
     "id": "g073",
     "pattern": "〜にしては",
-    "meaning": "",
+    "meaning": "Để nói là A thì không...",
     "usage": "Bản báo cáo này để nói là thành quả sau khi điều tra thời gian dài, thì dữ liệu thu thập được không chi tiết cho lắm.",
     "example": "このレポートは時間をかけて調査したにしては、詳しいデータが集まっていな",
     "translation": "Bản báo cáo này để nói là thành quả sau khi điều tra thời gian dài, thì dữ liệu thu thập",
@@ -1278,13 +1323,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g074",
     "pattern": "〜ぬく",
-    "meaning": "",
+    "meaning": "Đến cùng",
     "usage": "khăn)」「悲しむ(buồn)」...ずっと 1. Làm ... đến cuối cùng Được sử dụng với ý nghĩa “Nỗ lực, cố gắng để làm điều khó khăn... đến cuối cùng”. 3. Tách rời một phần khỏi tổng thể Ở trường hợp nào ngữ pháp này cũng đi với những từ cố định nên sẽ tiện hơn nếu bạn",
     "example": "決めたことは最後までやりぬきなさい。(1)",
     "translation": "Điều đã quyết định thì sẽ làm đến cuối cùng.",
@@ -1296,7 +1344,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1318,7 +1369,7 @@
   {
     "id": "g076",
     "pattern": "〜かいがある",
-    "meaning": "",
+    "meaning": "Không uổng công",
     "usage": "Không uổng công tôi vượt qua cả gió tuyết để leo núi, phong cảnh trên đỉnh núi đầy Có hiệu quả khi làm... Có cảm giác thoả mãn khi làm... Sử dụng khi muốn nói đặt điều gì đó làm mục tiêu để cố gắng và nhận được kết quả, thành quả tương xứng.",
     "example": "何週間備えるかいがあって、台風による損害が少なくなった。",
     "translation": "Không uổng công chuẩn bị mấy tuần liền, thiệt hại do bão đã giảm đi đáng kể.",
@@ -1330,13 +1381,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g077",
     "pattern": "〜かいもなく",
-    "meaning": "",
+    "meaning": "Uổng công...",
     "usage": "hàng đã bị khách hàng trách mắng rất nặng. Uổng công mỗi năm chính phủ đều dồn tổng lực để phòng chống bão, người chết vì thiên tai vẫn không giảm đi. Ngữ pháp này là dạng phủ định của 「〜かいがある」. Ngữ pháp 「〜かいもなく」 thường được sử dụng hơn.",
     "example": "残業や休日出勤したかいもなく、納期に間に合わずお客様にひどく叱られた。",
     "translation": "Uổng công vừa tăng ca vừa bỏ ngày nghỉ để đi làm, cuối cùng cũng không kịp kỳ hạn giao",
@@ -1348,13 +1402,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g078",
     "pattern": "〜ばかりに",
-    "meaning": "",
+    "meaning": "Chỉ bởi vì",
     "usage": "Chỉ bởi vì trận mưa bất chợt mà tôi phải đến trường trong bộ dạng ướt như chuột lột. Thể hiện tâm trạng đáng tiếc, hối hận của người nói về một sự việc không tốt đã xảy ra, trái với dự đóan; chỉ vì nguyên nhân ... Trong một số trường hợp vế trước là những điều được xem là “tốt/ thuận lợi”; nhưng lại dẫn đến kết quả tiêu cực.",
     "example": "私はちょっと遅れたばかりにあいにくチームのプレゼンテーションに影響を与",
     "translation": "Thật đáng tiếc, chỉ bởi vì tôi đến trễ một tý mà đã ảnh hưởng đến buổi thuyết trình của",
@@ -1366,13 +1423,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g079",
     "pattern": "〜あげく",
-    "meaning": "",
+    "meaning": "Sau khi...",
     "usage": "Biểu hiện một trạng thái tiếp diễn trong khoảng thời gian dài nhưng không mang lại Thường được sử dụng chung với các phó từ như 「散々(...mãi)」、「結局 (cuối cùng)」、「何回も(những mấy lần)」、「繰り返し(lập đi lập lại)」để thể hiện cảm xúc phiền muộn, hối hận. Cũng có khi được sử dụng với dạng 「あげくの果",
     "example": "10 人のめいめいで注文したあげく、ラストオーダーが過ぎてしまった。",
     "translation": "Sau khi từng người của nhóm 10 người gọi món xong thì đã quá thời gian nhận đơn.",
@@ -1384,13 +1444,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g080",
     "pattern": "〜きり",
-    "meaning": "",
+    "meaning": "3.1 Kể từ khi...suốt",
     "usage": "Nhật Bản là nước có tuổi thọ cao nhưng số người già đã mất cũng nhiều không kém. Ngữ pháp biểu thị ý nghĩa sau khi thực hiện trạng thái A, “Trạng thái được tiếp diễn suốt”, hay “Hoài không làm B (B là hành động thường được làm)”. B thường là nội dụng phủ định đường dùng nhiều để thể hiện tâm trạng đáng tiếc. Trong văn nói thường dùng dạng「っきり」",
     "example": "彼はいつも部屋にこもったきり食事時間まで全然出てこない。",
     "translation": "Anh ấy lúc nào cũng rúc ở trong phòng suốt, chỉ đến giờ ăn mới ló mặt ra.",
@@ -1402,13 +1465,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g081",
     "pattern": "〜どころじゃない",
-    "meaning": "",
+    "meaning": "Không phải lúc",
     "usage": "Không phải là hoàn cảnh (phù hợp) để làm... Bởi vì một lý do nào đó, nên đang ở trong tình huống không thể làm... Ngữ pháp được dùng nhiều trong hội thoại, sử dụng để giải thích về tình huống đang gặp phải của bản thân. 「それどころではない」là cụm thường được sử dụng.",
     "example": "午後ごろ台風が上陸する警報があるので、全然海に潜 るどころじゃありませ",
     "translation": "Đã có cảnh báo rằng bão sẽ đổ bộ khỏang chiều tối nay nên hoàn toàn không phải lúc đi",
@@ -1420,13 +1486,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g082",
     "pattern": "〜ところだった",
-    "meaning": "",
+    "meaning": "Suýt chút nữa",
     "usage": "ころだったのに」 để diễn tả tâm trạng hối hận, tiếc nuối. Trong trường hợp vế B là sự việc/ tình huống xấu thường được sử dụng chung với các phó từ như là 「もう少しで (một chút nữa thôi)」、「あと少しで (còn một chút nữa)」、「危うく (suýt)」、「うっかり(béng mất)」 Không thể sử dụng trong các tình huống khó tránh do các hiện tượng tự nhiên gây ra",
     "example": "スウェーデンの風景は本当に綺麗で、うっかり集合時間をわすれるところだっ",
     "translation": "Vì phong cảnh của Thụy Điển quá đỗi xinh đẹp, đến nỗi suýt chút nữa tôi đã quên béng",
@@ -1438,7 +1507,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1460,7 +1532,7 @@
   {
     "id": "g084",
     "pattern": "〜ばこそ",
-    "meaning": "",
+    "meaning": "Chính bởi vì...",
     "usage": "Chính bởi vì cô ấy có dáng người nhỏ, nên mặc dù đã ngoài 40 nhưng nhìn vẫn trẻ như Chính bởi vì con nghĩ về sức khỏe của mẹ con mới khuyên mẹ nên chụp x-quang đó. Con người, chính bởi vì có ham muốn mưu cầu hạnh phúc nên mới khai thác được nhiều",
     "example": "彼女は小柄であればこそ、40 歳過ぎても30 歳のように若く見える。",
     "translation": "Chính bởi vì cô ấy có dáng người nhỏ, nên mặc dù đã ngoài 40 nhưng nhìn vẫn trẻ như",
@@ -1472,13 +1544,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g085",
     "pattern": "〜以上",
-    "meaning": "",
+    "meaning": "Một khi...",
     "usage": "Một khi được tham gia Sea Game, tôi nhất định luyện tập cơ bắp thật khắc nhiệt để giành Bởi vì là tình huống A nên đương nhiên/ chắc chắn B. Vế sau thường đi với những cụm từ mang sắc thái quyết đoán, quả quyết mạnh mẽ như 「〜なければならない (bắt buộc phải)・べきだ (nên)・つもりだ (dự Có ý nghĩa tương tự ngữ pháp 「〜からには」đã học ở N3.",
     "example": "僕は障害者だとしてもこの大学に入学した上はちゃんと卒業したいです。",
     "translation": "Cho dẫu tôi là người khuyết tật, một khi nhập học vào trường đại học này tôi nhất định",
@@ -1490,13 +1565,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g086",
     "pattern": "〜に相違ない",
-    "meaning": "",
+    "meaning": "Nhất định",
     "usage": "Dựa vào mức độ chắc chắn của người nói thì 「〜に相違ない」là cao nhất. Theo thứ tự 「〜 「〜に決まっている」, tôi nghĩ là (người nói với tâm trạng dẫu sự thật có khác với dự đoán cũng không sao) 「〜に違いない」, tôi chắc chắn là... 「〜に相違ない」, tôi có niềm tin chắc chắn nó là sự thật.",
     "example": "明日は雨に決まっています。",
     "translation": "Tôi nghĩ ngày mai trời sẽ mưa.",
@@ -1508,7 +1586,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1530,7 +1611,7 @@
   {
     "id": "g088",
     "pattern": "〜やら〜やら",
-    "meaning": "",
+    "meaning": "Vừa...vừa",
     "usage": "Chúng ta đã từng học 3 ngữ pháp có ý nghĩa “Nêu lên ví dụ tiêu biểu trong một nhóm sự vật/ sự việc”. Nhưng 3 ngữ pháp vẫn tồn tại những điểm khác nhau. 「〜や〜など」 chỉ sử dụng để liệt kê danh từ 「〜たり〜たり」chỉ sử dụng để liệt kê động từ 「〜やら〜やら」sử dụng để liệt kê đồng đẳng (bao hàm cảm xúc phức tạp, tiêu",
     "example": "彼に振られて悔しいやら悲しいやら、最悪な一日だった。",
     "translation": "Sau khi bị anh ấy đá, tôi có cảm giác vừa nuối tiếc, vừa đau khổ, hôm nay là ngày tồi tệ",
@@ -1542,13 +1623,16 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
     "id": "g089",
     "pattern": "〜にしろ〜にしろ",
-    "meaning": "",
+    "meaning": "Cho dù là A hay là B",
     "usage": "Cho dù là chó hay là mèo, nuôi thú cưng đều cực như nhau. Hễ uống thuốc, cho dù là thuốc Đông y hay Tây y thì chắc chắn đều có tác dụng phụ. Cho dù là thích hay ghét, mỗi ngày con đều phải ăn rau để giữ sức khoẻ.",
     "example": "犬にしても猫にしてもペットを飼うのは大変だ。",
     "translation": "Cho dù là chó hay là mèo, nuôi thú cưng đều cực như nhau.",
@@ -1560,7 +1644,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {
@@ -1584,7 +1671,7 @@
   {
     "id": "g091",
     "pattern": "〜という",
-    "meaning": "",
+    "meaning": "A, B tất cả",
     "usage": "Sự cố cháy rừng lần này, nguyên vùng bị cháy rụi không còn một thân cây. Ở Nhật vào dịp Tết tất cả đền chùa đều đông nghẹt khách viếng thăm.",
     "example": "全身の力という力を尽くして金メダルをとってみせます。",
     "translation": "Tôi sẽ sử dụng tất cả sức lực để giành huy chương vàng cho bạn thấy.",
@@ -1596,7 +1683,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "grammar_heading_gloss"
     ]
   },
   {

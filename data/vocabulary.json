@@ -664,7 +664,7 @@
   {
     "id": "v049",
     "word": "取り引きする",
-    "reading": "",
+    "reading": "するきする",
     "meaning": "Giao dịch",
     "example": "うちの会社は一流企業と引き取りがある。",
     "lesson": 1,
@@ -675,7 +675,10 @@
     },
     "reviewed": false,
     "issues": [
-      "reading_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "ruby_on_source_page"
     ]
   },
   {
@@ -2189,7 +2192,7 @@
     "word": "てっきり",
     "reading": "てっきり",
     "meaning": "Cứ tưởng là",
-    "example": "",
+    "example": "先日、部⻑のお宅に招かれた。",
     "lesson": 4,
     "volume": 1,
     "source": {
@@ -2198,7 +2201,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "example_on_source_page"
     ]
   },
   {
@@ -2385,7 +2391,7 @@
     "id": "v163",
     "word": "アプローチする",
     "reading": "アプローチする",
-    "meaning": "",
+    "meaning": "Vì thích anh ấy nên tôi đã tiếp cận trước.",
     "example": "彼のことが好きなので先にアプローチした。",
     "lesson": 4,
     "volume": 1,
@@ -2395,7 +2401,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -2432,7 +2441,7 @@
     "id": "v166",
     "word": "プロポーズする",
     "reading": "プロポーズする",
-    "meaning": "",
+    "meaning": "Tôi định sẽ cầu hôn cô ấy vào ngày Giáng sinh.",
     "example": "クリスマスに彼女にプロポースするつもりだ。",
     "lesson": 4,
     "volume": 1,
@@ -2442,7 +2451,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -2538,7 +2550,7 @@
   {
     "id": "v173",
     "word": "決意する",
-    "reading": "",
+    "reading": "するする",
     "meaning": "QUYẾT Ý Quyết định",
     "example": "彼女にプロポースするのを決意した。",
     "lesson": 4,
@@ -2549,7 +2561,10 @@
     },
     "reviewed": false,
     "issues": [
-      "reading_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "ruby_on_source_page"
     ]
   },
   {
@@ -3054,7 +3069,7 @@
     "word": "警備する",
     "reading": "けいびする",
     "meaning": "Bảo vệ",
-    "example": "",
+    "example": "賃貸のアパートに住んでいる。",
     "lesson": 5,
     "volume": 1,
     "source": {
@@ -3063,7 +3078,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "example_on_source_page"
     ]
   },
   {
@@ -3071,7 +3089,7 @@
     "word": "賃貸",
     "reading": "ちんたい",
     "meaning": "Sự cho thuê",
-    "example": "",
+    "example": "アパートを借りる時、敷金が必要だ。",
     "lesson": 5,
     "volume": 1,
     "source": {
@@ -3080,7 +3098,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "example_on_source_page"
     ]
   },
   {
@@ -3555,7 +3576,7 @@
     "word": "生",
     "reading": "なま",
     "meaning": "Tươi sống",
-    "example": "",
+    "example": "食べたい物をトレイに入れた。",
     "lesson": 6,
     "volume": 1,
     "source": {
@@ -3564,7 +3585,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "example_on_source_page"
     ]
   },
   {
@@ -4359,7 +4383,7 @@
     "id": "v293",
     "word": "ろくに(〜ない)",
     "reading": "ろくに(〜ない)",
-    "meaning": "",
+    "meaning": "(Không) đầy đủ, ít",
     "example": "最近、ろくに食べなかったので5キロも痩せた。",
     "lesson": 7,
     "volume": 1,
@@ -4369,7 +4393,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -7515,7 +7542,7 @@
     "id": "v503",
     "word": "休講する",
     "reading": "きゅうこうする",
-    "meaning": "",
+    "meaning": "(Giờ học) được nghỉ",
     "example": "休講なので自習する。",
     "lesson": 12,
     "volume": 2,
@@ -7525,7 +7552,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -9495,7 +9525,7 @@
     "id": "v634",
     "word": "岸",
     "reading": "きし",
-    "meaning": "",
+    "meaning": "Liệu có thể bơi đến bờ kia của dòng sông?",
     "example": "川の向こうの岸まで泳げるだろうか。",
     "lesson": 15,
     "volume": 2,
@@ -9505,7 +9535,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -10480,7 +10513,7 @@
     "id": "v699",
     "word": "不調(な)",
     "reading": "ふちょう",
-    "meaning": "",
+    "meaning": "(tình trạng) không khoẻ",
     "example": "体の不調を感じたら、すぐに病院に行った方がいい。",
     "lesson": 17,
     "volume": 2,
@@ -10490,7 +10523,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -11292,7 +11328,7 @@
     "id": "v753",
     "word": "かさかさ(な・する)",
     "reading": "かさかさ(な・する)",
-    "meaning": "",
+    "meaning": "Vì không thường xuyên chăm sóc nên da khô ráp.",
     "example": "あまりクアしないから、肌がかさかさしている。",
     "lesson": 18,
     "volume": 2,
@@ -11302,7 +11338,10 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -12701,7 +12740,7 @@
     "id": "v831",
     "word": "デモ",
     "reading": "デモ",
-    "meaning": "",
+    "meaning": "Biểu tình Bị",
     "example": "先週の日曜日にデモが行われた。",
     "lesson": 20,
     "volume": 3,
@@ -12711,8 +12750,11 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing",
-      "layout3_auto_candidate"
+      "layout3_auto_candidate",
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -14372,7 +14414,7 @@
     "id": "v922",
     "word": "平凡(な)",
     "reading": "",
-    "meaning": "",
+    "meaning": "Bình thường, bình lặng",
     "example": "な毎日で退屈だ。",
     "lesson": 22,
     "volume": 3,
@@ -14382,9 +14424,12 @@
     },
     "reviewed": false,
     "issues": [
+      "layout3_auto_candidate",
       "reading_missing",
-      "meaning_missing",
-      "layout3_auto_candidate"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -15550,7 +15595,7 @@
     "id": "v986",
     "word": "一上で",
     "reading": "",
-    "meaning": "",
+    "meaning": "cần thiết khi làm",
     "example": "気を付けることなど言いたい時によく",
     "lesson": 23,
     "volume": 3,
@@ -15560,9 +15605,12 @@
     },
     "reviewed": false,
     "issues": [
+      "layout3_auto_candidate",
       "reading_missing",
-      "meaning_missing",
-      "layout3_auto_candidate"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -15606,7 +15654,7 @@
     "id": "v989",
     "word": "(学ぶ)",
     "reading": "",
-    "meaning": "",
+    "meaning": "thể cứ",
     "example": "",
     "lesson": 23,
     "volume": 3,
@@ -15616,10 +15664,13 @@
     },
     "reviewed": false,
     "issues": [
-      "reading_missing",
-      "meaning_missing",
       "example_missing",
-      "layout3_auto_candidate"
+      "layout3_auto_candidate",
+      "reading_missing",
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -15959,7 +16010,7 @@
     "id": "v1008",
     "word": "が動く",
     "reading": "",
-    "meaning": "",
+    "meaning": "Tôi",
     "example": "、心が動いた。",
     "lesson": 24,
     "volume": 3,
@@ -15969,9 +16020,12 @@
     },
     "reviewed": false,
     "issues": [
+      "layout3_auto_candidate",
       "reading_missing",
-      "meaning_missing",
-      "layout3_auto_candidate"
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
@@ -17211,7 +17265,7 @@
     "id": "v1075",
     "word": "のみな",
     "reading": "のみな",
-    "meaning": "",
+    "meaning": "không",
     "example": "らず、大人でも楽しめる漫画です。",
     "lesson": 24,
     "volume": 3,
@@ -17221,8 +17275,11 @@
     },
     "reviewed": false,
     "issues": [
-      "meaning_missing",
-      "layout3_auto_candidate"
+      "layout3_auto_candidate",
+      "verify_recovered_fields"
+    ],
+    "repairEvidence": [
+      "vi_definition_on_source_page"
     ]
   },
   {
