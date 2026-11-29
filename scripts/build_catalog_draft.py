@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse, json, re, unicodedata, collections
 from pathlib import Path
 import fitz
+from extract_volume3 import extract_volume3
 
 BASE=Path(__file__).resolve().parents[1]
 CJK=re.compile(r'[一-龯々〆ヵヶ㐀-䶿ぁ-ゖァ-ヺ]')
@@ -247,19 +248,41 @@ def grammar_extract(doc,pages,filename):
 
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--source',default=str(BASE/'materials'));ap.add_argument('--out',default=str(BASE/'.generated/catalog-draft.json'));args=ap.parse_args()
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--source',default=str(BASE/'materials'))
+    ap.add_argument('--out',default=str(BASE/'.generated/catalog-draft.json'))
+    ap.add_argument('--diagnostics',default=str(BASE/'.generated/extraction-diagnostics.json'))
+    ap.add_argument('--ocr',choices=['auto','off','force'],default='auto',help='OCR is only attempted on image-only pages by default')
+    ap.add_argument('--ocr-languages',default='jpn+vie')
+    ap.add_argument('--require-volume3',action='store_true',help='Fail if volume 3 contains no candidates for an expected subject')
+    args=ap.parse_args()
     sources=sorted(Path(args.source).glob('*.pdf'))
     if not sources:raise SystemExit('No PDFs found')
-    allitems=[];summary=[]
+    allitems=[];summary=[];diagnostics=[];volume3_errors=[]
     for f in sources:
         with fitz.open(f) as doc:
-            pages=[norm(p.get_text()) for p in doc];category='kanji' if 'KANJI' in f.name.upper() else 'vocabulary-grammar'
-            items=kanji_extract(doc,pages,f.name) if category=='kanji' else vocab_extract(doc,pages,f.name)+grammar_extract(doc,pages,f.name)
+            pages=[norm(p.get_text()) for p in doc]
+            category='kanji' if 'KANJI' in f.name.upper() else 'vocabulary-grammar'
+            is_vol3=bool(re.search(r'HKI\s*3',f.name,re.I))
+            if is_vol3:
+                items,detail=extract_volume3(doc,f.name,category,ocr=args.ocr,ocr_languages=args.ocr_languages)
+                diagnostics.append({'document':f.name,'pages':detail})
+                counts=collections.Counter(x['type'] for x in items)
+                expected=['kanji'] if category=='kanji' else ['vocabulary','grammar']
+                minimum={'kanji':15,'vocabulary':20,'grammar':3}
+                missing=[f'{kind} ({counts[kind]} < {minimum[kind]})' for kind in expected if counts[kind]<minimum[kind]]
+                if missing:volume3_errors.append(f'{f.name}: too few candidates for {", ".join(missing)}')
+            else:
+                items=kanji_extract(doc,pages,f.name) if category=='kanji' else vocab_extract(doc,pages,f.name)+grammar_extract(doc,pages,f.name)
             summary.append({'document':f.name,'pages':len(doc),'byType':dict(collections.Counter(x['type'] for x in items))})
             allitems+=items
     out={'status':'DRAFT_REVIEW_REQUIRED','sources':summary,'items':allitems}
     Path(args.out).parent.mkdir(parents=True,exist_ok=True)
     Path(args.out).write_text(json.dumps(out,indent=2,ensure_ascii=False),encoding='utf-8')
-    print(json.dumps({'sources':summary,'items':len(allitems),'issues':collections.Counter(k for it in allitems for k in it['issues'])},ensure_ascii=False,indent=2,default=dict))
+    Path(args.diagnostics).parent.mkdir(parents=True,exist_ok=True)
+    Path(args.diagnostics).write_text(json.dumps({'sourceSummary':summary,'volume3':diagnostics,'warnings':volume3_errors},indent=2,ensure_ascii=False),encoding='utf-8')
+    print(json.dumps({'sources':summary,'items':len(allitems),'issues':collections.Counter(k for it in allitems for k in it['issues']), 'volume3Warnings':volume3_errors,'diagnostics':args.diagnostics},ensure_ascii=False,indent=2,default=dict))
+    if args.require_volume3 and volume3_errors:
+        raise SystemExit('Volume 3 extraction incomplete; see diagnostics: '+ '; '.join(volume3_errors))
 
 if __name__=='__main__':main()
