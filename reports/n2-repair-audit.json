@@ -14,29 +14,6 @@
   "before": {
     "vocabulary": {
       "word": 0,
-      "reading": 359,
-      "meaning": 139,
-      "example": 115
-    },
-    "kanji": {
-      "char": 0,
-      "on": 35,
-      "kun": 0,
-      "hanviet": 16,
-      "meaning": 39,
-      "example": 45
-    },
-    "grammar": {
-      "pattern": 0,
-      "meaning": 54,
-      "usage": 54,
-      "example": 25,
-      "translation": 36
-    }
-  },
-  "after": {
-    "vocabulary": {
-      "word": 0,
       "reading": 357,
       "meaning": 126,
       "example": 111
@@ -57,41 +34,39 @@
       "translation": 36
     }
   },
-  "recoveredFields": {
-    "grammar.meaning": 30,
-    "kanji.hanviet": 2,
-    "kanji.meaning": 20,
-    "kanji.on": 5,
-    "vocabulary.example": 4,
-    "vocabulary.meaning": 13,
-    "vocabulary.reading": 2
-  },
-  "changesByVolume": {
-    "1": {
-      "vocabulary.reading": 2,
-      "vocabulary.example": 4,
-      "vocabulary.meaning": 3,
-      "kanji.on": 1,
-      "grammar.meaning": 2
+  "after": {
+    "vocabulary": {
+      "word": 0,
+      "reading": 357,
+      "meaning": 126,
+      "example": 111
     },
-    "2": {
-      "vocabulary.meaning": 4,
-      "kanji.meaning": 1,
-      "kanji.on": 1,
-      "grammar.meaning": 28
+    "kanji": {
+      "char": 0,
+      "on": 56,
+      "kun": 0,
+      "hanviet": 39,
+      "meaning": 33,
+      "example": 97
     },
-    "3": {
-      "vocabulary.meaning": 6,
-      "kanji.meaning": 19,
-      "kanji.hanviet": 2,
-      "kanji.on": 3
+    "grammar": {
+      "pattern": 0,
+      "meaning": 24,
+      "usage": 54,
+      "example": 25,
+      "translation": 36
     }
   },
-  "newKanjiCandidates": 63,
-  "newKanjiByDocument": {
-    "[N2-HKI2][KANJI - QUYỂN 2].pdf": 11,
-    "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf": 52
+  "recoveredFields": {
+    "kanji.meaning": 1
   },
+  "changesByVolume": {
+    "3": {
+      "kanji.meaning": 1
+    }
+  },
+  "newKanjiCandidates": 0,
+  "newKanjiByDocument": {},
   "unresolvedExamples": [
     {
       "type": "vocabulary",
@@ -1550,7 +1525,7 @@
       ]
     }
   ],
-  "unresolvedCount": 428,
+  "unresolvedCount": 497,
   "notes": [
     "Recovered values are from source PDF spans and remain unreviewed.",
     "Do not use empty/unverified fields as quiz answers.",

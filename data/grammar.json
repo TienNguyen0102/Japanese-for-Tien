@@ -208,10 +208,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -301,10 +298,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -951,10 +945,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -972,10 +963,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1009,10 +997,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1046,10 +1031,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1067,10 +1049,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1104,10 +1083,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1125,11 +1101,8 @@
     },
     "reviewed": false,
     "issues": [
-      "usage_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing",
+      "usage_missing"
     ]
   },
   {
@@ -1147,10 +1120,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1168,10 +1138,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1205,10 +1172,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1226,10 +1190,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1247,10 +1208,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1284,10 +1242,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1323,10 +1278,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1344,10 +1296,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1381,10 +1330,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1402,10 +1348,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1423,10 +1366,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1444,10 +1384,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1465,10 +1402,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1486,10 +1420,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1507,10 +1438,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1544,10 +1472,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1565,10 +1490,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1586,10 +1508,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1623,10 +1542,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1644,10 +1560,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {
@@ -1683,10 +1596,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "grammar_heading_gloss"
+      "meaning_missing"
     ]
   },
   {

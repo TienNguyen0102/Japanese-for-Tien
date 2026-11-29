@@ -1384,16 +1384,7 @@
       "page": 31
     },
     "reviewed": false,
-    "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "arrow_example_on_source_page",
-      "corrected_on_from_printed_readings",
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji",
-      "on_next_to_printed_kanji"
-    ]
+    "issues": []
   },
   {
     "id": "k082",
@@ -3956,15 +3947,7 @@
       "page": 36
     },
     "reviewed": false,
-    "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "arrow_example_on_source_page",
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji",
-      "on_next_to_printed_kanji"
-    ]
+    "issues": []
   },
   {
     "id": "k231",
@@ -3981,16 +3964,7 @@
       "page": 37
     },
     "reviewed": false,
-    "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "arrow_example_on_source_page",
-      "corrected_on_from_printed_readings",
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji",
-      "on_next_to_printed_kanji"
-    ]
+    "issues": []
   },
   {
     "char": "宇",
@@ -4010,7 +3984,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0308"
+    "id": "k0308",
+    "legacy": true
   },
   {
     "id": "k232",
@@ -4134,7 +4109,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0309"
+    "id": "k0309",
+    "legacy": true
   },
   {
     "char": "飾",
@@ -4154,7 +4130,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0310"
+    "id": "k0310",
+    "legacy": true
   },
   {
     "char": "菊",
@@ -4174,7 +4151,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0311"
+    "id": "k0311",
+    "legacy": true
   },
   {
     "char": "枝",
@@ -4194,7 +4172,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0312"
+    "id": "k0312",
+    "legacy": true
   },
   {
     "char": "乾",
@@ -4214,7 +4193,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0313"
+    "id": "k0313",
+    "legacy": true
   },
   {
     "char": "燥",
@@ -4234,7 +4214,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0314"
+    "id": "k0314",
+    "legacy": true
   },
   {
     "char": "湿",
@@ -4254,7 +4235,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0315"
+    "id": "k0315",
+    "legacy": true
   },
   {
     "char": "涼",
@@ -4274,7 +4256,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0316"
+    "id": "k0316",
+    "legacy": true
   },
   {
     "char": "雷",
@@ -4294,7 +4277,8 @@
       "new_kanji_heading_detected",
       "unverified_source_extraction"
     ],
-    "id": "k0317"
+    "id": "k0317",
+    "legacy": true
   },
   {
     "char": "嵐",
@@ -4315,7 +4299,8 @@
       "on_missing"
     ],
     "id": "k0318",
-    "on": ""
+    "on": "",
+    "legacy": true
   },
   {
     "id": "k238",
@@ -4904,7 +4889,8 @@
     "id": "k0319",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "処",
@@ -4926,7 +4912,8 @@
     "id": "k0320",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "前",
@@ -4948,7 +4935,8 @@
     "id": "k0321",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k271",
@@ -4992,7 +4980,8 @@
     "id": "k0322",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "丁",
@@ -5013,7 +5002,8 @@
       "example_missing"
     ],
     "id": "k0323",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "署",
@@ -5035,7 +5025,8 @@
     "id": "k0324",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "彼",
@@ -5058,7 +5049,8 @@
     "id": "k0325",
     "on": "",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k272",
@@ -5076,13 +5068,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
       "on_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5106,7 +5095,8 @@
     "id": "k0326",
     "on": "",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "党",
@@ -5129,7 +5119,8 @@
     "id": "k0327",
     "on": "",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "件",
@@ -5151,7 +5142,8 @@
     "id": "k0328",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "事",
@@ -5173,7 +5165,8 @@
     "id": "k0329",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k273",
@@ -5235,14 +5228,11 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "hanviet_missing",
       "layout3_auto_candidate",
+      "hanviet_missing",
       "on_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5288,7 +5278,8 @@
     "id": "k0330",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "酒",
@@ -5310,7 +5301,8 @@
     ],
     "id": "k0331",
     "on": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "相",
@@ -5333,7 +5325,8 @@
     "id": "k0332",
     "hanviet": "",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k277",
@@ -5379,7 +5372,8 @@
     "on": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k278",
@@ -5397,14 +5391,11 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "hanviet_missing",
       "layout3_auto_candidate",
+      "hanviet_missing",
       "on_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5427,7 +5418,8 @@
     "id": "k0334",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "計",
@@ -5449,7 +5441,8 @@
     ],
     "id": "k0335",
     "hanviet": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k279",
@@ -5467,13 +5460,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji"
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5497,7 +5487,8 @@
     "on": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "達",
@@ -5519,7 +5510,8 @@
     ],
     "id": "k0337",
     "on": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "友",
@@ -5541,7 +5533,8 @@
     ],
     "id": "k0338",
     "on": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k280",
@@ -5584,7 +5577,8 @@
     "id": "k0339",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "絶",
@@ -5606,7 +5600,8 @@
     "id": "k0340",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k281",
@@ -5624,13 +5619,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "hanviet_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5645,16 +5637,20 @@
     "volume": 3,
     "reviewed": false,
     "issues": [
+      "example_missing",
+      "hanviet_missing",
       "new_kanji_heading_detected",
       "unverified_source_extraction",
-      "hanviet_missing",
-      "meaning_missing",
-      "example_missing"
+      "verify_recovered_fields"
     ],
     "id": "k0341",
     "hanviet": "",
-    "meaning": "",
-    "example": ""
+    "meaning": "tôi",
+    "example": "",
+    "legacy": true,
+    "repairEvidence": [
+      "first_example_gloss_on_source_page"
+    ]
   },
   {
     "char": "象",
@@ -5675,7 +5671,8 @@
     ],
     "id": "k0342",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "読",
@@ -5697,7 +5694,8 @@
     "id": "k0343",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k282",
@@ -5715,14 +5713,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "hanviet_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page",
-      "on_next_to_printed_kanji"
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5741,12 +5735,9 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5769,7 +5760,8 @@
     "id": "k0344",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k284",
@@ -5857,7 +5849,8 @@
     "id": "k0345",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k287",
@@ -5875,14 +5868,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji",
-      "on_next_to_printed_kanji"
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5906,7 +5895,8 @@
     "hanviet": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k288",
@@ -5924,14 +5914,11 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "hanviet_missing",
       "layout3_auto_candidate",
+      "hanviet_missing",
       "on_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5972,13 +5959,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
       "on_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -5997,13 +5981,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "hanviet_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6022,13 +6003,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page",
-      "on_next_to_printed_kanji"
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6094,7 +6072,8 @@
     "id": "k0347",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "阪",
@@ -6117,7 +6096,8 @@
     "on": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k295",
@@ -6135,13 +6115,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
       "on_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6160,12 +6137,9 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6184,13 +6158,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "hanviet_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page"
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6213,7 +6184,8 @@
     ],
     "id": "k0349",
     "hanviet": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "濃",
@@ -6235,7 +6207,8 @@
     "id": "k0350",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k298",
@@ -6279,7 +6252,8 @@
     "hanviet": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "鮮",
@@ -6302,7 +6276,8 @@
     "hanviet": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k299",
@@ -6392,7 +6367,8 @@
     "hanviet": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "頑",
@@ -6415,7 +6391,8 @@
     "id": "k0354",
     "on": "",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k302",
@@ -6433,13 +6410,9 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6461,7 +6434,8 @@
       "example_missing"
     ],
     "id": "k0355",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "察",
@@ -6484,7 +6458,8 @@
     "hanviet": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k303",
@@ -6502,13 +6477,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji"
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6553,7 +6525,8 @@
     "id": "k0357",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "銀",
@@ -6575,7 +6548,8 @@
     ],
     "id": "k0358",
     "hanviet": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "運",
@@ -6598,7 +6572,8 @@
     "hanviet": "",
     "kun": "—",
     "meaning": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "中",
@@ -6620,7 +6595,8 @@
     "id": "k0360",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k305",
@@ -6664,7 +6640,8 @@
     ],
     "id": "k0361",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "家",
@@ -6686,7 +6663,8 @@
     "id": "k0362",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "大",
@@ -6708,7 +6686,8 @@
     ],
     "id": "k0363",
     "on": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "将",
@@ -6730,7 +6709,8 @@
     "id": "k0364",
     "on": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "兄",
@@ -6752,7 +6732,8 @@
     ],
     "id": "k0365",
     "on": "",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "生",
@@ -6774,7 +6755,8 @@
     "id": "k0366",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "活",
@@ -6796,7 +6778,8 @@
     "id": "k0367",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "時",
@@ -6818,7 +6801,8 @@
     "id": "k0368",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "id": "k306",
@@ -6836,15 +6820,9 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "corrected_on_from_printed_readings",
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji",
-      "on_next_to_printed_kanji"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6863,13 +6841,9 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
       "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "first_example_gloss_on_source_page",
-      "hanviet_next_to_printed_kanji"
+      "meaning_missing",
+      "example_missing"
     ]
   },
   {
@@ -6891,7 +6865,8 @@
     ],
     "id": "k0369",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   },
   {
     "char": "知",
@@ -6913,6 +6888,7 @@
     "id": "k0370",
     "hanviet": "",
     "kun": "—",
-    "example": ""
+    "example": "",
+    "legacy": true
   }
 ]

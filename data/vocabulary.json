@@ -675,10 +675,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "ruby_on_source_page"
+      "reading_missing"
     ]
   },
   {
@@ -2201,10 +2198,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "example_on_source_page"
+      "example_missing"
     ]
   },
   {
@@ -2401,10 +2395,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing"
     ]
   },
   {
@@ -2451,10 +2442,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing"
     ]
   },
   {
@@ -2561,10 +2549,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "ruby_on_source_page"
+      "reading_missing"
     ]
   },
   {
@@ -3078,10 +3063,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "example_on_source_page"
+      "example_missing"
     ]
   },
   {
@@ -3098,10 +3080,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "example_on_source_page"
+      "example_missing"
     ]
   },
   {
@@ -3585,10 +3564,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "example_on_source_page"
+      "example_missing"
     ]
   },
   {
@@ -4393,10 +4369,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing"
     ]
   },
   {
@@ -7552,10 +7525,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing"
     ]
   },
   {
@@ -9535,10 +9505,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing"
     ]
   },
   {
@@ -10523,10 +10490,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing"
     ]
   },
   {
@@ -11338,10 +11302,7 @@
     },
     "reviewed": false,
     "issues": [
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing"
     ]
   },
   {
@@ -12750,11 +12711,8 @@
     },
     "reviewed": false,
     "issues": [
-      "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing",
+      "layout3_auto_candidate"
     ]
   },
   {
@@ -14424,12 +14382,9 @@
     },
     "reviewed": false,
     "issues": [
-      "layout3_auto_candidate",
       "reading_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing",
+      "layout3_auto_candidate"
     ]
   },
   {
@@ -15605,12 +15560,9 @@
     },
     "reviewed": false,
     "issues": [
-      "layout3_auto_candidate",
       "reading_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing",
+      "layout3_auto_candidate"
     ]
   },
   {
@@ -15664,13 +15616,10 @@
     },
     "reviewed": false,
     "issues": [
-      "example_missing",
-      "layout3_auto_candidate",
       "reading_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
     ]
   },
   {
@@ -16020,12 +15969,9 @@
     },
     "reviewed": false,
     "issues": [
-      "layout3_auto_candidate",
       "reading_missing",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing",
+      "layout3_auto_candidate"
     ]
   },
   {
@@ -17275,11 +17221,8 @@
     },
     "reviewed": false,
     "issues": [
-      "layout3_auto_candidate",
-      "verify_recovered_fields"
-    ],
-    "repairEvidence": [
-      "vi_definition_on_source_page"
+      "meaning_missing",
+      "layout3_auto_candidate"
     ]
   },
   {
