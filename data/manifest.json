@@ -39,31 +39,36 @@
     {
       "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
       "pages": 63,
-      "byType": {},
+      "byType": {
+        "kanji": 38
+      },
       "status": "published-as-extracted-needs-review"
     },
     {
       "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
       "pages": 120,
-      "byType": {},
+      "byType": {
+        "vocabulary": 383,
+        "grammar": 45
+      },
       "status": "published-as-extracted-needs-review"
     }
   ],
   "counts": {
     "vocabulary": {
-      "count": 761,
-      "importedCandidates": 757,
-      "reviewNeeded": 761
+      "count": 1144,
+      "importedCandidates": 1140,
+      "reviewNeeded": 1144
     },
     "kanji": {
-      "count": 269,
-      "importedCandidates": 272,
-      "reviewNeeded": 269
+      "count": 307,
+      "importedCandidates": 310,
+      "reviewNeeded": 307
     },
     "grammar": {
-      "count": 91,
-      "importedCandidates": 91,
-      "reviewNeeded": 91
+      "count": 136,
+      "importedCandidates": 136,
+      "reviewNeeded": 136
     }
   },
   "note": "Đã đưa các mục trích xuất vào phần học theo yêu cầu của chủ tài liệu. Trường trống không được đoán; một số cách đọc/nghĩa có thể cần đối chiếu PDF. Các PDF không được phân tích có thể còn thiếu."

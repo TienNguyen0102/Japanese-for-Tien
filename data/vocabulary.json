@@ -11426,6 +11426,7095 @@
     "issues": []
   },
   {
+    "id": "v762",
+    "word": "話える",
+    "reading": "",
+    "meaning": "Kiệncáo,kêu",
+    "example": "務普トラブルで相手を話える。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v763",
+    "word": "暴れる",
+    "reading": "",
+    "meaning": "Làm Ami",
+    "example": "駅前で男が暴れている。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v764",
+    "word": "乱暴",
+    "reading": "な・する",
+    "meaning": "'Thôbạo, bạoloạn",
+    "example": "は怒って、ドアを乱暴",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v765",
+    "word": "おどかす",
+    "reading": "おどかす",
+    "meaning": "Be dọa, hu dọa",
+    "example": "このままでは合格しないと、親におどかされた。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v766",
+    "word": "のぞく硬",
+    "reading": "",
+    "meaning": "Nhìntrộm",
+    "example": "あやしい男が家の中をのぞいている。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v767",
+    "word": "無理やり",
+    "reading": "",
+    "meaning": "Nhìntrộm",
+    "example": "暗い道で無理やりバッグを盗ちれた。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v768",
+    "word": "居場所回",
+    "reading": "",
+    "meaning": "Nơiở",
+    "example": "が分かった。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v769",
+    "word": "見知らぬ",
+    "reading": "",
+    "meaning": "",
+    "example": "見知らぬね人に突然声をかけら",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v770",
+    "word": "見知らぬね人に突然声をかけら",
+    "reading": "",
+    "meaning": "Tôi đột nhiên bịngườilạcât tiênggọi.",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v771",
+    "word": "近寄る",
+    "reading": "",
+    "meaning": "Tiến đến gần",
+    "example": "後ろから知らない男が近寄ってきた。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v772",
+    "word": "騒音",
+    "reading": "",
+    "meaning": "Xoay quanh tiếng ồn, ởcăn hộđã xảy ra xích mích.",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v773",
+    "word": "はねる",
+    "reading": "はねる",
+    "meaning": "",
+    "example": "が通った時、泥がはねてスカートが汚れた。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v774",
+    "word": "車",
+    "reading": "",
+    "meaning": "Khixechạy ngang qua, bùn bắnlên nên váybịdơ.",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v775",
+    "word": "警察が事件",
+    "reading": "",
+    "meaning": "Cảnh sát đang điều tra vụán.",
+    "example": "を捜査しています。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 8
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v776",
+    "word": "明らか(な)",
+    "reading": "",
+    "meaning": "Rõràng, minhbạch",
+    "example": "あの男が犯人であることは明らかだ。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v777",
+    "word": "事件",
+    "reading": "",
+    "meaning": "cùng.",
+    "example": "を続ける。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v778",
+    "word": "犯人が自ら警察",
+    "reading": "",
+    "meaning": "Tên thủphạm đã tựtrình diện trước cảnhsát.",
+    "example": "に現れた。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v779",
+    "word": "一",
+    "reading": "",
+    "meaning": "Trung khớp, thống nhất",
+    "example": "犯人の特徴と証言者の話が一致した。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v780",
+    "word": "命に関わるような",
+    "reading": "",
+    "meaning": "Khôngphảilàvết thương ảnh hưởng đếntính mạng.",
+    "example": "、けがではない。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v781",
+    "word": "思わず",
+    "reading": "",
+    "meaning": "",
+    "example": "ので、思わず窓から外を見た。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v782",
+    "word": "近く",
+    "reading": "",
+    "meaning": "Do nghe tiếng động lớn gần đây,tôi bắt giác nhìn ra ngoài",
+    "example": "ので、思わず窓から外を見た。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v783",
+    "word": "事故",
+    "reading": "",
+    "meaning": "Tai nạn",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v784",
+    "word": "爆発還",
+    "reading": "する",
+    "meaning": "Phátnỗ,bùng nỗ",
+    "example": "大きな化学工場が爆発した。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v785",
+    "word": "工場",
+    "reading": "",
+    "meaning": "Nhà máy phát nỗvà đã phát sinh hỏa hoạn.",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 9
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v786",
+    "word": "荒っぽい",
+    "reading": "",
+    "meaning": "",
+    "example": "ので、よく事故を起こす。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v787",
+    "word": "彼は運転が荒っぽい",
+    "reading": "",
+    "meaning": "Anh ấyláixecâu thảnên thường gây ra tainạn.",
+    "example": "ので、よく事故を起こす。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v788",
+    "word": "見逃す",
+    "reading": "",
+    "meaning": "",
+    "example": "事だったので、犯人を見逃した。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v789",
+    "word": "一瞬の出来",
+    "reading": "",
+    "meaning": "Dosựviệcxảyratrongkhoảnhkhắcnênđãbỏsóttội",
+    "example": "事だったので、犯人を見逃した。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v790",
+    "word": "彼は大きなビジネスチャンスを見",
+    "reading": "",
+    "meaning": "Anh ấy đã bỏlỡcơhội kinh doanhlớn.",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v791",
+    "word": "初め",
+    "reading": "",
+    "meaning": "Vilàlần đầuvi phạm nêntôisẽbỏquacho em.",
+    "example": "故を起こした。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v792",
+    "word": "誤る",
+    "reading": "",
+    "meaning": "",
+    "example": "故を起こした。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v793",
+    "word": "母は運転",
+    "reading": "",
+    "meaning": "Mẹtôi mắclỗilái xe và gây ra tai nạn.",
+    "example": "故を起こした。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v794",
+    "word": "もめる",
+    "reading": "もめる",
+    "meaning": "Tranhcãi, xích mich",
+    "example": "事故現場で運転手同十がもめている。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v795",
+    "word": "事故",
+    "reading": "",
+    "meaning": "Nạn nhân vụtai nạn đã được cứu ngay.",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v796",
+    "word": "この道でよくスピードの違反の取り締まりが行わ",
+    "reading": "",
+    "meaning": "Con đường này thường xuyên có bắtlỗi tốc độ.",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v797",
+    "word": "流す",
+    "reading": "",
+    "meaning": "Cha mẹnạn nhân chảy nước mắt,đòi bắt tên tội phạm.",
+    "example": "被害者の親は涙を流して犯人の逮捕を訴えた。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v798",
+    "word": "好きな音楽",
+    "reading": "",
+    "meaning": "Tôi vừa mởbài nhạcyêuthích vừa nâuăn.",
+    "example": "理を作る。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 10
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v799",
+    "word": "粗く",
+    "reading": "",
+    "meaning": "Liên tục, tiếp nối",
+    "example": "酒運転による交通事故が相次い",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v800",
+    "word": "未だに",
+    "reading": "",
+    "meaning": "Đếnbây giờ(vẫn〜)",
+    "example": "死亡事故を起こした犯人は未だに捕まっ",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v801",
+    "word": "少な",
+    "reading": "",
+    "meaning": "Tốithiểucũng,ít nhấtlà",
+    "example": "人が大けがをした。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v802",
+    "word": "行方回",
+    "reading": "",
+    "meaning": "Hànhtung,tung tích",
+    "example": "警察が逃げた車の行方を追っている。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v803",
+    "word": "政党",
+    "reading": "",
+    "meaning": "Chínhđảng",
+    "example": "共産制度は政党が一つだけある。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v804",
+    "word": "外交略",
+    "reading": "",
+    "meaning": "_..._..-.————————xmm=m",
+    "example": "政府は外交の問題を一つずっ解決している。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 11
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v805",
+    "word": "治める",
+    "reading": "",
+    "meaning": "Cai trị",
+    "example": "政府は国を正しく治めなければいけない。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v806",
+    "word": "掲げる",
+    "reading": "",
+    "meaning": "Đưara,giương cao",
+    "example": "は福祉の充実を政策に掲げている。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v807",
+    "word": "演説",
+    "reading": "する",
+    "meaning": "Diễnthuyết",
+    "example": "きんきょ=こうほしゃ",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v808",
+    "word": "延びる",
+    "reading": "",
+    "meaning": "Dàira,giãnra",
+    "example": "国会の日程が延びた。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v809",
+    "word": "各々較",
+    "reading": "",
+    "meaning": "Từng, mỗi",
+    "example": "場で各々、候補者の名前を書いて箱に入れる。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v810",
+    "word": "の程度が極端",
+    "reading": "",
+    "meaning": "Vì mứcđộởmứcrât,cùngcực, nên thườngsửdụng vớiket quảkhác thường,hay",
+    "example": "なので、普通でない状態や",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 19
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v811",
+    "word": "(安心)",
+    "reading": "",
+    "meaning": "",
+    "example": ")あまり、スピーチが上手にできませんでした。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 19
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v812",
+    "word": "(緊張)",
+    "reading": "きんちょう",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 19
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v813",
+    "word": "される)",
+    "reading": "される)",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v814",
+    "word": "止ま",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v815",
+    "word": "がハーバード大学の奨学",
+    "reading": "",
+    "meaning": "",
+    "example": "受かったことを言われて、あまりの嬉",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v816",
+    "word": "金に",
+    "reading": "",
+    "meaning": "",
+    "example": "受かったことを言われて、あまりの嬉",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 20
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v817",
+    "word": "寺の",
+    "reading": "しみずてでてらの",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v818",
+    "word": "あまりに感",
+    "reading": "",
+    "meaning": "",
+    "example": ")。告げた話は本当だと信じます。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v819",
+    "word": "の時(",
+    "reading": "",
+    "meaning": "",
+    "example": "、自転車、いぬ、猫など道に飛び出してくる。何",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v820",
+    "word": "を起こす",
+    "reading": "",
+    "meaning": "TI.Sắp xếpcâu theo thứtựthíchhợp",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v821",
+    "word": "前の交差",
+    "reading": "",
+    "meaning": "",
+    "example": "になります。",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v822",
+    "word": "第",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v823",
+    "word": "会",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v824",
+    "word": "を守りましょう一",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v825",
+    "word": "環境",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v826",
+    "word": "日",
+    "reading": "",
+    "meaning": "",
+    "example": "せしますね。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v827",
+    "word": "イベントは成功することをお祈りします",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 22
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v828",
+    "word": "隠す",
+    "reading": "",
+    "meaning": "Che giấu",
+    "example": "あの政治家は何か隠しているようだ。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v829",
+    "word": "非難",
+    "reading": "する",
+    "meaning": "Trách móc",
+    "example": "市民が市長の政策を非難している。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v830",
+    "word": "要求する)",
+    "reading": "",
+    "meaning": "lúj",
+    "example": "市長側は市民の要求を受け入れた。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v831",
+    "word": "デモ",
+    "reading": "デモ",
+    "meaning": "",
+    "example": "先週の日曜日にデモが行われた。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v832",
+    "word": "関連",
+    "reading": "する",
+    "meaning": "Liên quan",
+    "example": "政治関連の記事をよく読む。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v833",
+    "word": "抱える",
+    "reading": "",
+    "meaning": "Đối mặt với, vướng phải,ôm彼女",
+    "example": "この国は大きな経済問題を抱えている。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v834",
+    "word": "ある事件が世間の注目を集め",
+    "reading": "",
+    "meaning": "Vụán nọđang thu hút sựchú ý của xã hội.",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v835",
+    "word": "私",
+    "reading": "",
+    "meaning": "Lam phát đang tiếp diễn ởđất nướctôi.",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v836",
+    "word": "有名なカップルが二人の結婚",
+    "reading": "",
+    "meaning": "Một cặp vợchồng nỗi tiếng đã công khai cuộc hôn nhân",
+    "example": "カップルが二人の結婚",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v837",
+    "word": "マスコミが首相の会見に",
+    "reading": "",
+    "meaning": "Truyền thông đại chúng đang tập trungđến buỏihọp báo",
+    "example": "材している。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v838",
+    "word": "報道回",
+    "reading": "する",
+    "meaning": "Đưatin",
+    "example": "マスコミがこの事件を、いっせいに報道",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v839",
+    "word": "取材",
+    "reading": "する",
+    "meaning": "",
+    "example": "テレビ局が消費者の傾向を取材",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v840",
+    "word": "テレビ局が消費者の傾向を取材",
+    "reading": "",
+    "meaning": "Đàitruyềnhìnhlấytinvềkhuynhhướngcủangườitiêu",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v841",
+    "word": "反映",
+    "reading": "する",
+    "meaning": "Phảnánh",
+    "example": "この映画は社会の問題を反映した内容をしてる。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v842",
+    "word": "経済復興には大変たことが",
+    "reading": "",
+    "meaning": "Có nhiều khó khăn trong việc phục hồi kinh tế.",
+    "example": "たくさんある。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v843",
+    "word": "増す",
+    "reading": "",
+    "meaning": "",
+    "example": "は下がる。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v844",
+    "word": "需要",
+    "reading": "",
+    "meaning": "Nếu nhu cầu tăngthìgiásẽgiảm.",
+    "example": "は下がる。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v845",
+    "word": "下回る",
+    "reading": "",
+    "meaning": "Vượt hơn",
+    "example": "国民の収入が昨年を上回った。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v846",
+    "word": "深刻(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "な問題だ。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v847",
+    "word": "これは深刻",
+    "reading": "",
+    "meaning": "Đâylà vấn đềnghiêm trọng.",
+    "example": "な問題だ。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v848",
+    "word": "呼びかける",
+    "reading": "",
+    "meaning": "Kêu,kêugọi",
+    "example": "政府は国民に節電を呼びかけた。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v849",
+    "word": "定着回",
+    "reading": "する",
+    "meaning": "Thươnghiệunàyđãcóchỗđứngvữngchắctrênthị",
+    "example": "このプランドは市場にすっかり定着した。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v850",
+    "word": "日",
+    "reading": "",
+    "meaning": "ỞNhật khó mà thực hiện cảhai việc làm việc và nuôi con",
+    "example": "の両立は、なかなか難し",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v851",
+    "word": "訂正内",
+    "reading": "する",
+    "meaning": "Đínhchính,sửa chữa",
+    "example": "ニュース番組でアナウンサーが間違いを訂正した。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v852",
+    "word": "そのニュースはただちに世界",
+    "reading": "",
+    "meaning": "Tin đó ngay lập tức đãlan rộng khắp thếgiới.",
+    "example": "中に広まった。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v853",
+    "word": "弟は世界",
+    "reading": "",
+    "meaning": "Em trai tôi rất ranh vềquốc kỳcủa các nước trên thếgiới.",
+    "example": "の国旗に、とても詳し",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v854",
+    "word": "先進",
+    "reading": "",
+    "meaning": "Ởcácnướcpháttriênthìviệc giảmtỉlệsinhvàgià hóa",
+    "example": "まってんとじょうこく",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v855",
+    "word": "宗教略",
+    "reading": "",
+    "meaning": "_Tôn gá_",
+    "example": "宗教を巡る問題が世界中で起きている。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v856",
+    "word": "異文化に触れたのがきっ",
+    "reading": "",
+    "meaning": "Nhờdịp tiếp xúc với những nền văn hóa khác nhau mà tôi",
+    "example": "を始めた。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v857",
+    "word": "留学",
+    "reading": "",
+    "meaning": "Sau khi đi du học, cách nhìn mọi vật của tôi đã thay đổi.",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v858",
+    "word": "グルジアの呼称はジョ",
+    "reading": "",
+    "meaning": "Cách gọi“Gurujia” đã thay đổi thành “Jooja”.",
+    "example": "ージアに変わった。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v859",
+    "word": "支援回",
+    "reading": "する",
+    "meaning": "Chỉviện,việntrợ",
+    "example": "世界には支援が必要な国が多くある。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v860",
+    "word": "移民回",
+    "reading": "する",
+    "meaning": "Didân",
+    "example": "欧米諸国が移民を受け入れている。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v861",
+    "word": "交渉",
+    "reading": "する",
+    "meaning": "",
+    "example": "で失敗した。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v862",
+    "word": "昨日",
+    "reading": "",
+    "meaning": "Cuộcđàmphánngàyhômquađãthấtbạibởinhiều",
+    "example": "で失敗した。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v863",
+    "word": "少子",
+    "reading": "",
+    "meaning": "",
+    "example": "本において、少子化が進んでいる。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v864",
+    "word": "日",
+    "reading": "",
+    "meaning": "Tình trạng giảm tỉlệsinh đang tiến triển ởNhật Bản.",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v865",
+    "word": "負える",
+    "reading": "うえる",
+    "meaning": "Đói",
+    "example": "世界の負えた子供たちを救いたい。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v866",
+    "word": "現に",
+    "reading": "",
+    "meaning": "Thựctếlà",
+    "example": "現に戦争は今も続いている。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 27
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v867",
+    "word": "主に",
+    "reading": "",
+    "meaning": "Chủyếu",
+    "example": "世界の人口は主にアフリカで増えている。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 28
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v868",
+    "word": "温暖",
+    "reading": "",
+    "meaning": "Mọingườihãycùng nhausuynghĩ phươngphápphòng",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 28
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v869",
+    "word": "無限",
+    "reading": "",
+    "meaning": "Vôhạn",
+    "example": "天然資源は無限ではない。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 28
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v870",
+    "word": "がいいものを買い",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v871",
+    "word": "(省エネの製品)",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v872",
+    "word": "(気持ち)",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 30
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v873",
+    "word": "にかけては誰よりゃ",
+    "reading": "",
+    "meaning": "",
+    "example": "熱心や知識があると自信があります。",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v874",
+    "word": "の権利)",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v875",
+    "word": "(女性",
+    "reading": "",
+    "meaning": "",
+    "example": ")にかけては、この地域",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v876",
+    "word": "ぃ)",
+    "reading": "ぃ)",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v877",
+    "word": "(安い",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v878",
+    "word": "僕は彼女を(",
+    "reading": "",
+    "meaning": "",
+    "example": ")にかけては、誰にも負け",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v879",
+    "word": "(熱心)",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v880",
+    "word": "厚かましぃ",
+    "reading": "",
+    "meaning": "Tro trến, mặt dày",
+    "example": "彼女が、あんなに厚かましい人とは知らなかった。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v881",
+    "word": "欲張り(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "は欲張りで、何でも欲し",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v882",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Emgáitôithamlam, cái gì cũ",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v883",
+    "word": "粘り強い",
+    "reading": "",
+    "meaning": "Kiêntrì",
+    "example": "諦めず、枯り強く頑湖ろう。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v884",
+    "word": "大ざっぱ(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "彼は大ざっぱな人性格",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v885",
+    "word": "彼は大ざっぱな人性格",
+    "reading": "",
+    "meaning": "Anh ấy có tính cách qua loa đại khái.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v886",
+    "word": "あの人の服装",
+    "reading": "",
+    "meaning": "Trangphục của người đólúc nào cũnglôithôi.",
+    "example": "はいつもだらしない。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v887",
+    "word": "ひきょう(な)",
+    "reading": "ひきょう(な)",
+    "meaning": "Henhạ, bầntiện",
+    "example": "彼のやり方はひきょうだ。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v888",
+    "word": "乗り回",
+    "reading": "",
+    "meaning": "",
+    "example": "は乗りがいいので、すぐ友",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v889",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Cô ấy hòa nhập tốt nên có thểkết bạn ngay.",
+    "example": "達ができる。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v890",
+    "word": "物事",
+    "reading": "",
+    "meaning": "Mọi việc đều có hai mặt.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v891",
+    "word": "清潔(な)",
+    "reading": "",
+    "meaning": "Sạchsẽ",
+    "example": "このデバートはトイレを清潔に保っている。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 53
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v892",
+    "word": "冷静",
+    "reading": "",
+    "meaning": "",
+    "example": "は何があっても、人冷静",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v893",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Cô ấy dù có chuyện gì cũng bình tĩnh ứng phó.",
+    "example": "に対応する。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v894",
+    "word": "ふわふわ(な",
+    "reading": "ふわふわ(な",
+    "meaning": "Mềmmại, xốp, bồng benh",
+    "example": "l2このパンはふわふわしていて、美",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v895",
+    "word": "肉",
+    "reading": "",
+    "meaning": "Nêulà muathịt thì cửa hàngkiarẻhơn hăn đây.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v896",
+    "word": "結機(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "なものを、ありがとうございました。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v897",
+    "word": "結構",
+    "reading": "",
+    "meaning": "Cảm ơnvì món đôrât tt.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v898",
+    "word": "十分",
+    "reading": "",
+    "meaning": "Tôiđã nhậnđủrồi, đượcrôiạ.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v899",
+    "word": "見事(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v900",
+    "word": "彼",
+    "reading": "",
+    "meaning": "Tác pham của anh ayluôn tuyệt vời.",
+    "example": "な経験だ。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v901",
+    "word": "貴重",
+    "reading": "",
+    "meaning": "Quýgiá, đáng quý",
+    "example": "留学は、とてもゃ貴重",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v902",
+    "word": "質素(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "のない、質素な生活を送っている。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v903",
+    "word": "無駄",
+    "reading": "",
+    "meaning": "Sống cuộcsống giản dịkhông hoang phí.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v904",
+    "word": "彼女ははきはきしている人",
+    "reading": "",
+    "meaning": "Côấylà ngườilạnhlợi.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 54
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v905",
+    "word": "彼の小説",
+    "reading": "",
+    "meaning": "Câu văn trong tiểu thuyết của anh ấy được trau chuốt.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v906",
+    "word": "広々",
+    "reading": "とする",
+    "meaning": "",
+    "example": "としたキッチンは、とても使い",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v907",
+    "word": "社長",
+    "reading": "",
+    "meaning": "Ykiến của",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v908",
+    "word": "唯一回",
+    "reading": "",
+    "meaning": "Duy nhất",
+    "example": "彼は私の唯一親友だ。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v909",
+    "word": "憎らしい",
+    "reading": "",
+    "meaning": "Đángghét,ghê tởm",
+    "example": "兄は、いつも憎らしいことを言う。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v910",
+    "word": "強引(な)",
+    "reading": "",
+    "meaning": "Épbuộc",
+    "example": "兄の友人に強引に食事に誘われた。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v911",
+    "word": "梅坪",
+    "reading": "",
+    "meaning": "Vao mùa mưa,thờitiết cứu ám kéodài.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v912",
+    "word": "っかい(な)",
+    "reading": "っかい(な)",
+    "meaning": "Tôilỡnhận công việcphiềnphức.",
+    "example": "やっかいな仕事を引き受けてしまった。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v913",
+    "word": "見苦しぃ",
+    "reading": "",
+    "meaning": "Khó coi",
+    "example": "彼は負けたくせに怒っている。見苦しい。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v914",
+    "word": "ぼろぼろ(な)了呆",
+    "reading": "",
+    "meaning": "Ráchnát, tảtơi",
+    "example": "このコートはぼろぼろだ。もう捨てよう。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v915",
+    "word": "あわれ(な)",
+    "reading": "あわれ(な)",
+    "meaning": "Đáng thương",
+    "example": "あわれな子供の話を聞き、涙",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v916",
+    "word": "彼は想像",
+    "reading": "",
+    "meaning": "Anh ay nghèotrí tưởng tượng,có nói chuyện cũng chán.",
+    "example": "が乏しく、話していてもつまらない。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v917",
+    "word": "でことぼこと",
+    "reading": "でことぼこと",
+    "meaning": "Lỗi lõm, gậpghềnh",
+    "example": "学校の前の道はでこぼこだ。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v918",
+    "word": "安易(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "に人を信じて、だまされてしまった。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v919",
+    "word": "安易",
+    "reading": "",
+    "meaning": "Tôi dễdàngtin người nên đã bịlừa.",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v920",
+    "word": "無難(な)",
+    "reading": "",
+    "meaning": "Câutrảlờicủa anhta luôn hợplý.",
+    "example": "彼の答えは、いつも無難",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v921",
+    "word": "出発する",
+    "reading": "",
+    "meaning": "Trước khi xuat phát nên đặt khách sạn trướcthì sẽan toàn.",
+    "example": "前にホテルに予約を入れた方が無難だ。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v922",
+    "word": "平凡(な)",
+    "reading": "",
+    "meaning": "",
+    "example": "な毎日で退屈だ。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v923",
+    "word": "平凡",
+    "reading": "",
+    "meaning": "Mỗi ngày bìnhlặngthật buồn tẻ!",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v924",
+    "word": "彼は非常",
+    "reading": "",
+    "meaning": "A: Em thi đậulà nhờthầy/côạ.",
+    "example": "識で、とんでもないやつだ。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v925",
+    "word": "彼の話は矛盾",
+    "reading": "",
+    "meaning": "Câu chuyện của anh ấy thật mâu thuẫn.",
+    "example": "している。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v926",
+    "word": "やにや",
+    "reading": "やにや",
+    "meaning": "",
+    "example": "、にやにやするのはやめなさい。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v927",
+    "word": "人を見て",
+    "reading": "",
+    "meaning": "Hãy ngưng ngay cáitrò nhìn ngườitarồi cười nham hiểm",
+    "example": "、にやにやするのはやめなさい。",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v928",
+    "word": "顔が広い",
+    "reading": "",
+    "meaning": "",
+    "example": "は顔が広くて、有名人の知り合いも多い。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v929",
+    "word": "社長",
+    "reading": "",
+    "meaning": "Giám đốc quen biệt rộng, người quen nôi tiêng cũng",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v930",
+    "word": "顔を出す",
+    "reading": "",
+    "meaning": "",
+    "example": "いので、飲み会に少しだけ顔を出した。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v931",
+    "word": "忙し",
+    "reading": "",
+    "meaning": "Bậnbịu nên tôichỉcó mặt một chút ởbuôiăn uông.",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v932",
+    "word": "目がない",
+    "reading": "",
+    "meaning": "Tôi ghiền đồngọt.",
+    "example": "私は甘い物に目がない。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v933",
+    "word": "目が離せない",
+    "reading": "",
+    "meaning": "",
+    "example": "なアニメから目が離せない。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v934",
+    "word": "好き",
+    "reading": "",
+    "meaning": "Tôi không thểrời mắt khỏi bộphim hoạt hình yêu thích.",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v935",
+    "word": "目が回る",
+    "reading": "",
+    "meaning": "_Khôngthểrời",
+    "example": "毎日残業で目が回る忙しさだ。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v936",
+    "word": "目に浮かぶ",
+    "reading": "",
+    "meaning": "Khi buồn bã, gương mặt của bốmẹhiện lêntrong,mắt tôi.",
+    "example": "寂しくなると、両親の顔が",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 65
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v937",
+    "word": "目にする",
+    "reading": "",
+    "meaning": "Bắt gặp, chứngkiến",
+    "example": "駅のホームで乗客同士のけんかを目にした。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v938",
+    "word": "目に付く",
+    "reading": "",
+    "meaning": "Đúng tầm mắt",
+    "example": "目に付くところにポスターを貼ろう。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v939",
+    "word": "目を疑う",
+    "reading": "",
+    "meaning": "Không tin vào mắt mình",
+    "example": "バッグの値段があまりに高くて、目を疑った。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v940",
+    "word": "目を向ける",
+    "reading": "",
+    "meaning": "Hướng tầm mắt",
+    "example": "世界の出来事にも目を向けよう。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v941",
+    "word": "目を通す",
+    "reading": "",
+    "meaning": "Xem qua, lướt qua",
+    "example": "先生がレポートに目を通して、コメントをしてく",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v942",
+    "word": "耳が痛い",
+    "reading": "",
+    "meaning": "Xấuhỗ, rát tai",
+    "example": "母から最近の成績について言われ、芽が痛い。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v943",
+    "word": "耶が遠いぃ",
+    "reading": "",
+    "meaning": "",
+    "example": "は最近少し耳が遠くなった。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v944",
+    "word": "祖父",
+    "reading": "",
+    "meaning": "Ông tôi gần đây hơi lãngtai.",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v945",
+    "word": "耶を傾ける",
+    "reading": "",
+    "meaning": "Lắngnghe",
+    "example": "みんなが先生の話に耳を傾けた。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v946",
+    "word": "口がうまい",
+    "reading": "",
+    "meaning": "Deo mồmdẻomiệng",
+    "example": "彼は口がうまいから、気をつけた方がいい。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v947",
+    "word": "口が悪い",
+    "reading": "",
+    "meaning": "",
+    "example": "は口が悪い。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v948",
+    "word": "彼",
+    "reading": "",
+    "meaning": "Anhta độc mồm độc miệng.",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v949",
+    "word": "親友",
+    "reading": "",
+    "meaning": "Bạn thântôikín miệng nên có thểtraođổibất cứchuyện",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 66
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v950",
+    "word": "ロが滑る",
+    "reading": "",
+    "meaning": "Lỡlời,buộtmiệng",
+    "example": "口が滑って、友達の秘密を話してしまった。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v951",
+    "word": "口にする",
+    "reading": "",
+    "meaning": "Nóira,ăn",
+    "example": "の意見は、よく考えてから口にしなさい。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v952",
+    "word": "口に合う",
+    "reading": "",
+    "meaning": "Vừamiệng, hợp khẩuvị",
+    "example": "品に合うかどうか分かりません。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v953",
+    "word": "口を出す",
+    "reading": "",
+    "meaning": "Chenngang,chỏmũi vào",
+    "example": "私のことに口を出さないでください。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v954",
+    "word": "手がふさがる",
+    "reading": "",
+    "meaning": "Bậnrộn",
+    "example": "今、手おだふさがっているので、後でお手伝い",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v955",
+    "word": "手がかかる",
+    "reading": "",
+    "meaning": "T6ncông",
+    "example": "はずいぶん手がかかる仕事だ。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v956",
+    "word": "手に入れる",
+    "reading": "",
+    "meaning": "Cóđược",
+    "example": "ずっと欲しかったバッグを手に入れた。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v957",
+    "word": "手にする",
+    "reading": "",
+    "meaning": "CAm lấy, giành được",
+    "example": "デバパートの売り場で、きれいなビピアスを手にした。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v958",
+    "word": "手につかない",
+    "reading": "",
+    "meaning": "Khôngtậptrung",
+    "example": "のことを思うと、勉強が手につかない。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 67
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v959",
+    "word": "手をつける",
+    "reading": "",
+    "meaning": "Bắt tay vào, nhúng tay VÀO",
+    "example": "おとといから、ゲームに夢中で、和宿題",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v960",
+    "word": "あけらの悪いことに手をつけ",
+    "reading": "",
+    "meaning": "Đừng có nhúngtay vào nhữngviệcxấu xa của bọnhọ.",
+    "example": "ないでください。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v961",
+    "word": "手を貸す",
+    "reading": "",
+    "meaning": "Mượn đỡmột tay",
+    "example": "悪いけど、ちょっと手を貸してくれない?",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v962",
+    "word": "手を休める",
+    "reading": "",
+    "meaning": "",
+    "example": "の手を休めて、コーヒーを飲んだ。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v963",
+    "word": "仕事",
+    "reading": "",
+    "meaning": "Nghỉtaylàm việc, uông cà phê.",
+    "example": "ないで、最後まで努力",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v964",
+    "word": "手を抜く",
+    "reading": "",
+    "meaning": "",
+    "example": "ないで、最後まで努力",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v965",
+    "word": "手を抜か",
+    "reading": "",
+    "meaning": "Đừng có qua loa, hãy nỗlực đến cùng.",
+    "example": "ないで、最後まで努力",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v966",
+    "word": "腕がいい",
+    "reading": "",
+    "meaning": "",
+    "example": "の腕がいい。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v967",
+    "word": "彼は料理",
+    "reading": "",
+    "meaning": "Anh ay có tay nghềnâu ăn giỏi.",
+    "example": "の腕がいい。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v968",
+    "word": "腕を磨く",
+    "reading": "",
+    "meaning": "",
+    "example": "の腕を磨くために、教室に通っている。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v969",
+    "word": "料理",
+    "reading": "",
+    "meaning": "Tôi đênlớp họcđê rèn luyệntay nghênâuăn.",
+    "example": "の腕が上がった。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v970",
+    "word": "腕が上がる",
+    "reading": "",
+    "meaning": "",
+    "example": "の腕が上がった。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v971",
+    "word": "いつの間にか料理",
+    "reading": "",
+    "meaning": "Chẳng may chốc,tay nghềđã tăng lên.",
+    "example": "の腕が上がった。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v972",
+    "word": "弟",
+    "reading": "",
+    "meaning": "Em trai tôi không đậu bài kiêm tra nênủrũ.",
+    "example": "になり、肩を落とした。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v973",
+    "word": "腹が立っ",
+    "reading": "",
+    "meaning": "Bwcmình, tứcgiận",
+    "example": "1時間も遅れて来たくせに謝らない友",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v974",
+    "word": "腹を抱える",
+    "reading": "",
+    "meaning": "Ômbụng cười",
+    "example": "テレビ番組を見て、腹を抱えて笑った。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 68
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v975",
+    "word": "足が出る",
+    "reading": "",
+    "meaning": "Đi quágiớihạn,quá độ",
+    "example": "買い物をしすぎて、足が出てしまった。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 69
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v976",
+    "word": "足を運ぶ",
+    "reading": "",
+    "meaning": "Cắt côngtới",
+    "example": "暑い中、足を運んでいただき、申し訳ありません。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 69
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v977",
+    "word": "足を引っ張る",
+    "reading": "",
+    "meaning": "Cắt côngtới",
+    "example": "自分のミスでチームの走を引っ張った。",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 69
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v978",
+    "word": "彼)",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 71
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v979",
+    "word": "君の家まで足を(",
+    "reading": "",
+    "meaning": "",
+    "example": ")ないことには怪しい男の二人が家に入ろうとする",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 71
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v980",
+    "word": "ことが発見できな",
+    "reading": "",
+    "meaning": "",
+    "example": "かった。(伸ばす)",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 71
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v981",
+    "word": "ー上で",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 71
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v982",
+    "word": "だと(",
+    "reading": "だと(",
+    "meaning": "",
+    "example": "のことも気にせず休んで旅",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 72
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v983",
+    "word": "る)",
+    "reading": "る)",
+    "meaning": "",
+    "example": ")上、三日以内にご返信くださ",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 72
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v984",
+    "word": "大きな成功は知識や経済などをしっかり",
+    "reading": "",
+    "meaning": "",
+    "example": "功は知識や経済などをしっかり",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 72
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v985",
+    "word": "する)",
+    "reading": "する)",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 72
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v986",
+    "word": "一上で",
+    "reading": "",
+    "meaning": "",
+    "example": "気を付けることなど言いたい時によく",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 73
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v987",
+    "word": "がんを予防",
+    "reading": "がんをよぼう",
+    "meaning": "",
+    "example": "する上で、規則正しい生活を",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 73
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v988",
+    "word": "(引っ越しする)",
+    "reading": "",
+    "meaning": "",
+    "example": ")上で注意しなければならないこと",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 73
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v989",
+    "word": "(学ぶ)",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 74
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v990",
+    "word": "を続けること",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 74
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v991",
+    "word": "言いたい時に使い",
+    "reading": "",
+    "meaning": "Svdungkhi mu6n nói, “Không thểduy trì trạng thái A”, “Không phải là tình",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 74
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v992",
+    "word": "還ミミ還げキ",
+    "reading": "",
+    "meaning": "Quán dụng ngữ- Tính khí - Tâm hồn - Tâm trạng",
+    "example": "は来週なのに、$う準備するなんて気が早い。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v993",
+    "word": "気が早ぃ",
+    "reading": "",
+    "meaning": "",
+    "example": "は来週なのに、$う準備するなんて気が早い。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v994",
+    "word": "旅行",
+    "reading": "",
+    "meaning": "Tuầnsaumớiđidulịchmàbâygiờđãchuẩnbịrồithì",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v995",
+    "word": "気が重い",
+    "reading": "",
+    "meaning": "Chánnản, nặng nề",
+    "example": "仕事でミスした翌朝は、とても気",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v996",
+    "word": "気が強い",
+    "reading": "",
+    "meaning": "Cứngcỏi,mạnhmẽ",
+    "example": "女なのに妹はとても気が強い。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v997",
+    "word": "気が小さい",
+    "reading": "",
+    "meaning": "",
+    "example": "したことができない。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v998",
+    "word": "彼",
+    "reading": "",
+    "meaning": "Anh ấy nhút nhát nên khôngthểlàm được những chuyện",
+    "example": "したことができない。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v999",
+    "word": "鈴木",
+    "reading": "",
+    "meaning": "Tôi rất hợp tính với anh/chịSuzuki.",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1000",
+    "word": "気が利く",
+    "reading": "",
+    "meaning": "",
+    "example": "は気が利く人だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1001",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Cô ấy là người chu đáo.",
+    "example": "=気が利かない:không tỉnhý,hời hot",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1002",
+    "word": "気が進まない",
+    "reading": "",
+    "meaning": "",
+    "example": "会に請われたが、あまり",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1003",
+    "word": "飲み",
+    "reading": "",
+    "meaning": "Tôi được rủđi nhậu nhưng không hứng thú lắm.",
+    "example": "気が進まない。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1004",
+    "word": "気を遺う",
+    "reading": "",
+    "meaning": "Không hứngthú",
+    "example": "そんなに気を道わないでください。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1005",
+    "word": "気にくわない",
+    "reading": "",
+    "meaning": "Khôngưa,bất mãn",
+    "example": "昔から彼らが気にくわない。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1006",
+    "word": "人やが狭い",
+    "reading": "",
+    "meaning": "Hẹohồi,nhỏnhen",
+    "example": "いつゃ人の小さいミスを気にする人は心が狭い。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 79
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1007",
+    "word": "心が通う",
+    "reading": "",
+    "meaning": "'Thấuhiểunhau",
+    "example": "性格も趣味も違うのに、",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1008",
+    "word": "が動く",
+    "reading": "",
+    "meaning": "",
+    "example": "、心が動いた。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1009",
+    "word": "心",
+    "reading": "",
+    "meaning": "",
+    "example": "、心が動いた。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1010",
+    "word": "試験日に飲み",
+    "reading": "",
+    "meaning": "Tôi bịdao động khi được rủđi nhậu trước ngàythi.",
+    "example": "、心が動いた。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1011",
+    "word": "心を配る",
+    "reading": "",
+    "meaning": "Quantâm",
+    "example": "彼女は常に周囲に心を配っている。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1012",
+    "word": "心を引かれる",
+    "reading": "",
+    "meaning": "Bịthuhút",
+    "example": "ここの景色に心を引かれた。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1013",
+    "word": "心を許す",
+    "reading": "",
+    "meaning": "Mởlòng",
+    "example": "元カレと別れたばかりなので、まだ他の人に心を",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1014",
+    "word": "胸痛む",
+    "reading": "",
+    "meaning": "Đaulòng,xót xa",
+    "example": "ニュースで事件を知って、胸が痛んだ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1015",
+    "word": "胸が一杯になる",
+    "reading": "",
+    "meaning": "",
+    "example": "葉に胸が一杯になった。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1016",
+    "word": "両親の優しい言",
+    "reading": "",
+    "meaning": "Tôi xúc động trước nhữnglời nói yêu thương của bốmẹ.",
+    "example": "葉に胸が一杯になった。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1017",
+    "word": "何かと",
+    "reading": "",
+    "meaning": "Kiểu gì cũng, gì thì gì cũng—Gần đây kiểu gì cũng bận",
+    "example": "副調: Phó từ",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1018",
+    "word": "何だか",
+    "reading": "",
+    "meaning": "",
+    "example": "はきが重い。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1019",
+    "word": "何だか今日",
+    "reading": "",
+    "meaning": "",
+    "example": "はきが重い。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1020",
+    "word": "何しろ",
+    "reading": "",
+    "meaning": "Dùsaođinữa",
+    "example": "何しろ日本に来たのは初めてなので、分",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 80
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1021",
+    "word": "母",
+    "reading": "",
+    "meaning": "Việc đótôi chảnghĩ ngợi gì đâu.",
+    "example": "も思わない。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 81
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1022",
+    "word": "このことを乗り越えを",
+    "reading": "",
+    "meaning": "TGinghĩ nếuvượt qua đượcchuyệnnàythì chúngtasẽ",
+    "example": "れば、私たちは仲がよりよく",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 81
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1023",
+    "word": "いかに苦し",
+    "reading": "",
+    "meaning": "Dù khó khăn đếnthếnàotôivẫn sẽcốgắng.",
+    "example": "くても、頑張ります。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 81
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1024",
+    "word": "日本は物価",
+    "reading": "",
+    "meaning": "Vậtgiá ởNhật đắtđỏ. Do đó,tôi đang đi làm thêm.",
+    "example": "が高い。それ",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 81
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1025",
+    "word": "彼は謝っ",
+    "reading": "",
+    "meaning": "Anh ấy đã đến xinlỗi. Dù vậy,tôi khôngthểtha thứ.",
+    "example": "てきた。それでも、許せなかった。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 81
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1026",
+    "word": "彼はアメリカに",
+    "reading": "",
+    "meaning": "Anhấy đã sống ởMỹtận 7 năm.Vậy màlại dởtiếng Anh.",
+    "example": "年もゃ住んをでいた。それにして",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 81
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1027",
+    "word": "明日",
+    "reading": "",
+    "meaning": "Ngàymailàhộithao.Ngoàira,mọingườihãytrmình",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 82
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1028",
+    "word": "昨日",
+    "reading": "",
+    "meaning": "Hôm qualà buổinhậu.Tuy nhiênlạibịhủy đột xuất.",
+    "example": "ただし、延長する場合",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 82
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1029",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Côấyrất đượcyêu mến.Lídolà vì cô ấyrất âncần.",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 82
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1030",
+    "word": "部",
+    "reading": "",
+    "meaning": "Tôi đã mắng cấpdưới.Thếlà, côấy òa khóc.",
+    "example": "姉さん。つまり、私の叔母だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 82
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1031",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Bác ấylà chịgái của bốtôi.Tứclà bác của tôi.",
+    "example": "姉さん。つまり、私の叔母だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 82
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1032",
+    "word": "程度",
+    "reading": "",
+    "meaning": "Mức độ",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1033",
+    "word": "高学歴",
+    "reading": "",
+    "meaning": "Nhân tài có học vấn cao",
+    "example": "高学歴な人材だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1034",
+    "word": "高収入",
+    "reading": "",
+    "meaning": "",
+    "example": "の仕事は高収入だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1035",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Công việccủa cô ấy thu nhập cao.",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1036",
+    "word": "高血圧",
+    "reading": "",
+    "meaning": "Huyếtápcao",
+    "example": "高血圧を軽減する薬。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1037",
+    "word": "好成績",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1038",
+    "word": "一生懸命に勉強",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1039",
+    "word": "然だ",
+    "reading": "",
+    "meaning": "Dành được thànhtíchtốt dohọctập chămchỉđólà điều",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1040",
+    "word": "私はもうこ",
+    "reading": "",
+    "meaning": "Tôi không thểchịu được thêm điều kiện xấu như này nữa.",
+    "example": "んな悪条件には我慢出来ない。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1041",
+    "word": "彼女は喫煙の悪習慣が",
+    "reading": "",
+    "meaning": "Cô ấy có thói quen xấu là hút thuốc.",
+    "example": "によって遅れた。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1042",
+    "word": "悪天候",
+    "reading": "",
+    "meaning": "",
+    "example": "によって遅れた。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1043",
+    "word": "交通は悪天候",
+    "reading": "",
+    "meaning": "Dao thông chậmtrễlà bởithờitiết xấu.",
+    "example": "によって遅れた。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 91
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1044",
+    "word": "人気がある観光",
+    "reading": "",
+    "meaning": "Danh lam thăng cảng được yêuthích",
+    "example": "の名産は桃だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1045",
+    "word": "この地方",
+    "reading": "",
+    "meaning": "Vùng này sảnvậtnốitiênglà quảđào.",
+    "example": "の名産は桃だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1046",
+    "word": "名作",
+    "reading": "",
+    "meaning": "",
+    "example": "珍しい名作だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1047",
+    "word": "これは近年",
+    "reading": "",
+    "meaning": "Đâylà tác phẩm xuất sắc hiếm có những năm gần đây.",
+    "example": "珍しい名作だ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1048",
+    "word": "大掃除",
+    "reading": "",
+    "meaning": "Tổng vệsinh",
+    "example": "私は今日、クラスメートと学校を大掃除した。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1049",
+    "word": "自分に合った仕事を見つけ仕事を通じて人の役に",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1050",
+    "word": "大仕事",
+    "reading": "",
+    "meaning": "",
+    "example": "自分に合った仕事を見つけ仕事を通じて人の役に",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1051",
+    "word": "立つことは一生の大仕事",
+    "reading": "",
+    "meaning": "Tìmkiêmcôngviệcphùhợpvớimình,rôithôngqua",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1052",
+    "word": "大事件",
+    "reading": "",
+    "meaning": "laocủa mộtđờingười.",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1053",
+    "word": "天問題",
+    "reading": "",
+    "meaning": "",
+    "example": "い英語力は、私にとって大間題です。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1054",
+    "word": "貧し",
+    "reading": "",
+    "meaning": "Năng lực tiếng Anh nghèo nàn đối vớitôilà vấn đềlớn.",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1055",
+    "word": "天人気",
+    "reading": "",
+    "meaning": "Rất được ưa chuộng",
+    "example": "それはとて$美味しくて大人気です。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 92
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1056",
+    "word": "超満員",
+    "reading": "",
+    "meaning": "",
+    "example": "、運動場は超満員だった。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1057",
+    "word": "その日",
+    "reading": "",
+    "meaning": "Hôm đó,sân vận động Koshien chật kín người.",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1058",
+    "word": "この大学は日本人に限",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1059",
+    "word": "各国",
+    "reading": "",
+    "meaning": "Cácnước",
+    "example": "この大学は日本人に限",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1060",
+    "word": "各地",
+    "reading": "",
+    "meaning": "Cácđịa phương",
+    "example": "今や、地震が各地で起こっている。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1061",
+    "word": "各自",
+    "reading": "",
+    "meaning": "Mỗi người hãy tựmang cơm theo.",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1062",
+    "word": "諸国",
+    "reading": "",
+    "meaning": "Nhiềunướckhácnhau",
+    "example": "アジア諸国。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1063",
+    "word": "族問題",
+    "reading": "",
+    "meaning": "Nhiềuvấnđềkhácnhau",
+    "example": "憲法改正に関する諸問題。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 93
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1064",
+    "word": "一のみ",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 96
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1065",
+    "word": "と限定",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 96
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1066",
+    "word": "当店",
+    "reading": "",
+    "meaning": "Ởquán chúngtôi cung cấp những món ăn đượcnấu chỉtừnhững nguyênliệu ởtrong",
+    "example": "では、日本国内の食材のみで作った料理",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 96
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1067",
+    "word": "ただ練習",
+    "reading": "",
+    "meaning": "",
+    "example": "するのみだよ。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 96
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1068",
+    "word": "が話せ",
+    "reading": "",
+    "meaning": "",
+    "example": "のみです。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 96
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1069",
+    "word": "である十のみならず",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1070",
+    "word": "日本",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1071",
+    "word": "女性",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1072",
+    "word": "開発部門",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1073",
+    "word": "このレストランは値段は(",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1074",
+    "word": "のプロジェクトの和失敗は(",
+    "reading": "",
+    "meaning": "",
+    "example": "のみならず、営業部門にも責任",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1075",
+    "word": "のみな",
+    "reading": "のみな",
+    "meaning": "",
+    "example": "らず、大人でも楽しめる漫画です。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 97
+    },
+    "reviewed": false,
+    "issues": [
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1076",
+    "word": "復習",
+    "reading": "",
+    "meaning": "L. Chọn từthích hợp điền vào chỗtrống",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 98
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1077",
+    "word": "このテーマパークは休日(",
+    "reading": "",
+    "meaning": "",
+    "example": ")、平日$大勢の人が訪れる。",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 98
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1078",
+    "word": "大人にも",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 98
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1079",
+    "word": "最近は",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 98
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1080",
+    "word": "も化粧",
+    "reading": "",
+    "meaning": "",
+    "example": "C.をするようになったD女性",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 98
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1081",
+    "word": "第",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 99
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1082",
+    "word": "会",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 99
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1083",
+    "word": "入ら",
+    "reading": "",
+    "meaning": "",
+    "example": "ずに、自分でお金を稼ぐ大変さを。味",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 99
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1084",
+    "word": "責任感",
+    "reading": "",
+    "meaning": "",
+    "example": "感情など:Tinheamww__",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 100
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1085",
+    "word": "責任",
+    "reading": "",
+    "meaning": "Tỉnh thầntrách nhiệm cao.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 100
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1086",
+    "word": "幸福",
+    "reading": "",
+    "meaning": "",
+    "example": "恋愛の幸福感。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 100
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1087",
+    "word": "新しい",
+    "reading": "",
+    "meaning": "Cảm thấy hạnh phúc tình yêu mới.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 100
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1088",
+    "word": "違和感",
+    "reading": "",
+    "meaning": "",
+    "example": "はいつもとは違うため違和感を感じた。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 100
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1089",
+    "word": "彼",
+    "reading": "",
+    "meaning": "Tôi có cảm giác khác biệtvì anh ấy khác với mọi khi.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 100
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1090",
+    "word": "成功の可能性が高い",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1091",
+    "word": "名能性",
+    "reading": "",
+    "meaning": "Tínhkhảnăng",
+    "example": "者である。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1092",
+    "word": "彼女",
+    "reading": "",
+    "meaning": "Cô ấy là nhà khoa họccó triển vọng.",
+    "example": "者である。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1093",
+    "word": "重要性",
+    "reading": "",
+    "meaning": "Tầm quantrọng",
+    "example": "彼は教育の重要性を述べた。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1094",
+    "word": "新鮮み",
+    "reading": "",
+    "meaning": "Độtươi mới",
+    "example": "時間がたって新鮮みが失われる。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1095",
+    "word": "温かみ",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1096",
+    "word": "幸福",
+    "reading": "",
+    "meaning": "Sựấm áp của gia đình hạnh phúc.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1097",
+    "word": "深み",
+    "reading": "",
+    "meaning": "Độsâu sắc",
+    "example": "彼の小説には深みがない。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1098",
+    "word": "美味しさ",
+    "reading": "",
+    "meaning": "Độngon",
+    "example": "寿司の美味しさには段きました。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1099",
+    "word": "美",
+    "reading": "",
+    "meaning": "Vẻđẹp",
+    "example": "その花園の美しさにうっとりした。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 101
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1100",
+    "word": "無意味",
+    "reading": "",
+    "meaning": "Một cuộc sống vô nghĩa.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 102
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1101",
+    "word": "人試で不合格にな",
+    "reading": "",
+    "meaning": "Tôi đã không đỗởki thi nhập học.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 102
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1102",
+    "word": "不自由な生活",
+    "reading": "",
+    "meaning": "Cuộc sông không tựdo.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 102
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1103",
+    "word": "非常",
+    "reading": "",
+    "meaning": "Cửathoáthiểm",
+    "example": "どこに非常口があるか確認します。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 103
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1104",
+    "word": "非常識",
+    "reading": "",
+    "meaning": "Mắt lịchsự, thiếu ý thức",
+    "example": "彼の態度は非常識だった。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 103
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1105",
+    "word": "未解決",
+    "reading": "",
+    "meaning": "Chưa đượcgiải quyết",
+    "example": "未解決の問題。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 103
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1106",
+    "word": "交際費",
+    "reading": "",
+    "meaning": "",
+    "example": "費は3万円までです。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1107",
+    "word": "毎月の交際",
+    "reading": "",
+    "meaning": "Tiền giao tiếp mỗi tháng 3 vạn yên.",
+    "example": "費は3万円までです。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1108",
+    "word": "光熱",
+    "reading": "",
+    "meaning": "Tiền điện ga bao gồmởtrong tiền phòng.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1109",
+    "word": "人件",
+    "reading": "",
+    "meaning": "Cắt giảm tiền thuê nhân công.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1110",
+    "word": "部屋代",
+    "reading": "",
+    "meaning": "Tiền phòng",
+    "example": "この部屋の部屋代は13E50 ドル",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1111",
+    "word": "電気代",
+    "reading": "",
+    "meaning": "Tiềnđiện",
+    "example": "代はカードで支払った。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1112",
+    "word": "食事代",
+    "reading": "",
+    "meaning": "",
+    "example": "代はカードで支払った。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1113",
+    "word": "食事",
+    "reading": "",
+    "meaning": "Thanh toán tiền ăn bằng thẻ.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1114",
+    "word": "ズメイト代",
+    "reading": "",
+    "meaning": "",
+    "example": "の月曜、バイト代が入る。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1115",
+    "word": "来週",
+    "reading": "",
+    "meaning": "Thứ2 tuầnsau,tiền làmthêmsẽcó.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1116",
+    "word": "合用料",
+    "reading": "",
+    "meaning": "SU'DUNG LIEU",
+    "example": "会場の使有料。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 110
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1117",
+    "word": "授業料",
+    "reading": "",
+    "meaning": "",
+    "example": "料はいつ支払えばよい",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1118",
+    "word": "授業",
+    "reading": "",
+    "meaning": "Tiền học khi nào trảthì được vậyạ.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1119",
+    "word": "サーゼス料",
+    "reading": "",
+    "meaning": "Phí dịch vụ",
+    "example": "料に20 ドルもとられた。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1120",
+    "word": "送料",
+    "reading": "",
+    "meaning": "Tiền cước,tiền gửi",
+    "example": "この金額は送料を含まない。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1121",
+    "word": "手数料",
+    "reading": "",
+    "meaning": "Tiềnlệphí",
+    "example": "手数料を含めて10000円になります。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1122",
+    "word": "家賃",
+    "reading": "",
+    "meaning": "Tiềnnhà",
+    "example": "家主が家賃を値上げした。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1123",
+    "word": "運賃",
+    "reading": "",
+    "meaning": "",
+    "example": "東京から京都までの運賃はトいくら",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1124",
+    "word": "東京から京都までの運賃はトいくら",
+    "reading": "",
+    "meaning": "Cướcđi từTokyo đên Kyotolà bao nhiêu vậy?",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1125",
+    "word": "電車任",
+    "reading": "",
+    "meaning": "",
+    "example": "賃はとても高い。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1126",
+    "word": "電車",
+    "reading": "",
+    "meaning": "Tiên vétàu điệnrât mắc.",
+    "example": "があった。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1127",
+    "word": "今世紀",
+    "reading": "",
+    "meaning": "",
+    "example": "が始まって以来、多くの進歩",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1128",
+    "word": "環徐衣",
+    "reading": "",
+    "meaning": "Kihọcnày",
+    "example": "ちなたの現住所を教えてください。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 111
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1129",
+    "word": "新学期",
+    "reading": "",
+    "meaning": "TÂN HỌC Ki",
+    "example": "新学期は4月から始まる。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1130",
+    "word": "新記録",
+    "reading": "",
+    "meaning": "Xáclậpkỉlục mới.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1131",
+    "word": "具体的に再検討",
+    "reading": "",
+    "meaning": "",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1132",
+    "word": "再検討",
+    "reading": "",
+    "meaning": "Cânnhắclại, xemxétlại",
+    "example": "こたえてドラマを再放送",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1133",
+    "word": "再放送",
+    "reading": "",
+    "meaning": "",
+    "example": "こたえてドラマを再放送",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1134",
+    "word": "視聴",
+    "reading": "",
+    "meaning": "Đáp ứnglại yêu cầu của khán thính giảsẽphát sónglại",
+    "example": "こたえてドラマを再放送",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1135",
+    "word": "再試験",
+    "reading": "",
+    "meaning": "",
+    "example": "を受ける。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1136",
+    "word": "成績",
+    "reading": "",
+    "meaning": "Vi thành tích kém nêntôisẽtham gia bàithilại.",
+    "example": "を受ける。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1137",
+    "word": "職業等",
+    "reading": "しょくぎょうなど",
+    "meaning": "Nghe nhiệpv.v.",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1138",
+    "word": "芸術家",
+    "reading": "",
+    "meaning": "",
+    "example": "の芸術家。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "meaning_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1139",
+    "word": "最高",
+    "reading": "",
+    "meaning": "Nghệsỹxuất sac。",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1140",
+    "word": "漫画家",
+    "reading": "",
+    "meaning": "Họasĩ truyệntranh",
+    "example": "将来、漫画家になりたいで",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1141",
+    "word": "美容師",
+    "reading": "",
+    "meaning": "Chuyênviên thẩm mỹ",
+    "example": "美容師に髪を染めてもらった。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 112
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1142",
+    "word": "看護師",
+    "reading": "",
+    "meaning": "Ytá",
+    "example": "看護師は加者の世話をする。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 113
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1143",
+    "word": "技師",
+    "reading": "",
+    "meaning": "BIEN HO Si",
+    "example": "電気技師。",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 113
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
+    "id": "v1144",
+    "word": "博士論文",
+    "reading": "",
+    "meaning": "Luận văn tiếnsĩ",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 113
+    },
+    "reviewed": false,
+    "issues": [
+      "reading_missing",
+      "example_missing",
+      "layout3_auto_candidate"
+    ]
+  },
+  {
     "id": "v04",
     "word": "内定",
     "reading": "ないてい",

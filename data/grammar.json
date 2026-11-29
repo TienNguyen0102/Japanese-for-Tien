@@ -1598,5 +1598,921 @@
     "issues": [
       "meaning_missing"
     ]
+  },
+  {
+    "id": "g092",
+    "pattern": "〜のことだ",
+    "meaning": "Anênđươngnhiên...",
+    "usage": "",
+    "example": "は話者のよく知っている人についてしか使えません。",
+    "translation": "BởivìlàAnên chắc chắn...",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 14
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g093",
+    "pattern": "〜タオさんのバイクに乗ら",
+    "meaning": "",
+    "usage": "",
+    "example": "。私たちがいなくても何とかなるのだろう。",
+    "translation": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 15
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g094",
+    "pattern": "〜優秀な(",
+    "meaning": "A thì chắc chắn không...",
+    "usage": "",
+    "example": "、クラスメートと共感できません。",
+    "translation": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 17
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g095",
+    "pattern": "〜iPhone13を持っ",
+    "meaning": "A thì chắc chắn không...",
+    "usage": "",
+    "example": "ないことを強調したい時に使います。",
+    "translation": "Mang ý nghĩa “(Chỉcó) Asẽtuyệt đốikhôngB”.",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 17
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g096",
+    "pattern": "〜かと思うと",
+    "meaning": "Vừa mới A liềnB",
+    "usage": "",
+    "example": "たが、もうV。をしている。",
+    "translation": "Nghĩ A đanglàm V1nhưng A đã chuyểnsanglàm V2.",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 32
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g097",
+    "pattern": "〜母が(",
+    "meaning": "",
+    "usage": "",
+    "example": "たら、すぐに吐き出しました。",
+    "translation": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g098",
+    "pattern": "〜古いぃ牛乳",
+    "meaning": "",
+    "usage": "",
+    "example": "たら、すぐに吐き出しました。",
+    "translation": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g099",
+    "pattern": "〜信じるか信じないかは",
+    "meaning": "Đólàlýdo",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g100",
+    "pattern": "〜世の中は(",
+    "meaning": "Đólàlýdo",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g101",
+    "pattern": "〜彼女としか住みたくないので。彼女の(",
+    "meaning": "Đólàlýdo",
+    "usage": "",
+    "example": "",
+    "translation": "Vithếnên A(Giảithíchsựtình)",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "g102",
+    "pattern": "〜今年の目標は営業収入は去年を上回らせる",
+    "meaning": "",
+    "usage": "",
+    "example": "にかけては親戚の中で一番です。",
+    "translation": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g103",
+    "pattern": "〜父は(",
+    "meaning": "",
+    "usage": "",
+    "example": "にかけては親戚の中で一番です。",
+    "translation": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g104",
+    "pattern": "〜株が(",
+    "meaning": "IH. Sắp xếpcâu theo thứtựthíchhợp",
+    "usage": "",
+    "example": "るのかと感動した次第です。",
+    "translation": "IH. Sắp xếpcâu theo thứtựthíchhợp:",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g105",
+    "pattern": "〜一つもり",
+    "meaning": "Vờnhư",
+    "usage": "",
+    "example": "+人見知りつもり、馴れ馴れしい人と距離を取った。",
+    "translation": "“Có cảmgiác như vậy nhưng thựctếthì không phải” hoặclà “Chưa làm A, nhưng",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g106",
+    "pattern": "〜成功できなかったら、何をなくすかもと心配",
+    "meaning": "Quyếttâm",
+    "usage": "",
+    "example": ")つもりでそのユーチューバーの番組を見ます。",
+    "translation": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g107",
+    "pattern": "〜10年間の友人は",
+    "meaning": "Quyếttâm",
+    "usage": "",
+    "example": ")つもりでそのユーチューバーの番組を見ます。",
+    "translation": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g108",
+    "pattern": "〜日本の料理を(",
+    "meaning": "Quyếttâm",
+    "usage": "",
+    "example": ")つもりでそのユーチューバーの番組を見ます。",
+    "translation": "Sửdụng khimuốnnóicho dù người khác có nghĩthếnảo, hay sựthật",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g109",
+    "pattern": "〜カラオケに",
+    "meaning": "Quyếttâm",
+    "usage": "",
+    "example": "つもりで新しいパソコンを買うのに貯金します。",
+    "translation": "Sửdụng khimuốnnóicho dù người khác có nghĩthếnảo, hay sựthật",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 45
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g110",
+    "pattern": "〜アメ君は社交的な人なので、どんな時にも",
+    "meaning": "",
+    "usage": "",
+    "example": "げに話すだけで、本当に自信があるように感じられる。",
+    "translation": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g111",
+    "pattern": "〜不満(",
+    "meaning": "Xoay quanh vấnđề",
+    "usage": "",
+    "example": "げに話すだけで、本当に自信があるように感じられる。",
+    "translation": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 48
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g112",
+    "pattern": "〜A国とB国は、島の(",
+    "meaning": "",
+    "usage": "",
+    "example": "って、親戚に意見が分かれています。",
+    "translation": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g113",
+    "pattern": "〜私の新しい彼女の(",
+    "meaning": "",
+    "usage": "",
+    "example": "す。今の状況は黄色い派と青い派に分かれます。",
+    "translation": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g114",
+    "pattern": "〜先生に(",
+    "meaning": "",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 51
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g115",
+    "pattern": "〜学生は眠たいげ",
+    "meaning": "II. Sắp xếpcâu theo thứtựthíchhợp",
+    "usage": "",
+    "example": "、いつの間にか好きになっていた。",
+    "translation": "II. Sắp xếpcâu theo thứtựthíchhợp:",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 51
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g116",
+    "pattern": "〜強盗に家の金品を盗ちれたが、誰も(",
+    "meaning": "",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 58
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g117",
+    "pattern": "〜蝶が痛いし、咳も出るが、(",
+    "meaning": "",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 58
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g118",
+    "pattern": "〜彼氏に嘘をつけられたが、",
+    "meaning": "Acòn được nhưng Bthì...",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 58
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g119",
+    "pattern": "〜私の日本語力",
+    "meaning": "Nhất định",
+    "usage": "",
+    "example": "無意志動詞には使うことができません。",
+    "translation": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 60
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g120",
+    "pattern": "〜10分や(",
+    "meaning": "Nhất định",
+    "usage": "",
+    "example": "無意志動詞には使うことができません。",
+    "translation": "Bởivì em chưa biết cách làm nên thầy cóthểlàm cho em xem mộtlần được",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 60
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g121",
+    "pattern": "〜不景気より失業",
+    "meaning": "",
+    "usage": "",
+    "example": "食べなくて、妹にからかわれた。",
+    "translation": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 63
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g122",
+    "pattern": "〜彼女との関係は同僚同士のままにしたいと思うのに、彼女はこのままで",
+    "meaning": "Không thểkhông...",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 75
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g123",
+    "pattern": "〜この会社で仕事をすることは楽しいですが、給料が低い",
+    "meaning": "Không thểkhông...",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 75
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g124",
+    "pattern": "〜A:この匂いは何だろう。もうここに(",
+    "meaning": "Không thểkhông...",
+    "usage": "",
+    "example": "",
+    "translation": "Không thểkìm nén cảm xúc muốn làm ん",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 75
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "g125",
+    "pattern": "〜毎日、自炊して(",
+    "meaning": "",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g126",
+    "pattern": "〜この作業",
+    "meaning": "TI.Sắp xếpcâu theo thứtựthíchhợp",
+    "usage": "",
+    "example": "上で、担当してください。",
+    "translation": "TI.Sắp xếpcâu theo thứtựthíchhợp:",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 77
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g127",
+    "pattern": "〜一ようになっている",
+    "meaning": "Sửdụng khi muốn giải thích một điều gì đó sẽtựđộng xảy ra sau khiA được thực",
+    "usage": "",
+    "example": "すると、自動的に次のことが起こると説明する時に使います。",
+    "translation": "hiện/A xảy ra. Thông thường được dùng trong cơ chê hoạt động của cơ thê, hoặc hệ",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 83
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g128",
+    "pattern": "〜気が使わなくてもいい。このドアは閉めると、鍵が(",
+    "meaning": "Khôngcócáchnào...",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 84
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g129",
+    "pattern": "〜この自動販売機はレバーを押さないと、お釣りが(",
+    "meaning": "Khôngcócáchnào...",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 84
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g130",
+    "pattern": "〜このストープは傾くと、自動的に火が(",
+    "meaning": "Khôngcócáchnào...",
+    "usage": "",
+    "example": "",
+    "translation": "Dẫu muốnlàm cũng khôngthể(không có cách nào)",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 84
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "g131",
+    "pattern": "〜周りの人に気が利きっぱなししないで、",
+    "meaning": "TI.Sắp xếpcâu theo thứtựthíchhợp",
+    "usage": "",
+    "example": "",
+    "translation": "TI.Sắp xếpcâu theo thứtựthíchhợp:",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 89
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "g132",
+    "pattern": "〜英語が全く話せないので、Google 翻訳()旅行",
+    "meaning": "TL.Sắp xếpcâusao chophù hợp",
+    "usage": "",
+    "example": "のことはやった。あとは結果を待つだけだ。",
+    "translation": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 108
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g133",
+    "pattern": "〜としても",
+    "meaning": "Chodù〜",
+    "usage": "",
+    "example": "らない」と言いたい時に使われます。",
+    "translation": "「AとしてもBỊlàmẫu câucóýnghĩadùcóA trởthànhsựthậtđi chăng",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 115
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing"
+    ]
+  },
+  {
+    "id": "g134",
+    "pattern": "〜来週、初めて一人で海外に行くので、今",
+    "meaning": "II. Sắp xếpcâusao chophù hợp",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 118
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g135",
+    "pattern": "〜友松悦子・福島佐知・中",
+    "meaning": "村かおり011),#ZZ2v4x#—-H4f#E/ZãÌ",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
+  },
+  {
+    "id": "g136",
+    "pattern": "〜アークアカデミー",
+    "meaning": "",
+    "usage": "",
+    "example": "",
+    "translation": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][NP-TV-QUYỂN 3].pdf",
+      "page": 119
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "usage_missing",
+      "example_missing",
+      "translation_missing"
+    ]
   }
 ]

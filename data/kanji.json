@@ -4617,5 +4617,839 @@
     },
     "reviewed": false,
     "issues": []
+  },
+  {
+    "id": "k270",
+    "char": "第",
+    "hanviet": "LÔ....ẽ........",
+    "on": "レト",
+    "kun": "—",
+    "meaning": "",
+    "example": "",
+    "lesson": 20,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 3
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k271",
+    "char": "総",
+    "hanviet": "ML",
+    "on": "",
+    "kun": "でんとう",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 7
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k272",
+    "char": "民",
+    "hanviet": "DÂN",
+    "on": "",
+    "kun": "—",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 12
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k273",
+    "char": "人",
+    "hanviet": "MM",
+    "on": "",
+    "kun": "うひょう",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 14
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k274",
+    "char": "本",
+    "hanviet": "à",
+    "on": "",
+    "kun": "いと",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 16
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k275",
+    "char": "県",
+    "hanviet": "",
+    "on": "",
+    "kun": "ゃけい",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 16
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k276",
+    "char": "株",
+    "hanviet": "",
+    "on": "",
+    "kun": "かよしきかいしゃ",
+    "meaning": "",
+    "example": "",
+    "lesson": 19,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 17
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k277",
+    "char": "文",
+    "hanviet": "",
+    "on": "",
+    "kun": "おうだ",
+    "meaning": "",
+    "example": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 21
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k278",
+    "char": "恥",
+    "hanviet": "",
+    "on": "",
+    "kun": "をかく",
+    "meaning": "",
+    "example": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 23
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k279",
+    "char": "話",
+    "hanviet": "",
+    "on": "テー",
+    "kun": "あやま",
+    "meaning": "",
+    "example": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 24
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k280",
+    "char": "小",
+    "hanviet": "PT",
+    "on": "ゼツ",
+    "kun": "たやす",
+    "meaning": "",
+    "example": "",
+    "lesson": 21,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 25
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k281",
+    "char": "気",
+    "hanviet": "",
+    "on": "チョウ",
+    "kun": "よくぼ",
+    "meaning": "",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 26
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k282",
+    "char": "際",
+    "hanviet": "",
+    "on": "サイ",
+    "kun": "—",
+    "meaning": "",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 31
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k283",
+    "char": "店",
+    "hanviet": "KHUYỀN",
+    "on": "カン",
+    "kun": "みんみう",
+    "meaning": "",
+    "example": "",
+    "lesson": 22,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 32
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k284",
+    "char": "背",
+    "hanviet": "",
+    "on": "ハイ",
+    "kun": "せなか",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k285",
+    "char": "腹",
+    "hanviet": "",
+    "on": "",
+    "kun": "ふりをした",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 33
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k286",
+    "char": "腕",
+    "hanviet": "UYÊN",
+    "on": "アラ",
+    "kun": "うで",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 34
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k287",
+    "char": "胸",
+    "hanviet": "HUNG",
+    "on": "",
+    "kun": "ねう",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 35
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k288",
+    "char": "筋",
+    "hanviet": "",
+    "on": "",
+    "kun": "すじ",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 36
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k289",
+    "char": "有",
+    "hanviet": "COT",
+    "on": "",
+    "kun": "ほね",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 37
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k290",
+    "char": "放",
+    "hanviet": "HONG",
+    "on": "",
+    "kun": "はん",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k291",
+    "char": "牧",
+    "hanviet": "",
+    "on": "ボク",
+    "kun": "する",
+    "meaning": "",
+    "example": "",
+    "lesson": 23,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 38
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k292",
+    "char": "小",
+    "hanviet": "SA",
+    "on": "",
+    "kun": "ぼば",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 40
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k293",
+    "char": "滴",
+    "hanviet": "TICH",
+    "on": "テキ",
+    "kun": "しずく",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 40
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k294",
+    "char": "兆",
+    "hanviet": "TINH",
+    "on": "",
+    "kun": "する",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 41
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k295",
+    "char": "見",
+    "hanviet": "TẠNG",
+    "on": "",
+    "kun": "みん",
+    "meaning": "",
+    "example": "",
+    "lesson": 24,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 42
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k296",
+    "char": "純",
+    "hanviet": "Ẳ",
+    "on": "ジュ",
+    "kun": "じゅんじょう",
+    "meaning": "",
+    "example": "",
+    "lesson": 25,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k297",
+    "char": "小",
+    "hanviet": "",
+    "on": "ーー",
+    "kun": "ーー",
+    "meaning": "",
+    "example": "",
+    "lesson": 25,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 44
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k298",
+    "char": "紺",
+    "hanviet": "CÁM",
+    "on": "コン",
+    "kun": "のうこん",
+    "meaning": "",
+    "example": "",
+    "lesson": 25,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 46
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k299",
+    "char": "敵",
+    "hanviet": "",
+    "on": "",
+    "kun": "のたき",
+    "meaning": "",
+    "example": "",
+    "lesson": 25,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k300",
+    "char": "敵",
+    "hanviet": "",
+    "on": "",
+    "kun": "てまたい",
+    "meaning": "",
+    "example": "",
+    "lesson": 25,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 47
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k301",
+    "char": "堅",
+    "hanviet": "Y",
+    "on": "ーー",
+    "kun": "ーー",
+    "meaning": "",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 50
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k302",
+    "char": "珍",
+    "hanviet": "AN",
+    "on": "ーー",
+    "kun": "ーー",
+    "meaning": "",
+    "example": "",
+    "lesson": 26,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 52
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k303",
+    "char": "換",
+    "hanviet": "",
+    "on": "カン",
+    "kun": "ふぇる",
+    "meaning": "",
+    "example": "",
+    "lesson": 27,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 55
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k304",
+    "char": "画",
+    "hanviet": "LUONG",
+    "on": "",
+    "kun": "りょうほう",
+    "meaning": "",
+    "example": "",
+    "lesson": 27,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 56
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k305",
+    "char": "手",
+    "hanviet": "",
+    "on": "",
+    "kun": "もょうけ",
+    "meaning": "",
+    "example": "",
+    "lesson": 27,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 58
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "hanviet_missing",
+      "on_missing",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k306",
+    "char": "厳",
+    "hanviet": "SP",
+    "on": "ダン",
+    "kun": "きびしい",
+    "meaning": "",
+    "example": "",
+    "lesson": 27,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 60
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
+  },
+  {
+    "id": "k307",
+    "char": "極",
+    "hanviet": "CUC",
+    "on": "キョク",
+    "kun": "きわ. める",
+    "meaning": "",
+    "example": "",
+    "lesson": 27,
+    "volume": 3,
+    "source": {
+      "document": "[N2-HKI3][KANJI - QUYỂN 3]pdf.pdf",
+      "page": 60
+    },
+    "reviewed": false,
+    "issues": [
+      "layout3_auto_candidate",
+      "meaning_missing",
+      "example_missing"
+    ]
   }
 ]
