@@ -9,6 +9,7 @@ permissions:
 jobs:
   import-n2:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - name: Check out source
         uses: actions/checkout@v4
@@ -18,11 +19,30 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install PDF extraction requirements
-        run: python -m pip install -r requirements-extract.txt
+      - name: Install PDF and OCR tools
+        run: |
+          python -m pip install -r requirements-extract.txt
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq tesseract-ocr tesseract-ocr-jpn tesseract-ocr-vie
 
-      - name: Extract all PDFs in materials
-        run: python scripts/build_catalog_draft.py --source materials --out .generated/catalog-draft.json
+      - name: Extract all PDFs including N2 volume 3
+        run: |
+          python scripts/build_catalog_draft.py \
+            --source materials \
+            --out .generated/catalog-draft.json \
+            --diagnostics .generated/extraction-diagnostics.json \
+            --ocr auto \
+            --ocr-languages jpn+vie \
+            --require-volume3
+
+      - name: Upload extraction diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: n2-extraction-diagnostics
+          path: |
+            .generated/extraction-diagnostics.json
+          if-no-files-found: warn
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -43,6 +63,6 @@ jobs:
           if git diff --cached --quiet; then
             echo 'No data changes to commit'
           else
-            git commit -m 'content: import N2 material PDFs into website datasets'
+            git commit -m 'content: import N2 material PDFs including volume 3'
             git push
           fi
